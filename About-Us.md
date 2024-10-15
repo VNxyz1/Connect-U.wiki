@@ -74,6 +74,30 @@ Welcome to our team page!
     <td>Grundlagen OOP, welche auch das Verständnis moderner Frameworks vereinfacht.</td>
   </tr>
   <tr>
+    <td></td>
+    <td>Webbasierte Systeme 2</td>
+    <td>Vertiefung</td>
+    <td>Erlernen von Fullstack Development mit aktuellen Web-Frameworks.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Algorithmen und Datenstrukturen</td>
+    <td>Vertiefung</td>
+    <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie umsetzungen reflektieren.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Algorithmen und Datenstrukturen</td>
+    <td>Vertiefung</td>
+    <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie umsetzungen reflektieren.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Betriebssysteme und Rechnernetze</td>
+    <td>Wahlpflicht</td>
+    <td>???</td>
+  </tr>
+  <tr>
     <td>Tina</td>
     <td>Konzepte moderner Softwareentwicklung</td>
     <td>Vertiefung</td>
