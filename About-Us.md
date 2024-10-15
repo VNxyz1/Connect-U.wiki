@@ -10,18 +10,18 @@ Welcome to our team page!
       <img src="https://via.placeholder.com/150" alt="Member 1" width="150" height="150"/><br />
       <b>Annalena Schäfer</b>
       <ul>
-        <li>Role: Project Manager</li>
-        <li>Expertise: Agile, Scrum, Stakeholder Management</li>
-        <li>Hobbies: Hiking, Traveling, Reading</li>
+        <li>Role: Placeholder</li>
+        <li>Expertise: Placeholder</li>
+        <li>Hobbies: Placeholder</li>
       </ul>
     </td>
     <td align="center" valign="top">
       <img src="https://via.placeholder.com/150" alt="Member 2" width="150" height="150"/><br />
       <b>Jan Weis</b>
       <ul>
-        <li>Role: Verbreitet schlechte Laune</li>
-        <li>Expertise: Full-Stack Development, TypeScript, Node.js</li>
-        <li>Hobbies: Coding, Gaming, Music</li>
+        <li>Role: Placeholder</li>
+        <li>Expertise: Placeholder</li>
+        <li>Hobbies: Placeholder</li>
       </ul>
     </td>
     <td align="center" valign="top">
@@ -29,8 +29,8 @@ Welcome to our team page!
       <b>Tina Haser</b>
       <ul>
         <li>Role: Scrum Master</li>
-        <li>Expertise: Figma, Adobe XD, User Research</li>
-        <li>Hobbies: Photography, Design, Art</li>
+        <li>Expertise: Placeholder</li>
+        <li>Hobbies: Placeholder</li>
       </ul>
     </td>
     <td align="center" valign="top">
