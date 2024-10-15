@@ -98,6 +98,36 @@ Welcome to our team page!
     <td>???</td>
   </tr>
   <tr>
+    <td></td>
+    <td>Containerisierte Anwendungen</td>
+    <td>Wahlpflicht</td>
+    <td>Anwendungen containerisieren, Container orchestrieren und Package-Repositorys nutzen.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Cybersicherheit im Unternehmen</td>
+    <td>Wahlpflicht</td>
+    <td>???</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Data Literacy in den digitalen Geistes- und Sozialwissenschaften</td>
+    <td>Wahlpflicht</td>
+    <td>???</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Digitale Fotografie, Grafik und Desktop-Publishing</td>
+    <td>Wahlpflicht</td>
+    <td>???</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Interaktive Systeme</td>
+    <td>Wahlpflicht</td>
+    <td>???</td>
+  </tr>
+  <tr>
     <td>Tina</td>
     <td>Konzepte moderner Softwareentwicklung</td>
     <td>Vertiefung</td>
