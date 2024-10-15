@@ -1,5 +1,3 @@
-# About Us
-
 Welcome to our team page!
 
 ---
