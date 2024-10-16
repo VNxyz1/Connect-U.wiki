@@ -64,19 +64,19 @@ Welcome to our team page!
     <td>Algorithmen und Datenstrukturen</td>
     <td>Vertiefung</td>
     <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie Umsetzungen reflektieren.</td>
-    <td>x</td>
+    <td align="center">❎</td>
     <td></td>
-    <td>x</td>
-    <td>X</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Betriebssysteme und Rechnernetze</td>
     <td>Vertiefung</td>
     <td>???</td>
-    <td>x</td>
-    <td>x</td>
-    <td>x</td>
-    <td>X</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Containerisierte Anwendungen</td>
@@ -85,16 +85,16 @@ Welcome to our team page!
     <td></td>
     <td></td>
     <td></td>
-    <td>X</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Cybersicherheit im Unternehmen</td>
     <td>Wahlpflicht</td>
-    <td>???</td>
+    <td>Aktuelle Konzepte der IT-Sicherheit beurteilen.</td>
     <td></td>
     <td></td>
     <td></td>
-    <td>X</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Data Literacy in den digitalen Geistes- und Sozialwissenschaften</td>
@@ -103,25 +103,25 @@ Welcome to our team page!
     <td></td>
     <td></td>
     <td></td>
-    <td>X</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Datenbanksysteme</td>
     <td>Vertiefung</td>
     <td>Arbeiten mit Relationalen Datenbanken und die Erstellung von Datenbankkonzepten.</td>
-    <td>X</td>
+    <td align="center">❎</td>
     <td></td>
-    <td>X</td>
-    <td>X</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Digitale Fotografie, Grafik und Desktop-Publishing</td>
     <td>Wahlpflicht</td>
     <td>???</td>
-    <td>x</td>
+    <td align="center">❎</td>
     <td></td>
     <td></td>
-    <td>X</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Interaktive Systeme</td>
@@ -130,34 +130,34 @@ Welcome to our team page!
     <td></td>
     <td></td>
     <td></td>
-    <td>X</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Konzepte moderner Softwareentwicklung</td>
     <td>Vertiefung</td>
     <td>Das Management umfangreicher Projekte in Teams. Aufsetzen von CI/CD.</td>
-    <td>X</td>
-    <td>X</td>
-    <td>X</td>
-    <td>X</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Objektorientierte Programmierung für Quereinsteiger</td>
     <td>Vertiefung</td>
     <td>Grundlagen OOP, welche auch das Verständnis moderner Frameworks vereinfacht.</td>
-    <td>X</td>
-    <td>X</td>
-    <td>X</td>
-    <td>X</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
   </tr>
   <tr>
     <td>Webbasierte Systeme 2</td>
     <td>Vertiefung</td>
     <td>Erlernen von Fullstack Development mit aktuellen Web-Frameworks.</td>
-    <td>x</td>
-    <td>x</td>
-    <td>x</td>
-    <td>X</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
   </tr>
 </table>
 
