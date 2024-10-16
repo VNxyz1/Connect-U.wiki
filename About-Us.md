@@ -10,8 +10,8 @@ Welcome to our team page!
       <img src="https://via.placeholder.com/150" alt="Member 1" width="200" height="200"/><br />
       <h3><b>Annalena Schäfer</b></h3>
       <div>
-        <p>Role: Placeholder</p>
-        <p>Expertise: Placeholder</p>
+        <p>Role: Developer</p>
+        <p>Expertise: Back- & Frontend-Development, Branding, Design</p>
         <p>Hobbies: Placeholder</p>
       </div>
     </td>
@@ -158,6 +158,24 @@ Welcome to our team page!
     <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
+  </tr>
+  <tr>
+    <td>Audiovisuelle Medien</td>
+    <td>Wahlpflicht</td>
+    <td>Entwicklung von Video-, Audio- und Bildmaterial, sowie Bearbeitung dieses mit Blick auf Marketingzwecken.</td>
+    <td align="center">❎</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td>Texten für's Web</td>
+    <td>Wahlpflicht</td>
+    <td>Erstellung und kritische Beurteilung von texten für Social Media, Websiten etc. inkl. SEO-Relevanz.</td>
+    <td align="center">❎</td>
+    <td align="center"></td>
+    <td align="center">❎</td>
+    <td align="center"></td>
   </tr>
 </table>
 
