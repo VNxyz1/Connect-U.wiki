@@ -50,136 +50,112 @@ Welcome to our team page!
 
 <table>
   <tr>
-    <th>Person</th>
     <th>Modul</th>
-    <th>Wahlpflicht/Vertiefung</th>
+    <th>Pool</th>
     <th>Skill</th>
+    <th>Annalena</th>
+    <th>Jan</th>
+    <th>Tina</th>
+    <th>Vincent</th>
   </tr>
   <tr>
-    <td>Vincent</td>
-    <td>Konzepte moderner Softwareentwicklung</td>
-    <td>Vertiefung</td>
-    <td>Das Management umfangreicher Projekte in Teams. Aufsetzen von CI/CD.</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>Datenbanksysteme</td>
-    <td>Vertiefung</td>
-    <td>Arbeiten mit Relationalen Datenbanken und die Erstellung von Datenbankkonzepten.</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>Objektorientierte Programmierung für Quereinsteiger</td>
-    <td>Vertiefung</td>
-    <td>Grundlagen OOP, welche auch das Verständnis moderner Frameworks vereinfacht.</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>Webbasierte Systeme 2</td>
-    <td>Vertiefung</td>
-    <td>Erlernen von Fullstack Development mit aktuellen Web-Frameworks.</td>
-  </tr>
-  <tr>
-    <td></td>
     <td>Algorithmen und Datenstrukturen</td>
     <td>Vertiefung</td>
-    <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie umsetzungen reflektieren.</td>
+    <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie Umsetzungen reflektieren.</td>
+    <td>x</td>
+    <td></td>
+    <td>x</td>
+    <td>X</td>
   </tr>
   <tr>
-    <td></td>
-    <td>Algorithmen und Datenstrukturen</td>
-    <td>Vertiefung</td>
-    <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie umsetzungen reflektieren.</td>
-  </tr>
-  <tr>
-    <td></td>
     <td>Betriebssysteme und Rechnernetze</td>
-    <td>Wahlpflicht</td>
+    <td>Vertiefung</td>
     <td>???</td>
+    <td>x</td>
+    <td>x</td>
+    <td>x</td>
+    <td>X</td>
   </tr>
   <tr>
-    <td></td>
     <td>Containerisierte Anwendungen</td>
     <td>Wahlpflicht</td>
     <td>Anwendungen containerisieren, Container orchestrieren und Package-Repositorys nutzen.</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
   </tr>
   <tr>
-    <td></td>
     <td>Cybersicherheit im Unternehmen</td>
     <td>Wahlpflicht</td>
     <td>???</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
   </tr>
   <tr>
-    <td></td>
     <td>Data Literacy in den digitalen Geistes- und Sozialwissenschaften</td>
     <td>Wahlpflicht</td>
-    <td>???</td>
+    <td>Durchführen von Datenanalysen und das bessere Verstehen fremder Datenstrukturen.</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
   </tr>
   <tr>
+    <td>Datenbanksysteme</td>
+    <td>Vertiefung</td>
+    <td>Arbeiten mit Relationalen Datenbanken und die Erstellung von Datenbankkonzepten.</td>
+    <td>X</td>
     <td></td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+  <tr>
     <td>Digitale Fotografie, Grafik und Desktop-Publishing</td>
     <td>Wahlpflicht</td>
     <td>???</td>
+    <td>x</td>
+    <td></td>
+    <td></td>
+    <td>X</td>
   </tr>
   <tr>
-    <td></td>
     <td>Interaktive Systeme</td>
-    <td>Wahlpflicht</td>
-    <td>???</td>
+    <td>Vertiefung</td>
+    <td>Wiederholung von UCD und iterativem gestalten. Entwickeln von eigenen Benutzerschnittstellen.</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>X</td>
   </tr>
   <tr>
-    <td>Tina</td>
     <td>Konzepte moderner Softwareentwicklung</td>
     <td>Vertiefung</td>
-    <td></td>
+    <td>Das Management umfangreicher Projekte in Teams. Aufsetzen von CI/CD.</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
   </tr>
   <tr>
-    <td></td>
-    <td>Datenbanksysteme</td>
-    <td>Vertiefung</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
     <td>Objektorientierte Programmierung für Quereinsteiger</td>
     <td>Vertiefung</td>
-    <td></td>
+    <td>Grundlagen OOP, welche auch das Verständnis moderner Frameworks vereinfacht.</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
   </tr>
   <tr>
-    <td>Jan</td>
-    <td>Konzepte moderner Softwareentwicklung</td>
+    <td>Webbasierte Systeme 2</td>
     <td>Vertiefung</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>Datenbanksysteme</td>
-    <td>Vertiefung</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>Objektorientierte Programmierung für Quereinsteiger</td>
-    <td>Vertiefung</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Annalena</td>
-    <td>Konzepte moderner Softwareentwicklung</td>
-    <td>Vertiefung</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>Datenbanksysteme</td>
-    <td>Vertiefung</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>Objektorientierte Programmierung für Quereinsteiger</td>
-    <td>Vertiefung</td>
-    <td></td>
+    <td>Erlernen von Fullstack Development mit aktuellen Web-Frameworks.</td>
+    <td>x</td>
+    <td>x</td>
+    <td>x</td>
+    <td>X</td>
   </tr>
 </table>
 
