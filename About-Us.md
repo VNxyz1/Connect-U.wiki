@@ -7,7 +7,7 @@ Welcome to our team page!
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="https://via.placeholder.com/150" alt="Member 1" width="200" height="200"/><br />
+      <img src="https://github.com/user-attachments/assets/1e5dede1-114b-4bd9-b937-7cdb31159636" alt="Annalena Schäfer" width="200" height="200"/><br />
       <h3><b>Annalena Schäfer</b></h3>
       <div>
         <p>Role: Developer</p>
