@@ -70,6 +70,15 @@ Welcome to our team page!
     <td align="center">❎</td>
   </tr>
   <tr>
+    <td>Audiovisuelle Medien</td>
+    <td>Wahlpflicht</td>
+    <td>Entwicklung von Video-, Audio- und Bildmaterial, sowie Bearbeitung dieses mit Blick auf Marketingzwecken.</td>
+    <td align="center">❎</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
     <td>Betriebssysteme und Rechnernetze</td>
     <td>Vertiefung</td>
     <td>???</td>
@@ -151,24 +160,6 @@ Welcome to our team page!
     <td align="center">❎</td>
   </tr>
   <tr>
-    <td>Webbasierte Systeme 2</td>
-    <td>Vertiefung</td>
-    <td>Erlernen von Fullstack Development mit aktuellen Web-Frameworks.</td>
-    <td align="center">❎</td>
-    <td align="center">❎</td>
-    <td align="center">❎</td>
-    <td align="center">❎</td>
-  </tr>
-  <tr>
-    <td>Audiovisuelle Medien</td>
-    <td>Wahlpflicht</td>
-    <td>Entwicklung von Video-, Audio- und Bildmaterial, sowie Bearbeitung dieses mit Blick auf Marketingzwecken.</td>
-    <td align="center">❎</td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-  </tr>
-  <tr>
     <td>Texten für's Web</td>
     <td>Wahlpflicht</td>
     <td>Erstellung und kritische Beurteilung von texten für Social Media, Websiten etc. inkl. SEO-Relevanz.</td>
@@ -176,6 +167,15 @@ Welcome to our team page!
     <td align="center"></td>
     <td align="center">❎</td>
     <td align="center"></td>
+  </tr>
+  <tr>
+    <td>Webbasierte Systeme 2</td>
+    <td>Vertiefung</td>
+    <td>Erlernen von Fullstack Development mit aktuellen Web-Frameworks.</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
+    <td align="center">❎</td>
   </tr>
 </table>
 
