@@ -8,41 +8,43 @@ Welcome to our team page!
   <tr>
     <td align="center" valign="top">
       <img src="https://via.placeholder.com/150" alt="Member 1" width="150" height="150"/><br />
-      <b>Annalena Schäfer</b>
-      <ul>
-        <li>Role: Placeholder</li>
-        <li>Expertise: Placeholder</li>
-        <li>Hobbies: Placeholder</li>
-      </ul>
+      <h3><b>Annalena Schäfer</b></h3>
+      <div>
+        <p>Role: Placeholder</p>
+        <p>Expertise: Placeholder</p>
+        <p>Hobbies: Placeholder</p>
+      </div>
     </td>
     <td align="center" valign="top">
       <img src="https://via.placeholder.com/150" alt="Member 2" width="150" height="150"/><br />
-      <b>Jan Weis</b>
-      <ul>
-        <li>Role: Placeholder</li>
-        <li>Expertise: Placeholder</li>
-        <li>Hobbies: Placeholder</li>
-      </ul>
+      <h3><b>Jan Weis</b></h3>
+      <div>
+        <p>Role: Placeholder</p>
+        <p>Expertise: Placeholder</p>
+        <p>Hobbies: Placeholder</p>
+      </div>
     </td>
     <td align="center" valign="top">
       <img src="https://via.placeholder.com/150" alt="Member 3" width="150" height="150"/><br />
-      <b>Tina Haser</b>
-      <ul>
-        <li>Role: Scrum Master</li>
-        <li>Expertise: Placeholder</li>
-        <li>Hobbies: Placeholder</li>
-      </ul>
+      <h3><b>Tina Haser</b></h3>
+      <div>
+        <p>Role: Scrum Master</p>
+        <p>Expertise: Placeholder</p>
+        <p>Hobbies: Placeholder</p>
+      </div>
     </td>
     <td align="center" valign="top">
       <img src="https://via.placeholder.com/150" alt="Member 4" width="150" height="150"/><br />
-      <b>Vincent Neeb</b>
-      <ul>
-        <li>Role: Developer</li>
-        <li>Expertise: CI/CD, Containerisierung, Back- & Frontend-Development</li>
-      </ul>
+      <h3><b>Vincent Neeb</b></h3>
+      <div>
+        <p>Role: Developer</p>
+        <p>Expertise: CI/CD, Containerisierung, Back- & Frontend-Development</p>
+        <p>Hobbies: Placeholder</p>
+      </div>
     </td>
   </tr>
 </table>
+
 
 ---
 
