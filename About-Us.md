@@ -19,8 +19,8 @@ Welcome to our team page!
       <img src="https://via.placeholder.com/150" alt="Member 2" width="200" height="200"/><br />
       <h3><b>Jan Weis</b></h3>
       <div>
-        <p>Role: Placeholder</p>
-        <p>Expertise: Placeholder</p>
+        <p>Role: Developer</p>
+        <p>Expertise: Back- & Frontend Developer, Unit-Testing, e2e-Testing</p>
         <p>Hobbies: Placeholder</p>
       </div>
     </td>
@@ -65,7 +65,7 @@ Welcome to our team page!
     <td>Vertiefung</td>
     <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie Umsetzungen reflektieren.</td>
     <td align="center">❎</td>
-    <td></td>
+    <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
   </tr>
