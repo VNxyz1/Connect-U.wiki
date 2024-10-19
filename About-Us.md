@@ -22,7 +22,7 @@ Welcome to our team page!
       <div>
         <p>Role: Developer</p>
         <p>Expertise: Back- & Frontend Developer, Unit-Testing, e2e-Testing</p>
-        <p>Hobbies: Placeholder</p>
+        <p>Hobbies: Kochen</p>
       </div>
     </td>
     <td align="center" valign="top">
@@ -40,7 +40,7 @@ Welcome to our team page!
       <div>
         <p>Role: Developer</p>
         <p>Expertise: CI/CD, Containerisierung, Back- & Frontend-Development</p>
-        <p>Hobbies: Hentai</p>
+        <p>Hobbies: </p>
       </div>
     </td>
   </tr>
