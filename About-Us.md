@@ -25,7 +25,7 @@ Welcome to our team page!
       </div>
     </td>
     <td align="center" valign="top">
-      <img src="https://via.placeholder.com/150" alt="Member 3" width="200" height="200"/><br />
+      <img src="https://github.com/user-attachments/assets/74dbef39-a77a-4d06-98ba-d56ef9de5a85" alt="Tina Haser" width="200" height="200"/><br />
       <h3><b>Tina Haser</b></h3>
       <div>
         <p>Role: Scrum Master</p>
