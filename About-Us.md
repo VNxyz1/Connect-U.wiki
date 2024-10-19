@@ -162,7 +162,7 @@ Welcome to our team page!
   <tr>
     <td>Texten für's Web</td>
     <td>Wahlpflicht</td>
-    <td>Erstellung und kritische Beurteilung von texten für Social Media, Websiten etc. inkl. SEO-Relevanz.</td>
+    <td>Erstellung und kritische Beurteilung von Texten für Social Media, Websiten etc. inkl. SEO-Relevanz.</td>
     <td align="center">❎</td>
     <td align="center"></td>
     <td align="center">❎</td>
