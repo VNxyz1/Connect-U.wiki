@@ -177,6 +177,15 @@ Welcome to our team page!
     <td align="center">❎</td>
     <td align="center">❎</td>
   </tr>
+<tr>
+    <td>Diskrete Mathematik</td>
+    <td>Überfachlich</td>
+    <td>???</td>
+    <td align="center">❎</td>
+    <td align="center"></td>
+    <td align="center">❎</td>
+    <td align="center"></td>
+  </tr>
 </table>
 
 
