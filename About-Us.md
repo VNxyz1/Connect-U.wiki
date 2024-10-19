@@ -8,7 +8,7 @@ Welcome to our team page!
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/1e5dede1-114b-4bd9-b937-7cdb31159636" alt="Annalena Schäfer" width="200" height="200"/><br />
+      <img src="https://github.com/user-attachments/assets/1e5dede1-114b-4bd9-b937-7cdb31159636" alt="Annalena Schäfer" width="180" height="180"/><br />
       <h3><b>Annalena Schäfer</b></h3>
       <div>
         <p>Role: Developer</p>
@@ -17,7 +17,7 @@ Welcome to our team page!
       </div>
     </td>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/d5add7b7-cc42-49e5-98ed-ce755b2f34dd" alt="Jan Weis" width="200" height="200"/><br />
+      <img src="https://github.com/user-attachments/assets/d5add7b7-cc42-49e5-98ed-ce755b2f34dd" alt="Jan Weis" width="180" height="180"/><br />
       <h3><b>Jan Weis</b></h3>
       <div>
         <p>Role: Developer</p>
@@ -26,7 +26,7 @@ Welcome to our team page!
       </div>
     </td>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/74dbef39-a77a-4d06-98ba-d56ef9de5a85" alt="Tina Haser" width="200" height="200"/><br />
+      <img src="https://github.com/user-attachments/assets/74dbef39-a77a-4d06-98ba-d56ef9de5a85" alt="Tina Haser" width="180" height="180"/><br />
       <h3><b>Tina Haser</b></h3>
       <div>
         <p>Role: Scrum Master</p>
@@ -35,7 +35,7 @@ Welcome to our team page!
       </div>
     </td>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/3efea4b5-9fc0-46c9-8481-4db99d984c82" alt="Vincent Neeb" width="200" height="200"/> <br/>
+      <img src="https://github.com/user-attachments/assets/3efea4b5-9fc0-46c9-8481-4db99d984c82" alt="Vincent Neeb" width="180" height="180"/> <br/>
       <h3><b>Vincent Neeb</b></h3>
       <div>
         <p>Role: Developer</p>
