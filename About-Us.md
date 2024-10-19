@@ -31,7 +31,7 @@ Welcome to our team page!
       <div>
         <p>Role: Scrum Master</p>
         <p>Expertise: Back- & Frontend-Development, Webdesign & UX</p>
-        <p>Hobbies: Placeholder</p>
+        <p>Hobbies: Filme, Videospiele, Saxophon</p>
       </div>
     </td>
     <td align="center" valign="top">
