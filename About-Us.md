@@ -183,7 +183,7 @@ Welcome to our team page!
     <td>Überfachlich</td>
     <td>???</td>
     <td align="center">❎</td>
-    <td align="center"></td>
+    <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center"></td>
   </tr>
