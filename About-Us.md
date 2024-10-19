@@ -11,7 +11,7 @@ Welcome to our team page!
       <h3><b>Annalena Schäfer</b></h3>
       <div>
         <p>Role: Developer</p>
-        <p>Expertise: Back- & Frontend-Development, Branding, Design</p>
+        <p>Expertise: Back- & Frontend-Development, Branding, Design, Unit-Testing</p>
         <p>Hobbies: Placeholder</p>
       </div>
     </td>
