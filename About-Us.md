@@ -40,7 +40,7 @@ Welcome to our team page!
       <div>
         <p>Role: Developer</p>
         <p>Expertise: CI/CD, Containerisierung, Back- & Frontend-Development</p>
-        <p>Hobbies: Placeholder</p>
+        <p>Hobbies: Hentai</p>
       </div>
     </td>
   </tr>
