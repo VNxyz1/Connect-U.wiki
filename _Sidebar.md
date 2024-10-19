@@ -1,5 +1,5 @@
-- [Home](https://github.com/VNxyz1/Connect-U/wiki)
-- [About Us](https://github.com/VNxyz1/Connect-U/wiki/About-Us)
+- **[Home](https://github.com/VNxyz1/Connect-U/wiki)**
+- **[About Us](https://github.com/VNxyz1/Connect-U/wiki/About-Us)**
    - [Meet the Team](https://github.com/VNxyz1/Connect-U/wiki/About-Us#meet-the-team)
       - [Annalena Schäfer](https://github.com/VNxyz1/Connect-U/wiki/About-Us#annalena-sch%C3%A4fer)
       - [Jan Weis](https://github.com/VNxyz1/Connect-U/wiki/About-Us#jan-weis)
