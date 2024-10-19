@@ -22,7 +22,7 @@ Welcome to our team page!
       <div>
         <p>Role: Developer</p>
         <p>Expertise: Back- & Frontend Developer, Unit-Testing, e2e-Testing</p>
-        <p>Hobbies: Kochen</p>
+        <p>Hobbies: Kochen, Gaming, Triangel</p>
       </div>
     </td>
     <td align="center" valign="top">
@@ -31,7 +31,7 @@ Welcome to our team page!
       <div>
         <p>Role: Scrum Master</p>
         <p>Expertise: Back- & Frontend-Development, Webdesign & UX</p>
-        <p>Hobbies: Filme, Videospiele, Saxophon</p>
+        <p>Hobbies: Filme, Gaming, Saxophon</p>
       </div>
     </td>
     <td align="center" valign="top">
@@ -40,7 +40,7 @@ Welcome to our team page!
       <div>
         <p>Role: Developer</p>
         <p>Expertise: CI/CD, Containerisierung, Back- & Frontend-Development</p>
-        <p>Hobbies: </p>
+        <p>Hobbies: Hobby-Horsing </p>
       </div>
     </td>
   </tr>
