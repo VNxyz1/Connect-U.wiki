@@ -29,7 +29,7 @@ Welcome to our team page!
       <h3><b>Tina Haser</b></h3>
       <div>
         <p>Role: Scrum Master</p>
-        <p>Expertise: Placeholder</p>
+        <p>Expertise: Back- & Frontend-Development, Branding, Design</p>
         <p>Hobbies: Placeholder</p>
       </div>
     </td>
