@@ -13,7 +13,7 @@ Welcome to our team page!
       <div>
         <p>Role: Developer</p>
         <p>Expertise: Back- & Frontend-Development, Branding, Design, Unit-Testing, Datenbankstrukturen</p>
-        <p>Hobbies: Placeholder</p>
+        <p>Hobbies: Sport, Videospiele</p>
       </div>
     </td>
     <td align="center" valign="top">
@@ -127,7 +127,7 @@ Welcome to our team page!
   <tr>
     <td>Digitale Fotografie, Grafik und Desktop-Publishing</td>
     <td>Wahlpflicht</td>
-    <td>???</td>
+    <td>Entwicklung von Bildmaterial, sowie Bearbeitung dieses mit Blick auf Marketingzwecken.</td>
     <td align="center">❎</td>
     <td></td>
     <td></td>
