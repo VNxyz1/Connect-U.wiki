@@ -189,8 +189,8 @@ Welcome to our team page!
   </tr>
 <tr>
     <td>Swift Programmierung</td>
-    <td>Überfachlich</td>
-    <td>???</td>
+    <td>Wahlpflicht</td>
+    <td>Entwicklung von nativen Apps unter IOS Umgebung.</td>
     <td align="center"></td>
     <td align="center">❎</td>
     <td align="center"></td>
