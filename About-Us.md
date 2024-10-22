@@ -13,7 +13,7 @@ Welcome to our team page!
       <div>
         <p>Role: Developer</p>
         <p>Expertise: Back- & Frontend-Development, Branding, Design, Unit-Testing, Datenbankstrukturen</p>
-        <p>Hobbies: Sport, Videospiele</p>
+        <p>Hobbies: Sport, Videospiele, Gitarre</p>
       </div>
     </td>
     <td align="center" valign="top">
