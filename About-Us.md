@@ -1,7 +1,4 @@
-Welcome to our team page!
 
-
----
 
 ## Meet the Team
 
@@ -18,9 +15,9 @@ Welcome to our team page!
     </td>
     <td align="center" valign="top">
       <img src="https://github.com/user-attachments/assets/d5add7b7-cc42-49e5-98ed-ce755b2f34dd" alt="Jan Weis" width="170" height="170"/><br />
-      <h3><b width="170">⠀⠀Jan Weis⠀⠀</b></h3>
+      <h3><b width="170">Jan Weis</b></h3>
       <div>
-        <p>⠀Role: Developer⠀</p>
+        <p>Role: Developer</p>
         <p>Expertise: Back- & Frontend Developer, Unit-Testing, e2e-Testing</p>
         <p>Hobbies: Kochen, Gaming, Triangel</p>
       </div>
