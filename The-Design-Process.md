@@ -1,0 +1,17 @@
+# Storymap
+The collected user stories of our project.
+ 
+![StoryMap_v1_281024](https://github.com/user-attachments/assets/0d276b6f-316d-4da7-bfa2-27d860d44cda)
+[The link to our miro board](https://miro.com/welcomeonboard/Y0lGaHZsM0t3eFVlWTJRRGlmR3pOZjV1ZXdib1phZ2lYZ284MUN2aXFmcnJtYWxpNXhCQkF1YVhVa0ZVSmI2V3wzNDU4NzY0NjAzMzI0MjMxNjg0fDI=?share_link_id=283615862662)
+
+# Sitemap
+
+A sitemap lists the important pages on a website, typically organized hierarchically.
+
+## Our first version
+![Sitemap scribble](https://github.com/user-attachments/assets/32a827c0-1f19-4bd4-a649-d58c83ff697b)
+
+
+## Our current digital version
+![SiteMapv1_281024](https://github.com/user-attachments/assets/1c4a441d-b7d1-4376-a38b-636067b89c9f)
+[The link to our miro board](https://miro.com/welcomeonboard/Y0lGaHZsM0t3eFVlWTJRRGlmR3pOZjV1ZXdib1phZ2lYZ284MUN2aXFmcnJtYWxpNXhCQkF1YVhVa0ZVSmI2V3wzNDU4NzY0NjAzMzI0MjMxNjg0fDI=?share_link_id=283615862662)
