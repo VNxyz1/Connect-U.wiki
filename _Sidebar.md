@@ -6,3 +6,7 @@
       - [Tina Haser](https://github.com/VNxyz1/Connect-U/wiki/About-Us#tina-haser)
       - [Vincent Neeb](https://github.com/VNxyz1/Connect-U/wiki/About-Us#vincent-neeb)
    - [Our Skills](https://github.com/VNxyz1/Connect-U/wiki/About-Us#our-skills)
+- **[The Design Process](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process)**
+   - [Story Map](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#storymap)
+   - [Sitemap](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#sitemap)
+
