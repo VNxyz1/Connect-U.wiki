@@ -12,3 +12,5 @@
 - **[The Marketing Process](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process)**
    - [PESTEL](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#pestel)
    - [SWOT](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#swot)
+   - [Target Group Analysis](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#target-group-analysis)
+   - [Competitors Analysis](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#competitors-analysis)
