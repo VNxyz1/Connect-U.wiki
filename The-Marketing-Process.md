@@ -1,5 +1,6 @@
-# PESTEL
+# PESTEL & SWOT
 
+## PESTEL
 Our PESTEL Analysis
 
 ### **P - Political:**
@@ -41,7 +42,7 @@ Our PESTEL Analysis
 - **Bildrechte und Urheberrecht**: Wenn Nutzer Bilder von Events hochladen, müssen Bildrechte beachtet werden. Connect-U sollte Nutzungsbedingungen haben, die sicherstellen, dass nur Bilder hochgeladen werden, die die Urheberrechte der Nutzer nicht verletzen (vgl. BMJ 2024).
 
 
-# SWOT
+## SWOT
 
 Our SWOT Analysis.
 
@@ -74,7 +75,7 @@ Our SWOT Analysis.
 4. **Wettbewerbsintensität**: Die Konkurrenz durch etablierte Plattformen und die ständige Innovation in der Eventbranche stellen eine Herausforderung dar, besonders wenn es um das Halten von Marktanteilen geht (vgl. Meetup 2024).
 
 
-## SWOT Matrix
+### SWOT Matrix
 
   | Chancen | Risiken
 -- | -- | --
@@ -84,7 +85,7 @@ Schwächen | 1. Abhängigkeit von Drittanbietern: Die Plattform nutzt externe AP
   | 2. Wettbewerbsdruck: Es gibt etablierte Plattformen wie MeetUp und Eventbrite.  Chancen: Die Expansion in internationale Märkte könnte die Plattform von der starken Konkurrenz auf dem heimischen Markt abheben und Wachstumschancen eröffnen (vgl. eventmasterbook – Magazin 2023). | 2. Wettbewerbsintensität: Der hohe Wettbewerbsdruck durch etablierte Plattformen wie MeetUp stellt ein erhebliches Risiko dar, da diese bereits eine starke Nutzerbasis haben (vgl. Meetup 2024).
 
 
-# List of sources for PESTEL & SWOT
+## List of sources for PESTEL & SWOT
 
 Appinio (2021): Was löst bei dir persönlich Stress oder Ängste aus?, in: Statista.
 https://de.statista.com/statistik/daten/studie/1296223/umfrage/umfrage-ausloeser-fuer-stress-und-aengste/
@@ -181,3 +182,115 @@ https://blog.marketingblatt.com/de/marketingkooperationen
 Zylinski, Ellen Marie (2023): Was ist Green Hosting?, in: Heise.
 https://www.heise.de/tipps-tricks/Was-ist-Green-Hosting-9201399.html
 (Abrufdatum 23.10.2024).
+
+# Target group analysis
+
+Die Zielgruppe von Connect-U, einer Web-App zur Planung sozialer Events, umfasst ausschließlich Personen in Deutschland und besteht überwiegend aus jungen Erwachsenen im Alter von **20 bis 39** Jahren (vgl. enbw 2021). Ein bedeutender Teil dieser Zielgruppe sind **Studierende oder Auszubildende** mit **geringem Einkommen** (vgl. enbw 2021). Im Jahr 2024 gaben 46 % der Zielgruppe an, unter moderater bis starker **Einsamkeit** zu leiden, wobei der Anteil der Frauen etwas höher lag als der der Männer (vgl. Bertelsmann 2024: 11). Vor allem in **städtischen Gebieten** besteht ein großer Wunsch nach sozialen Kontakten, der nach der Covid-19-Pandemie noch intensiver geworden ist (vgl. Bertelsmann 2024: 17). Diese Einsamkeit stellt eine ernsthafte Herausforderung für viele junge Erwachsene dar und verdeutlicht, dass Connect-U in der Lage ist, eine wichtige Lücke zu schließen, indem es soziale Interaktionen fördert und den Nutzern hilft, neue Kontakte zu knüpfen und bestehende Beziehungen zu stärken. Laut Dr. Anja Langness von der Bertelsmann Stiftung ist Einsamkeit bei jungen Menschen ein wachsendes Problem, das es zu adressieren gilt, um das allgemeine Wohlbefinden dieser Gruppe zu verbessern.
+
+Die Zielgruppe nutzt **soziale Medien** hauptsächlich, um **Freundschaften zu pflegen** und mit ihrem sozialen Umfeld in Kontakt zu bleiben (vgl. Vodafone Stiftung 2018). Die häufigsten Plattformen sind WhatsApp, Instagram und Snapchat, auf denen sie aktiv kommunizieren und ihre sozialen Beziehungen aufrechterhalten. Sie ist **täglich online, äußerst technikaffin und verfügt über ausgeprägte Technikkenntnisse** (vgl. Statistisches Bundesamt 2020a,b; VuMA 2019a,b). Erwachsene verbringen im Jahr 2020 durchschnittlich 215 Minuten pro Tag mit **Apps**, während die Nutzung des mobilen Webs bei lediglich 25 Minuten lag (vgl. eMarketer 2020). Diese Entwicklung verdeutlicht die wachsende Bedeutung von **mobilen Anwendungen** für die Zielgruppe von Connect-U, die zunehmend digitale Tools zur Planung und Durchführung ihrer sozialen Aktivitäten nutzt.
+
+Die Menschen, die Connect-U nutzen, sind größtenteils den expeditiven, adaptiv-pragmatischen und hedonistischen Sinus-Milieus zuzuordnen. Diese Zielgruppen sind technologieaffin, leben häufig in urbanen Räumen, suchen aktiv nach neuen sozialen Kontakten und Erlebnissen und greifen dabei verstärkt auf **digitale Tools** zurück, um ihr Leben effizienter und spannender zu gestalten (vgl. Sinus Institut 2024). Die App bietet ihnen eine Plattform, um gezielt Veranstaltungen zu planen und an Aktivitäten teilzunehmen, die ihren Interessen und Bedürfnissen entsprechen. 
+
+Zusätzlich zeigt sich, dass die sozialen Bedürfnisse dieser Altersgruppe eng mit ihrem **emotionalen Wohlbefinden** verknüpft sind. Einsamkeit kann negative Auswirkungen auf die psychische Gesundheit haben, was die Wichtigkeit von Connect-U unterstreicht. Die App könnte als wichtiges Instrument dienen, um die soziale Isolation zu verringern und ein Gefühl der Gemeinschaft zu fördern. Studien haben gezeigt, dass regelmäßige soziale Interaktionen das Glück und die Lebenszufriedenheit steigern können (vgl. Bertelsmann 2024). 
+
+## List of sources Target group analysis
+
+Bertelsmann Stiftung (2024):  Wie einsam sind junge Erwachsene im Jahr 2024? Ergebnisse einer repräsentativen Umfrage, in: Bertelsmann. https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/GenNow_Einsamkeit_Daten_06lay.pdf (23.10.2024).
+
+eMarketer (2020): Durchschnittliche tägliche Nutzungsdauer für In-App-Nutzung vs. Mobile-Web-Nutzung in den USA in den Jahren 2018 und 2019 sowie eine Prognose bis 2022 (in Minuten), in: Statista. https://de.statista.com/statistik/daten/studie/700329/umfrage/prognose-zur-nutzungsdauer-in-app-nutzung-vs-mobile-web-in-den-usa/
+
+enbw (2024): Statistiken und Fun Facts rund um den Umzug, in: enbw. https://www.enbw.com/blog/wohnen/umzug/fun-facts-rund-um-den-umzug/#:~:text=Insgesamt%20legen%20wir%20Deutschen%20bei,20%20und%2039%20Jahre%20alt. (23.10.2024).
+
+Sinus Institut (2024): Sinus-Milieus® Germany, in: Sinus Institut. ****https://www.sinus-institut.de/en/sinus-milieus/sinus-milieus-germany (23.10.2024).
+
+Statistisches Bundesamt (2020a): Anteil der Internetnutzer in Deutschland, die das Internet jeden Tag oder fast jeden Tag nutzen, nach Altersgruppen im Jahr 2019, in: Statista. https://de.statista.com/statistik/daten/studie/509226/umfrage/ an-teil-der-taegliche-internetnutzer-nach-altersgruppen-in-deutschland/ (23.10.2024).
+
+Statistisches Bundesamt (2020b): Anteil der Internetnutzer, die in den letzten drei Monaten Einkäufe und Bestellungen über das Internet getätigt haben, nach Altersgruppen in Deutschland im Jahr 2019, in: Statista. https://de.statista.com/statistik/daten/studie/28542/umfrage/nutzer-von-e-commerce-je-altersgruppe-im-jahr-2007/ (23.10.2024).
+
+Vodafone Stiftung Deutschland. (10. Oktober, 2018). Aus welchen Gründen nutzen Sie, wenn überhaupt, soziale Medien wie z. B. Facebook, Instagram, Twitter, Youtube?, in:*Statista*. https://de.statista.com/statistik/daten/studie/935136/umfrage/gruende-fuer-die-nutzung-von-social-media-durch-junge-menschen-in-deutschland/ (23.10.2024).
+
+VuMA (2019a): Generationen in Deutschland nach Zustimmung zu Aussagen über Technikaffinität und Technikkenntnisse im Jahr 2019, in: Statista. https://de.statista.com/statistik/daten/studie/1133513/umfrage/umfrage-zutechnikaffinitaet-und-technikkenntnissen-nach-generationen/ (23.10.2024).
+
+VuMa(2019b): Jugendliche in Deutschland nach Berufstätigkeit im Vergleich mit der Bevölkerung im Jahr 2019, in: Statista. https://de.statista.com/statistik/daten/studie/900419/umfrage/umfrage-in-deutschland-zur-berufstaetigkeit-der-jugendlichen/ (23.10.2024).
+
+## Requirement list
+
+1. Einfache und intuitive Bedienung
+2. Fokus auf soziale Interaktion und Verbindungen
+3. Events planen und verwalten
+4. Mobile-first Ansatz
+5. Geolokalisierung und standortbasierte Funktionen
+6. Datenschutz und Sicherheit
+7. Personalisierung und Anpassungsmöglichkeiten
+8. Interessenbasierte Anzeige/Feature Seite
+9. Integration von Belohnungssystemen oder Gamification
+
+# Competitors Analysis
+
+- Konkurrenten
+    - Meetup (Größte Ähnlichkeit, Fokus auf öffentliche Events) https://www.meetup.com/de-DE/
+    - [meinestadt.de](http://meinestadt.de/) und co. (Privat, anonym gehalten)https://home.meinestadt.de/
+    - Cvent, Eventzilla, Eventdex (Business)
+    - Meet5 https://www.meet5.de/
+
+
+Kriterien | Filterfunktion | Eventerstellung | Event- Detailseite | Event-Übersicht | Farbauswahl
+-- | -- | -- | -- | -- | --
+Meetup | - Filtermöglichkeiten, nach Distanz, Datum, Typ und Kategorie-Suchleiste auf Startseite | - Die Erstellung von einem Event ist nicht Kostenfrei und eher ausgelegt auf größere Events | - Events werden sehr detailliert beschrieben.- Events können kommentiert werden und diese Kommentare sind einsehbar- Standort und Eventzeitpunkt sind schwerer zu erkennen da sie sich kleingedruckt auf der rechten Seite befinden. | - kurz und prägnant,ausreichende Informationen zu den anstehenden Events.- Teilnehmer Anzahlen werden angezeigt und die verbleibenden Plätze ebenfalls. | -Website verfügt über einen sauberen Kontrast und wirkt harmonisch-Farben (Orange und Blau) wirken freundlich und einladend
+Meet5 | - Events lassen sich einfach suchen und nach Kategorien filtern-Such-Icon auf Startseite | -Profilbild muss vorher erstellt werden-Personenanzahl, Titel, Kategorie, Datum, Ort-Option ”nur auf meine Einladung”-Option nur für Frauen auswählen | - Eventanmeldung geht schnell und unkompliziert-Event Informationen sind kurz und knapp gehalten.-Events sind durch Kategorien eindeutig zuordbar. | - Events werden als 3er Reihe dargestellt (im WEB)- Kurze Prägnante Informationen -Teilnehmer Anzahl wird angezeigt | - Die Farben sind teilweise schlecht ausgewählt, da es die Lesbarkeit stark beeinträchtigt durch mangelnden Farbkontrast zwischen Text und Hintergrund
+meinestadt.de | - Kategorien lassen sich Filtern, je nach spezifischer Anfrage - Filtern nach Kategorien → bsp. Touren, Landschaft & natur, etc.- Kategorien können nochmal untergeordnet werden- Keine spezielle Label Funktion | - Keine Möglichkeiten in einigen Rubriken ein eigenes Event zu erstellen oder ein Konto anzulegen.-Komplizierter Aufbau | - Events werden detailliert angezeigt und enthalten viele Informationen wie beispielsweise Merkmale bei Radtouren/Höhenmetern.- Events haben einen Standort mit einer Karte | - Minimalistisch mit allen wichtigen informationen-Keine Teilnehmer Beschränkungen | -Gelb-Weiß, ausgegrautes Gelb-Design ist eher Retro und wirkt ansprechender für Ältere Nutzer
+Doodle | -nach Events kann nicht gesucht werden, man kann nur eingeladen werden | -Möglichkeit zur Terminabsprache, Gruppenevents & 1:1 Events-keine öffentlichen Events möglich-Titel, Anlass, mögliche Zeiten-Standort-individuelle Frage-pro: Teilnehmeranzahl, Frist | -genau dieselben Infos wie bei Eventerstellung-Kalender, bei dem mögliche Termine ausgewählt werden können | -keine Übersicht | -wenige Farben, grün als Akzentfarbe, teilweise blau -generell sehr unpersönlich, keine warmen Farben, wirkt kommerziell
+eventbrite | -nach Trending Searches suchen-Standort auswählen-Name-nach Kategorie filtern-Preis, Format-Suchleiste/Buttons für Kategorien auf Startseite | -Foto, Datum/Uhrzeit, Titel, Beschreibung-FAQs, Agenda kann hinzugefügt werden-Einmaliges oder wiederkehrendes Event | -selbe Infos wie bei Eventerstellung-relativ lange Beschreibung möglich-Tags -kurze Infos über Organisator | -Events sind auf Cards dargestellt-Followeranzahl, Titel, Preis, Bild & Datum-Karte mit Standort-Icons für Favorisieren & Teilen | -weiß, Akzentfarbe orange-blaue Komponenten-wirkt übersichtlich, gut lesbar & einladend
+
+## Analysis
+
+Für die Wettbewerbsanalyse von der Event-Planungs-App *“Connect-U”*  wurden fünf Wettbewerber ermittelt. Die verschiedenen Wettbewerber sind ebenfalls in der Event-Branche tätig und erlauben den Nutzern, sich bei Events als Teilnehmer hinzuzufügen oder selbst ein Event zu managen. Zur Analyse werden folgende Plattformen hinzugefügt: *“MeetUp”*, *“Meet5”*, *“[meinestadt.de](http://meinestadt.de/)”*, *“doodle”* und *“eventbrite”*. 
+
+Als Analysekriterien wurden unter anderem funktionelle Inhalte der Anbieter betrachtet, wie die Möglichkeit von Filteroptionen zur Suche von passenden Veranstaltungen, sowie das Erstellen von Events. Des Weiteren werden die Darstellungen der Events sowie deren Detailansicht analysiert und die Auswahl der Farben, welche von den verschiedenen Anbietern genutzt werden.
+
+Die Webseite *“MeetUp”* bietet eine große Vielfalt an **Filteroptionen.** Darunter fallen beispielsweise das Auswählen eines bestimmten Datums, einen beliebigen Typs, ob ein Event online stattfinden soll, Indoor oder Outdoor, wie weit ein Event entfernt sein darf und einer beliebigen Kategorie, welche die Suche weiter spezifizieren kann. Das **Erstellen von Events** ist für Nutzer nur möglich, wenn diese über einen Premium Account verfügen. Die **Event-Darstellung** ist übersichtlich und als Liste angeordnet, die einzelnen Listenelemente enthalten ausreichend Informationen für die Nutzer sowie eine Bemerkung, wie viele Personen noch an dem Event teilnehmen können. Auf der **Detaillierten Event-Darstellung** bekommen die Nutzer weitere Informationen zu dem Event und eine ausführliche Event-Beschreibung. Des Weiteren kann man die teilnehmenden Personen einsehen und die Hosts werden hervorgehoben. Bei der **Farbauswahl** entschied sich MeetUp für ein schlichtes Weiß, Aprikosenrot und einem Cyan-Blau. Dadurch wirkt die Seite minimalistisch und frisch. Die Kontraste sind sorgfältig gewählt und haben eine harmonische Wirkung (vgl. Meet Up 2024).
+
+*“[[meinestadt.de](http://meinestadt.de/)](http://meinestadt.de)”* verfügt über ein spezielles **Filtersystem**. Auf der Plattform ist es dem Nutzer möglich, zunächst ein Interessensgebiet auszuwählen. Daraufhin können sie in ihrer ausgewählten Rubrik spezifischer filtern. Das **Erstellen von Events** ist hier ebenfalls für normale Nutzer nicht möglich, da diese meist extern von Institutionen organisiert werden. Die **Darstellung der Events** erfolgt in einer 3xn Matrix in Form von Cards. Diese Cards beinhalten nur wenig Informationen wie Standort, Kategorie und Veranstalter. Die **Event-Detailansicht** hingegen bietet die Möglichkeit zwischen verschiedenen Reitern zu wechseln, um sich die Beschreibung, den Preis oder die Anfahrt anzeigen zu lassen. Bei den **Farben** nutzt die Plattform ein schlichtes Weiß kombiniert mit einem dunkleren und hellerem Gelbton. Die Farben harmonieren miteinander und wirken nicht störend (vgl. [meinestadt.de](http://meinestadt.de/) 2024).
+
+Auf der Plattform *“Meet5”* verfügt über eine einfache Suche mit **Filterfunktionen**, wobei hier nach spezifischen Kategorien gefiltert werden kann. Jedoch ist dies nur für Premiummitglieder möglich. Das Erstellen von Events ist nur freigeschaltet, wenn der Nutzer vorher ein Profilbild von sich hochgeladen hat. Danach kann der Nutzer seine eigenen **Events erstellen** und hat dabei ein großes Angebot zum Konfigurieren. Darunter fallen Teilnehmeranzahlen, private-, öffentliche Events oder Events nur für Frauen. Die **Darstellung der Events** sind auf der Web-Plattform als Cards in einer 3 x n Matrix dargestellt und enthalten einen Titel, Datum, Plätze sowie Host. Zudem wird gelabelt, ob das Event offen oder privat ist. Dies macht die Events sehr gut überschaubar für die Nutzer. Die **Event-Detailansicht** ist sehr aufschlussreich. Neben einer großen Karte mit dem Standort des Events bekommen die Nutzer eine ausführliche Beschreibung und eine präsente Card mit allen wichtigen Informationen wie Datum, Standort, Teilnehmern, Host und die Anmeldemöglichkeit. Die **Farbauswahl** der Plattform besteht aus einem schlichten Weiß und einem Aprikosen-rot. Die Farben wirken ebenfalls harmonisch in ihrem Kontrast, jedoch gibt es Schwierigkeiten in der Lesbarkeit der Titel der Event-Cards, da bei der Hintergrundwahl der Cards ein grau genutzt wird und dies den Farbverlauf etwas verschwimmen lässt (vgl. meet5 2024).
+
+Auf der Plattform “Doodle” gibt es weder eine **Filterunktion,** noch eine Möglichkeit nach einem Event zu suchen, da man hier lediglich zu Events eingeladen werden kann. Bei dem **Erstellen eines Events** wird ein Account benötigt. Danach kann der Nutzer ein Event für eine Gruppe oder eine Einzelperson erstellen. Bei der Erstellung kann ein Titel, eine Beschreibung, ein Datum, ein Standort und eine individuelle Frage hinzugefügt werden. Durch die individuelle Fragen wirken die Events persönlicher. Die Events können jedoch nur über Einladungen an Teilnehmern gewinnen. Eine gesamte **Event-Darstellung** ist daher nicht vorhanden. Die **Event-Detailseite** ist kurz und enthält nur die wichtigsten Informationen, sowie der individuellen Frage. Des Weiteren bietet sie die Möglichkeit einen Ausweichtermin anzunehmen, insofern der Host beim erstellen dies angeboten hat. Zudem kann das Event direkt zum Kalender hinzugefügt werden. Die **Farbauswahl** der Plattform ist kalt, da sich hier für ein schlichtes Weiß mit dunklem grün und hellem blau entschieden wurde. Dadurch entsteht ein klinisches Gefühl und es fühlt sich sehr unpersönlich an (vgl. Doodle 2024).
+
+Die Plattform *“eventbrite”* kann nach vielen verschiedenen Kategorien **gefiltert** werden, aber auch nach Preisen, Sprachen, und Währung. Dadurch können die Nutzer sehr spezifische Events finden. Bei der **Eventerstellung** kann der Nutzer zunächst auswählen, ob er ein schnelles Event oder ein Event im Event-Tool erstellen möchte. Im Event-Tool ist der Erstellprozess sehr umfangreich, neben den normalen Features wie Beschreibungen, Fotos, Datum oder Standort kann man im Tool auch Marketing hinzufügen oder seine Finanzen planen. Auch eine Bestellverwaltung kann eingerichtet werden. Das Tool macht das erstellen von Events jedoch auch sehr komplex und ist daher geeigneter für Großveranstaltungen. Die **Event-Darstellung** unterscheidet sich je nach Kategorie, die der Nutzer auswählt. Meistens sind die Events jedoch als Cards dargestellt, welche über einen Titel, ein Datum, Standort und einem Peis verfügen. Die **Eventdetailseite** beginnt mit einem großen Bild und dem Titel sowie der Möglichkeit, ein Ticket zu erwerben. Scrollt der Nutzer weiter, kann er sich die wichtigsten Informationen notieren. Darauffolgend werden noch eine Eventbeschreibung und Tags angezeigt. Die Farbauswahl von Eventbrite wirkt durch ihren weißen Hintergrund und ihre warm gewählte Aktzentfarben orange ebenfalls einladend und harmonisch (vgl. eventbrite 2024).
+
+Fazit
+
+Abschließend lässt sich sagen, dass eine umfangreiche **Filterfunktionalität** essentiell für die Suche nach einem spezifischen Event für die Nutzer ist. Diese sollte man einfach von der Startseite erreichen können. Man sollte mindestens nach Kategorien, Standort, Datum sowie nach diversen Tags filtern können, aber auch eine Freitext-Suche haben, um spezielle Events leichter zu finden. Diese Suche sollte ebenfalls nicht hinter einer Premiummitgliedschaft liegen, wie bei meet5. 
+
+Beim **Erstellen des Events** ist es wichtig, dass die Nutzer ihre Events mit Tags kennzeichnen, sofern diese öffentlich sind, und sie eine Teilnehmeranzahl festlegen können. Ebenfalls sollte man für das Erstellen von Events einen Account, sowie ein Profilbild haben müssen. Grundinformationen wie Titel, Datum und Beschreibung sollten ebenfalls hinzufügbar sein. Den Standort sollte man mit einem Umkreis angeben können, um das direkte Teilen von privaten Informationen zu vermeiden. Private Events sollten mit einem Link teilbar sein, ähnlich wie bei Doodle. Zudem sollte der Erstellprozess für Nutzer sich vom potentiellen Erstellprozess für Unternehmen in Komplexität unterscheiden, so wie dies bei Eventbrite geregelt ist. 
+
+Die **Darstellung von Events** sollte durch Cards erfolgen, welche die wichtigsten Informationen beinhalten. Hier sollte der Titel, die verbleibende Teilnehmeranzahl, der Standort und die Kategorie sowie ein Bild dargestellt werden, ähnlich wie bei Eventbrite oder Meet5. 
+
+Die **Event-Detailansicht** sollte alle Informationen enthalten, die beim Erstellen des Events mitgegeben wurden. Hier sollte ebenfalls eine Verlinkung zum Host existieren, sowie eine Karte mit Standort. Zudem sollte es hier den Nutzern ermöglicht werden, Events zu favorisieren und sich für ein Event einzutragen. 
+
+Bei der **Farbauswahl** sollte darauf geachtet werden, mit warmen Farben, wie gelb oder orange, zu arbeiten. Diese wirken persönlicher und freundlicher, und geben ein einladendes Gefühl. Orientiert werden sollte sich hier an der Farbgebung von meetup oder eventbrite. 
+
+## List of sources
+
+doodle (2024): Professionelle Terminplanung leicht gemacht, in: doodle. https://doodle.com/de/ (abgerufen am: 25.10.2024).
+
+Eventbrite (2024): Discover the Best Local Events & Things to Do, in: Eventbrite. https://www.eventbrite.com/ (abgerufen am: 25.10.2024).
+
+Meet5 (2024): Lerne neue Leute in deiner Umgebung kennen!, in: Meet5. ****https://www.meet5.de/ (abgerufen am: 25.10.2024).
+
+Meetup (2024): The people platform—Where interests become friendships, in: Meetup. https://www.meetup.com/ (abgerufen am: 25.10.2024).
+
+[[meinestadt.de](http://meinestadt.de/)](http://meinestadt.de) (2024): Dein Portal für Gießen – schön, dass du da bist, in: [meinestadt.de](http://meinestadt.de/). https://home.meinestadt.de/giessen (abgerufen am: 25.10.2024).
+
+## Requirement list
+
+1. Umfassende Filtermöglichkeiten
+2. Einfache Event-Erstellung für alle Nutzer
+3. Keine Premium-Schranken für essentielle Funktionen
+4. Zwei unterschiedliche Event-Erstellprozesse (privat/öffentlich)
+5. Ansprechende Event-Darstellung mit allen Informationen
+6. Detaillierte Event-Ansicht
+7. Verknüpfung mit Host-Profilen
+8. Kalender-Integration und Erinnerungsfunktion
+9. Personalisierbare Erlebnisse und Gamification
+10. Klare und warme Farbgebung
