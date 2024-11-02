@@ -84,7 +84,7 @@ Schwächen | 1. Abhängigkeit von Drittanbietern: Die Plattform nutzt externe AP
   | 2. Wettbewerbsdruck: Es gibt etablierte Plattformen wie MeetUp und Eventbrite.  Chancen: Die Expansion in internationale Märkte könnte die Plattform von der starken Konkurrenz auf dem heimischen Markt abheben und Wachstumschancen eröffnen (vgl. eventmasterbook – Magazin 2023). | 2. Wettbewerbsintensität: Der hohe Wettbewerbsdruck durch etablierte Plattformen wie MeetUp stellt ein erhebliches Risiko dar, da diese bereits eine starke Nutzerbasis haben (vgl. Meetup 2024).
 
 
-# Quellenverzeichnis for PESTEL & SWOT
+# List of sources for PESTEL & SWOT
 
 Appinio (2021): Was löst bei dir persönlich Stress oder Ängste aus?, in: Statista.
 https://de.statista.com/statistik/daten/studie/1296223/umfrage/umfrage-ausloeser-fuer-stress-und-aengste/
