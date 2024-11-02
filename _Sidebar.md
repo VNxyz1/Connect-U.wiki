@@ -10,5 +10,5 @@
    - [Story Map](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#storymap)
    - [Sitemap](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#sitemap)
 - **[The Marketing Process](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process)**
-   - [PESTEL](https://github.com/VNxyz1/Connect-U/wiki/TThe-Marketing-Process#our-pestel-analysis)
-   - [SWOT](https://github.com/VNxyz1/Connect-U/wiki/TThe-Marketing-Process#our-swot-analysis)
+   - [PESTEL](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#pestel)
+   - [SWOT](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#swot)
