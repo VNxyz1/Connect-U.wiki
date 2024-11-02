@@ -1,4 +1,6 @@
-# Our PESTEL Analysis:
+# PESTEL
+
+Our PESTEL Analysis
 
 ### **P - Political:**
 
@@ -39,7 +41,9 @@
 - **Bildrechte und Urheberrecht**: Wenn Nutzer Bilder von Events hochladen, müssen Bildrechte beachtet werden. Connect-U sollte Nutzungsbedingungen haben, die sicherstellen, dass nur Bilder hochgeladen werden, die die Urheberrechte der Nutzer nicht verletzen (vgl. BMJ 2024).
 
 
-# Our SWOT Analysis
+# SWOT
+
+Our SWOT Analysis.
 
 ### Stärken
 
