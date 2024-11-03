@@ -354,7 +354,7 @@ Durch diese Partnermarketing-Strategie wird nicht nur die lokale Bekanntheit von
 
 # Monetization
 
-## Monetarisierungsstrategien
+## Monetizing Strategy
 
 **In-Feed-Ads im Event-Feed:**
 
@@ -385,11 +385,8 @@ Für Teilnehmer eines Events wird auf den jeweiligen Event-Seiten personalisiert
 - **Erweiterte Statistik- und Management-Tools:** Premium-Nutzer erhalten Zugriff auf umfassende Analysen, die Event-Organisatoren detaillierte Einblicke in Teilnehmerzahlen, Feedback und andere relevante Metriken bieten. Diese Daten helfen dabei, zukünftige Events besser zu planen und zu optimieren.
 - **Werbefreiheit:** Nutzer, die auf die Premium-Version umsteigen, profitieren zudem von einer werbefreien Nutzung der App, was das Gesamterlebnis weiter verbessert.
 
-### Quellen
 
-https://zorgle.co.uk/how-ads-impact-user-experience/
-
-## Preisstrategie
+## Pricing Strategy
 
 ### Preismodell für die **Premium-Version**
 
