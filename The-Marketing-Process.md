@@ -294,3 +294,147 @@ Meetup (2024): The people platform—Where interests become friendships, in: Mee
 8. Kalender-Integration und Erinnerungsfunktion
 9. Personalisierbare Erlebnisse und Gamification
 10. Klare und warme Farbgebung
+
+# Marketing Strategy
+
+- Ergänzungen
+    
+    Guerilla Marketing (wenig Budget, Überraschungseffekt)
+    
+    Empfehlungsmarketing (Werbepartner)
+    
+    Online-Marketing(SEO)
+    
+
+### **Sticker-Kampagne:**
+
+In deutschen Studentenstädten wird eine breit angelegte **Sticker-Kampagne** im Rahmen einer **Guerilla-Marketing-Strategie** durchgeführt, um die Bekanntheit von Connect-U zu steigern und die Zielgruppe direkt zu erreichen. Mit geringem Budget setzt diese Strategie auf kreative und aufmerksamkeitsstarke Werbemethoden, um die Zielgruppe in ihrem Alltagsumfeld zu überraschen und neugierig zu machen. Die Sticker werden an hochfrequentierten Orten verteilt und tragen verschiedene eingängige Werbeslogans, die die Vorteile der App in der Eventplanung hervorheben. Beispiele für mögliche Slogans sind:
+
+- „Connect-U. Der unkomplizierte Planer für deinen Grillabend.“
+- „Vermeide die 10te WhatsApp-Gruppe. Hol dir Connect-U.“
+
+Ein QR-Code auf jedem Sticker führt direkt zur Landingpage von Connect-U, wo Nutzer die App kennenlernen und sich direkt anmelden können. Dieser QR-Code verstärkt den Überraschungseffekt und die Neugier, da er eine schnelle und einfache Möglichkeit zur Interaktion bietet.
+
+Die Sticker werden auf zwei Wegen verteilt:
+
+1. **Direktverteilung durch das Connect-U-Team:** In Studentenvierteln, Universitäten und beliebten Treffpunkten verteilt das Team die Sticker persönlich und tritt so in direkten Kontakt mit der Zielgruppe.
+2. **Kooperation mit Fachschaften:** Zusätzlich werden Pakete mit Stickern an Fachschaften von Universitäten und Hochschulen geschickt, in der Hoffnung, dass diese das Produkt positiv aufnehmen und die Sticker freiwillig unter den Studierenden verbreiten.
+
+Diese Guerilla-Marketing-Strategie zielt darauf ab, die Sichtbarkeit von Connect-U zu erhöhen und durch direkte Ansprache in einem relevanten Umfeld wie Universitäten eine schnelle Nutzerakzeptanz zu erreichen.
+
+### **Empfehlungsmarketing mit Werbepartnern:**
+
+Um die Reichweite und Bekanntheit von Connect-U zu steigern, wird eine kombinierte **Empfehlungsmarketing- und Social-Media-Marketing-Strategie** implementiert. Dafür werden gezielt Influencer und Content-Creator aus dem Hochschul- und Studentenbereich als Werbepartner eingebunden. Diese Influencer teilen authentische Erfahrungsberichte und ihre persönlichen Erlebnisse mit der App und sprechen so ihre große, relevante Followerschaft auf Plattformen wie Instagram, TikTok und YouTube direkt an.
+
+Durch gezielte Social-Media-Beiträge und -Stories wird Connect-U in die Alltagswelten der Studierenden integriert. Die Influencer posten regelmäßig Inhalte, in denen sie die App für Eventplanung, Gruppenaktivitäten oder spontane Treffen im Alltag demonstrieren. Die Social-Media-Kampagne umfasst:
+
+1. **Kurzvideos und Tutorials:** Die Influencer erstellen kurze, einprägsame Videos und Schritt-für-Schritt-Tutorials, in denen sie den Nutzen und die einfache Bedienung der App präsentieren. Diese Videos zeigen die Eventplanung in Aktion, was eine schnelle und intuitive Einführung in die App ermöglicht.
+2. **Interaktive Inhalte und Challenges:** Um die Follower aktiv einzubinden, starten die Influencer Challenges und Umfragen. Zum Beispiel könnten sie eine "Organize Your Next Event"-Challenge auf TikTok initiieren, bei der Follower eingeladen werden, ihre eigenen Events mit Connect-U zu planen und zu teilen. Durch Hashtags und Tags wird die Reichweite dieser Challenges erhöht und eine starke Community um Connect-U aufgebaut.
+3. **Exklusive Promo-Codes:** Jeder Influencer erhält einen individuellen Promo-Code, der den Followern Zugang zu exklusiven Features oder Belohnungen auf Connect-U bietet. Dadurch werden die Follower zusätzlich motiviert, die App herunterzuladen und auszuprobieren.
+
+Diese Empfehlung durch Influencer kombiniert mit gezielten Social-Media-Marketingmaßnahmen wirkt besonders authentisch, da die Zielgruppe den Influencern vertraut und sich mit deren Alltagsleben identifizieren kann. Durch die Kombination von Empfehlungsmarketing und Social-Media-Marketing entsteht eine besonders starke Ansprache junger Menschen in ihrem gewohnten Umfeld. So wird eine schnelle und hohe Reichweite erzielt, die Connect-U als die zentrale Eventplanungs-App für Studierende etabliert.
+
+### **Lokale Bekanntheit durch Kooperationen mit Event-Locations**
+
+*Diese Strategie soll in Kraft treten, sobald das Produkt ein Jahr auf dem Markt ist.*
+
+Sobald eine bestimmte Verbreitung von Connect-U in einer Stadt erreicht ist (z.B. ein bestimmter Prozentsatz der Anwohner), wird ein **Partnermarketing-Programm** zur Zusammenarbeit mit lokalen Veranstaltungsorten gestartet, die regelmäßig Events ausrichten. Ziel dieser Partnerschaft ist es, die Marke Connect-U gemeinsam mit diesen Locations bekannt zu machen und die Plattform als zentrale Anlaufstelle für Eventplanung zu etablieren. Dafür werden **Connect-U Showcase-Pakete** an ausgewählte Orte gesendet.
+
+**Inhalt des Pakets:**
+
+1. **Vorgedruckter Sticker** im Stil bekannter Empfehlungsportale wie Tripadvisor, auf dem steht: „**<Name der Lokalität>: Schau dir die Events, die hier stattfinden, über Connect-U an.**“
+    
+    Ein auf dem Sticker integrierter QR-Code leitet die Betreiber der Lokalität direkt zur Erstellung eines Connect-U Business-Accounts und ermöglicht so die einfache Teilnahme an der Partnerschaft.
+    
+2. **Broschüren**, die die Funktionsweise und die Vorteile von Connect-U erläutern und sowohl für Veranstalter als auch für Eventteilnehmer die wichtigsten Informationen bereitstellen.
+
+Nach der Erstellung des Business-Accounts führt derselbe QR-Code die Kunden direkt auf die Profilseite der Lokalität bei Connect-U. So wird der Sticker zum zentralen Werbemittel, das den direkten Zugang zu den aktuellen Events des Veranstaltungsortes bietet und die Events für Nutzer leicht zugänglich macht.
+
+Durch diese Partnermarketing-Strategie wird nicht nur die lokale Bekanntheit von Connect-U gesteigert, sondern auch eine direkte Verbindung zwischen Event-Locations und Nutzern geschaffen, was die Plattform als unverzichtbaren Eventplaner in der Region etabliert.
+
+# Monetization
+
+## Monetarisierungsstrategien
+
+**In-Feed-Ads im Event-Feed:**
+
+Im Event-Feed, der als zentrale Suchseite für Events fungiert, werden native In-Feed-Ads geschaltet. Diese Anzeigen erscheinen optisch im gleichen Stil wie die Event-Einträge, sodass sie sich nahtlos in den Feed einfügen und den Nutzerfluss nicht unterbrechen. Dies steigert die Wahrscheinlichkeit einer Interaktion, da die Anzeigen als wertvolle Eventvorschläge wahrgenommen werden können.
+
+**Werbung bei der Eventerstellung:**
+
+Während des Event-Erstellungsprozesses können relevante Werbeeinblendungen geschaltet werden, die gezielt Dienstleistungen oder Produkte anbieten, die für die Veranstaltungsplanung nützlich sind:
+
+- **Zwischen den Schritten:** Nach Abschluss der ersten Anpassungsseite erscheint eine kurze Werbeanzeige. Diese Einblendung könnte z.B. lokale Partner, Dekorationsdienstleister oder Catering-Services vorstellen und einen direkten Mehrwert für die Eventplaner bieten.
+- **Sponsored Suggestions am Abschluss:** Direkt unter der finalen „Speichern“-Schaltfläche wird ein Bereich mit „Sponsored Suggestions“ eingeblendet. Hier werden gezielt Dienstleistungen empfohlen, die zur Event-Kategorie oder zum Standort passen – zum Beispiel Fotografen für Geburtstagsfeiern oder Mietservices für Outdoor-Veranstaltungen. Diese Vorschläge bieten Nutzern hilfreiche Inspiration und schränken die User-Experience möglichst wenig ein.
+
+**Personalisierte Bannerwerbung auf Event-Seiten:**
+
+Für Teilnehmer eines Events wird auf den jeweiligen Event-Seiten personalisierte Bannerwerbung eingeblendet. Diese Werbung könnte auf den Interessen und bisherigen Teilnahmen der Nutzer basieren, um die Relevanz der Anzeigen zu maximieren. Durch die gezielte Platzierung auf den Event-Seiten, die oft wiederholt aufgerufen werden, wird ein erhöhter page view count erzielt, während Nutzern relevante Inhalte angeboten werden.
+
+**Connect-U Business:**
+
+**Connect-U Business** bietet Unternehmen eine werbefreie Plattform zur Promotion ihrer Events. Firmen können ihre Veranstaltungen gezielt über Connect-U bewerben und erhalten bevorzugte Sichtbarkeit in den Event-Listings. Diese Option ermöglicht es Unternehmen, ihre Zielgruppe direkt zu erreichen und die Teilnahme an ihren Events zu steigern, ohne sich mit Anzeigen im Feed auseinandersetzen zu müssen.
+
+**Freemium-Modell:**
+
+**Kostenloser Basiszugang:** Die grundlegenden Funktionen der App werden kostenfrei angeboten. Nutzer können private Events mit Freunden planen und an öffentlichen Events teilnehmen, ohne eine Gebühr zu zahlen.
+
+**Premium-Features:** Um zusätzliche Funktionen zu nutzen, können Nutzer auf ein Abonnement umsteigen oder einmalige In-App-Käufe tätigen. Die Premium-Optionen umfassen:
+
+- **Erweiterte Event-Planungsfunktionen:** Hierzu gehören verbesserte Umfrageoptionen, detailliertere Aufgabenverteilungen sowie die Möglichkeit, eine größere Teilnehmerzahl für Events zu verwalten. Diese Funktionen erleichtern die Organisation und erhöhen die Effizienz der Eventplanung.
+- **Erweiterte Statistik- und Management-Tools:** Premium-Nutzer erhalten Zugriff auf umfassende Analysen, die Event-Organisatoren detaillierte Einblicke in Teilnehmerzahlen, Feedback und andere relevante Metriken bieten. Diese Daten helfen dabei, zukünftige Events besser zu planen und zu optimieren.
+- **Werbefreiheit:** Nutzer, die auf die Premium-Version umsteigen, profitieren zudem von einer werbefreien Nutzung der App, was das Gesamterlebnis weiter verbessert.
+
+### Quellen
+
+https://zorgle.co.uk/how-ads-impact-user-experience/
+
+## Preisstrategie
+
+### Preismodell für die **Premium-Version**
+
+**1. Monatliches Abonnement:**
+
+- **Preis:** 4,99 € pro Monat
+- **Leistungen:**
+    - Zugang zu erweiterten Event-Planungsfunktionen
+    - Erweiterte Umfrageoptionen und detailliertere Aufgabenverteilungen
+    - Keine Werbeanzeigen in der App
+    - Zugriff auf erweiterte Statistik- und Management-Tools
+
+**2. Jährliches Abonnement:**
+
+- **Preis:** 49,99 € pro Jahr (entspricht 4,16 € pro Monat)
+- **Leistungen:**
+    - Alle oben genannten Leistungen
+    - Erhöhung der maximalen Teilnehmerzahl für Events
+    - Einmalige Rabatte auf In-App-Käufe (z. B. Event-Werbung, zusätzliche Statistiken)
+
+### Preismodell für **Connect-U Business**
+
+**1. Monatliches Abonnement:**
+
+- **Preis:** 39,99 € pro Monat
+- **Leistungen:**
+    - Bevorzugte Anzeige von Events in der Event-Liste
+    - Möglichkeit zur Promotion von bis zu 5 Events pro Monat (Die Promotion zusätzlicher Events kostet 40% Weniger als ohne Business Account)
+    - Zugang zu speziellen Unternehmens-Analytics (z. B. Teilnehmerzahlen, Demografie)
+    - Unterstützung bei der Event-Planung durch ein dediziertes Kundenserviceteam
+    - Zugriff auf exklusive Webinare und Schulungen für die Event-Optimierung
+
+**2. Jährliches Abonnement:**
+
+- **Preis:** 399,99 € pro Jahr (entspricht 33,33 € pro Monat)
+- **Leistungen:**
+    - Alle oben genannten Leistungen
+    - Möglichkeit zur Promotion von bis zu 10 Events pro Monat (Die Promotion zusätzlicher Events kostet 60% Weniger als ohne Business Account)
+    - 10% Rabatt auf weitere Event-Promotionen oder Zusatzdienste
+
+**3. Individuelle Unternehmenslösungen:**
+
+- **Preis:** Auf Anfrage
+- **Leistungen:**
+    - Anpassbare Pakete, die auf die spezifischen Bedürfnisse großer Unternehmen zugeschnitten sind
+    - Unbegrenzte Event-Promotionen
+    - Umfassende Analytics und Reporting-Funktionen
+    - Exklusive Partnerschaften und Werbemöglichkeiten
