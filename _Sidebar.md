@@ -10,6 +10,7 @@
    - [Story Map](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#storymap)
    - [Sitemap](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#sitemap)
 - **[The Marketing Process](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process)**
+   - [Business Idea](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#business-idea)
    - [PESTEL](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#pestel)
    - [SWOT](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#swot)
    - [Target Group Analysis](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#target-group-analysis)
