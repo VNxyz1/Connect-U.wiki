@@ -14,6 +14,6 @@
    - [SWOT](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#swot)
    - [Target Group Analysis](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#target-group-analysis)
    - [Competitors Analysis](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#competitors-analysis)
-   - [Marketing Plan](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#marketing-plan)
+   - [Marketing Strategy](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#marketing-strategy)
    - [Monetization](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#monetization)
 
