@@ -17,4 +17,7 @@
    - [Competitors Analysis](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#competitors-analysis)
    - [Marketing Strategy](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#marketing-strategy)
    - [Monetization](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#monetization)
+- **[The Development Journey](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey)**
+   - [Branching](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey#branching)
+
 
