@@ -1,12 +1,12 @@
 ## Branching
 
-<img src="https://github.com/user-attachments/assets/0107f731-bbad-43f2-a2de-6e7cc71445cf" width="900px" />
+<img src="https://github.com/user-attachments/assets/17004c4a-c4ad-457f-a9a3-0338910abe93" width="900px" />
 
 
 ### Naming Conventions
-- Feature branch: `feature/[ticketid]-[title]`
-- Bugfix: `fix/[ticketid]-[title]`
-- Release: `release/[version]`
+- Feature branch: `feature/<ticketid>-<title>`
+- Bugfix: `fix/<ticketid>-<title>`
+- Release: `release/<version>`
 
 **Example branch from ticket:**
 `feature/430-implementing-language-file`
