@@ -25,6 +25,30 @@ So far, **ONE** user story has been fully implemented.
 The functions from the backend, such as Create Event, still need to be implemented in the frontend. Sockets also need to be implemented. Displaying events must be enabled in both the backend and frontend for all events, including those created by the user and as a guest. This requires a detailed view as well as a card view. Additionally, users must be able to register for events.
 
 
+### Week two
+#### Working hours
+![WorkingHours - Sprint1 Week1](https://github.com/user-attachments/assets/04c93014-9d8b-40fd-b216-fdcc2b7b1f3c)
+
+
+#### Time expenditure
+![Time expenditure - Sprint1 Week2](https://github.com/user-attachments/assets/08c99253-26e8-4292-b5e5-597edf8ee1d7)
+
+#### Burndown
+![Burndown - Sprint1 Week2](https://github.com/user-attachments/assets/113546bc-60ec-424f-8e49-148645d5bf04)
+
+#### What's done?
+All tickets related to the **backend** are ready, such as reading events (your own and joined), event details, as well as creating requests and joining events. I am
+The login function was further adapted to the **frontend** and sockets were implemented. Navbar and
+footer were mostly added. Creating events and creating users were quickly and completely
+implemented. **Multilingualism** was also implemented in the frontend. **Legal**
+**texts** such as legal disclosure, privacy policy and terms and conditions were written.
+
+So far, **ONE** user story has been completely implemented.
+
+#### What do we do next?
+The Create User and Event functions must be fully implemented in the frontend. Reading created and joined events must also be possible in the frontend. The details page must be completed and the option to join/request an event must be available. The legal texts must also be available on the website.
+
+
 ## Sprint 2
 
 
