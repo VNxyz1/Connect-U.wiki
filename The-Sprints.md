@@ -1,8 +1,6 @@
 ## Sprint 1
 
 
-### Start
-
 For Sprint 1, a velocity of 63 story points was estimated. It included 69 tickets on the project development board and 12 user stories on the project management board.
 
 
@@ -27,7 +25,7 @@ The functions from the backend, such as Create Event, still need to be implement
 
 ### Week two
 #### Working hours
-![WorkingHours - Sprint1 Week1](https://github.com/user-attachments/assets/04c93014-9d8b-40fd-b216-fdcc2b7b1f3c)
+![WorkingHours - Sprint1 Week2](https://github.com/user-attachments/assets/04c93014-9d8b-40fd-b216-fdcc2b7b1f3c)
 
 
 #### Time expenditure
@@ -48,8 +46,65 @@ So far, **ONE** user story has been completely implemented.
 #### What do we do next?
 The Create User and Event functions must be fully implemented in the frontend. Reading created and joined events must also be possible in the frontend. The details page must be completed and the option to join/request an event must be available. The legal texts must also be available on the website.
 
+### Week three 
+#### Working hours
+![WorkingHours - Sprint1 Week3](https://github.com/user-attachments/assets/85cf4512-708f-4a6e-898f-b4852638695d)
+
+#### Time expenditure
+![Time expenditure - Sprint1 Week3](https://github.com/user-attachments/assets/3dfc0daf-9e26-4318-a8ae-821d4e09c7d1)
+
+#### Burndown
+![Burndown - Sprint1 Week3](https://github.com/user-attachments/assets/e0d99967-ea8f-4d0d-9bc2-c316ba01c3f3)
+
+#### What's done?
+Registration has been fully implemented. The event details page is displayed in the **frontend** and
+you can register for events/send a request. The navbar has been revised and the
+layout adjusted. Terms and conditions, legal notice and data protection have also been added. A user
+can now see all the events they have created and registered for. The next sprint has been planned.
+
+All user stories have been implemented.
 
 ## Sprint 2
+
+
+For Sprint 2, a velocity of 62 story points was estimated. It included 67 tickets on the project development board and 13 user stories on the project management board.
+
+
+### Week one
+#### Working hours
+![WorkingHours - Sprint2 Week1](https://github.com/user-attachments/assets/d557ca9c-40f0-4d61-a79a-0c008d8ba907)
+
+#### Time expenditure
+![Time expenditure - Sprint2 Week1](https://github.com/user-attachments/assets/3eb7fec2-4ca1-4a85-9bb7-967f879e494e)
+
+#### Burndown
+![Burndown - Sprint2 Week1](https://github.com/user-attachments/assets/5e637a2f-238d-452a-b201-99c06016f6bc)
+
+#### What's done?
+Bugs and styling from the last sprint have been improved and fixed. The mockups for tickets
+from Sprint 2 have been implemented. Logout has been fully implemented, as has the My-Space
+page. In the backend, the logic of event requests has been fully implemented, as well as the viewing and
+editing of user data. You can also read the event participants and host data.
+The details page and registration for an event in the frontend are also visually blocked if you are
+not logged in.
+
+#### What do we do next?
+The functions implemented in the backend must be implemented in the frontend (requests, profile). Lists and surveys must be implemented in the backend and frontend, as well as the tags for events and users. Unsubscribe from an event must be implemented.
+
+### Week two
+#### Working hours
+![WorkingHours - Sprint2 Week2](https://github.com/user-attachments/assets/39f92a69-d6c4-4ada-8847-b64acd70c7a5)
+
+#### Time expenditure
+![Time expenditure - Sprint2 Week2](https://github.com/user-attachments/assets/944292bc-16a2-46dc-8499-6725185682b7)
+
+#### What's done?
+The routing for the event detail page has been reworked. Lists can be created and displayed. The event status is displayed in the corresponding areas. The upcoming events are displayed on the home page. The profile can be viewed and edited. Event requests can be sent and accepted.
+
+The complete logic for lists and surveys is implemented in the backend.
+
+#### What do we do next?
+Surveys and lists must work in the frontend. Tags can be specified for events. Event participants and host can be displayed.
 
 
 ## Sprint 3
