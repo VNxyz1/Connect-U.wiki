@@ -41,6 +41,10 @@ $$
 - **fb**: Bonus from friends attending the event
 
 
+## Example array
+![example image array 1](https://github.com/user-attachments/assets/3482cc45-4a58-4423-a7b7-a3d21ad1cdf8)
+![example image array 2](https://github.com/user-attachments/assets/8103e79a-a1f7-4b8e-b713-e0d421ecf94e)
+
 
 ## Sources for Recommendation Algorithms
 - [https://datasolut.com/wiki/recommender-engine/](https://datasolut.com/wiki/recommender-engine/)
