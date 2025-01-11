@@ -12,7 +12,8 @@
 - **Tags**: 10%
 - **Location**: 50%
 
-
+### **Friends attending or hosting the event**
+If one or more friends are attending or hosting an event, this adds a multiplier of 10% to the relevance score.
 
 ## Rating Matrix
 
