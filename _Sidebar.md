@@ -19,6 +19,7 @@
    - [Monetization](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#monetization)
 - **[The Development Journey](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey)**
    - [Branching](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey#branching)
+   - ["For You"-Page Algorithm](https://github.com/VNxyz1/Connect-U/wiki/The-%22For-You%22%E2%80%90Page-algorithm)
 - **[The Sprints](https://github.com/VNxyz1/Connect-U/wiki/The-Sprints)**
    - [Sprint 1](https://github.com/VNxyz1/Connect-U/wiki/The-Sprints#sprint-1)
    - [Sprint 2](https://github.com/VNxyz1/Connect-U/wiki/The-Sprints#sprint-2)
