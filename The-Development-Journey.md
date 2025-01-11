@@ -13,5 +13,9 @@
 
 ![Example Ticket](https://github.com/user-attachments/assets/f6a4b74e-6463-47a1-bf08-d4c8ae4073cd)
 
+#### Sources
+- [https://www.geeksforgeeks.org/how-to-naming-conventions-for-git-branches/](https://www.geeksforgeeks.org/how-to-naming-conventions-for-git-branches/)
+- [https://graphite.dev/guides/git-branch-naming-conventions](https://graphite.dev/guides/git-branch-naming-conventions)
+
 ### Rules
 The branches are protected by a GitHub ruleset. Changes to the `main` and `dev` branches can only be made via a pull request, which must be reviewed by at least two developers. There are also checks in place for testing, linting, and formatting that must pass before a pull request can be approved. Changes to the `main` branch are automatically published to the container registry.
