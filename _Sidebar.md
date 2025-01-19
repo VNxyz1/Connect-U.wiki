@@ -9,6 +9,9 @@
 - **[The Design Process](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process)**
    - [Story Map](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#storymap)
    - [Sitemap](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#sitemap)
+   - [Moodboard](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#moodboard)
+   - [Wireframes](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#wireframes)
+   - [Mockup](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#mockup)
 - **[The Marketing Process](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process)**
    - [PESTEL](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#pestel)
    - [SWOT](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#swot)
