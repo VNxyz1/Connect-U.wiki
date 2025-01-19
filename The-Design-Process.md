@@ -17,7 +17,6 @@ A sitemap lists the important pages on a website, typically organized hierarchic
 [The link to our miro board](https://miro.com/welcomeonboard/Y0lGaHZsM0t3eFVlWTJRRGlmR3pOZjV1ZXdib1phZ2lYZ284MUN2aXFmcnJtYWxpNXhCQkF1YVhVa0ZVSmI2V3wzNDU4NzY0NjAzMzI0MjMxNjg0fDI=?share_link_id=283615862662)
 
 # Moodboard
-
-[moodboard.pdf](https://github.com/user-attachments/files/18469123/moodboard.pdf)
+![moodboard](https://github.com/user-attachments/assets/90629f41-697d-4f61-b86a-04b2736d42ea)
 
 
