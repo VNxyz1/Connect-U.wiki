@@ -1,3 +1,8 @@
+## Our Database-Structure Diagram
+
+![image](https://github.com/user-attachments/assets/2a3b6937-a525-4413-bc22-45fdeda80683)
+
+
 ## Branching
 
 <img src="https://github.com/user-attachments/assets/17004c4a-c4ad-457f-a9a3-0338910abe93" width="900px" />
