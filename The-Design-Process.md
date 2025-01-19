@@ -26,7 +26,7 @@ A sitemap lists the important pages on a website, typically organized hierarchic
 ## Mockup
 ![screenshot](https://github.com/user-attachments/assets/6a9f9a7d-4554-4bdd-8b72-9ce69d610c19)
 
-[See in Figma] (https://www.figma.com/design/9DzufsULuKwqymcm3kvgSQ/Wireframes?node-id=94-923&t=EovtLxhP6GLk4JHt-1)
+[See in Figma](https://www.figma.com/design/9DzufsULuKwqymcm3kvgSQ/Wireframes?node-id=94-923&t=EovtLxhP6GLk4JHt-1)
 
 
 
