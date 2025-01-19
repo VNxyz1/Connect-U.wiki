@@ -7,193 +7,191 @@ Our PESTEL Analysis
 
 ### **P - Political:**
 
-- **Subventionen für junge Unternehmen:** Viele Regierungen bieten Subventionen und Förderprogramme an, um Startups zu unterstützen. Diese finanziellen Hilfen können entscheidend für die Entwicklung und das Wachstum eines Unternehmens sein, insbesondere in der Anfangsphase (vgl. Hessen Agentur GmbH 2024).
-- **Versammlungsgesetze und Event-Anmeldepflichten**: In vielen Ländern gibt es Vorschriften zur Anmeldung von Versammlungen ab einer bestimmten Personenzahl. In Deutschland müssen beispielsweise Veranstaltungen “unter freiem Himmel mit einer unfesten Anzahl an Personen” im Vorfeld genehmigt werden. Dies kann sich auf die Organisation öffentlicher Events in der Web-App auswirken (vgl. Bundesministerium der Justiz 2020).
-- **Regelungen bei Pandemien (z. B. Corona-Schutzverordnungen)**: Auch wenn die Corona-Schutzverordnungen aktuell nicht mehr in Kraft sind, hat die Pandemie gezeigt, dass Regierungen schnell Maßnahmen wie Teilnehmerbeschränkungen oder Kontaktverbote für Veranstaltungen einführen können. In solchen Zeiten würde die Web-App weniger genutzt werden (vgl. Bundesgesundheitsministerium 2021).
+- **Subsidies for Startups:** Many governments provide subsidies and funding programs to support startups. These financial aids can be crucial for the development and growth of a company, especially in its early stages (cf. Hessen Agentur GmbH 2024).
+- **Assembly Laws and Event Registration Requirements:** In many countries, regulations exist for registering gatherings beyond a certain number of participants. For instance, in Germany, events “held outdoors with an undefined number of attendees” must be approved in advance. This could impact the organization of public events via the web app (cf. Federal Ministry of Justice 2020).
+- **Regulations During Pandemics (e.g., COVID-19 Restrictions):** Although COVID-19 regulations are no longer in force, the pandemic demonstrated that governments can quickly introduce measures such as attendance restrictions or bans on gatherings. During such times, the usage of the web app would decline (cf. Federal Ministry of Health 2021).
 
 ### **E - Economic:**
 
-- **Steigende Energiekosten**: Die Energiekosten für den Betrieb von Servern und Rechenzentren können erheblich sein. Eine Erhöhung der Strompreise oder eine unbeständige Energiepreislage kann die Betriebskosten von Connect-U beeinflussen. Dies könnte zu einer höheren Gebührenstruktur für Nutzer führen oder die Notwendigkeit zur Optimierung der Energieeffizienz im Serverbetrieb erfordern (vgl. Rat der Europäischen Union 2024*)*.
-- **Kaufkraft und Freizeitbudget**: Die allgemeine wirtschaftliche Lage und das verfügbare Einkommen beeinflussen, wie viel Menschen in ihre Freizeitgestaltung und somit in Events investieren. Eine Rezession könnte die Nutzung kostenpflichtiger Funktionen von Connect-U beeinträchtigen (vgl. Eurostat 2024).
-- **App-Markt-Wachstum**: Der Markt für Apps, insbesondere für soziale und Event-Planungs-Apps, ist weiterhin im Wachstum begriffen. Es gibt Potenzial für Monetarisierung durch Werbung, Premium-Abos oder kostenpflichtige Events (vgl. Statista 2023).
-- **Cloud-Kosten**: Viele Startups, einschließlich Connect-U, verlassen sich auf Cloud-Dienste für die Speicherung und Verarbeitung von Daten. Die Kosten für Cloud-Dienste können je nach Anbieter und Preismodell variieren. Änderungen in den Preisstrukturen von Anbietern wie AWS, Google Cloud oder Microsoft Azure können direkte Auswirkungen auf die Betriebskosten haben (vgl. Statista 2024).
+- **Rising Energy Costs:** Energy costs for operating servers and data centers can be significant. An increase in electricity prices or unstable energy markets could impact Connect-U’s operational costs, potentially leading to higher user fees or the need to optimize server energy efficiency (cf. Council of the European Union 2024).
+- **Purchasing Power and Leisure Budgets:** The overall economic situation and disposable income influence how much people invest in leisure activities, including events. A recession could negatively affect the use of paid features on Connect-U (cf. Eurostat 2024).
+- **App Market Growth:** The market for apps, particularly social and event-planning apps, continues to grow. There is potential for monetization through advertisements, premium subscriptions, or paid events (cf. Statista 2023).
+- **Cloud Service Costs:** Many startups, including Connect-U, rely on cloud services for data storage and processing. The costs of these services can vary depending on providers and pricing models. Changes in pricing from providers such as AWS, Google Cloud, or Microsoft Azure could directly impact operating expenses (cf. Statista 2024).
 
 ### **S - Social:**
 
-- **Soziale Isolation und Digitalisierung**: Viele Menschen, die neu in eine Stadt ziehen, leiden unter sozialer Isolation. Diese Zielgruppe sucht oft nach neuen Wegen, um Kontakte zu knüpfen und lokale Events zu besuchen. Digitale Plattformen wie Connect-U bieten hierfür eine Lösung. Außerdem ist Einsamkeit und soziale Isolation einer der häufigsten Gründe für Ängste (vgl. Appinio 2021).
-- **Demografischer Wandel**: Die Hauptzielgruppe sind junge Erwachsene, Studenten und Berufseinsteiger, die oft in neue Städte ziehen. Diese Altersgruppe ist technologieaffin und nutzt gerne digitale Plattformen, um soziale Kontakte aufzubauen und sich zu vernetzen (vgl. Spiegel 2023).
-- **Inklusion und Barrierefreiheit**: Eine wachsende Zahl von Nutzern erwartet, dass soziale Plattformen barrierefrei gestaltet sind, um allen die Teilnahme an Events zu ermöglichen. Connect-U sollte barrierefreie Events fördern und sicherstellen, dass die Plattform selbst für Menschen mit Behinderungen zugänglich ist (vgl. Leipertz 2023).
+- **Social Isolation and Digitalization:** Many people who move to a new city experience social isolation. This target group often seeks new ways to connect and attend local events. Digital platforms like Connect-U offer solutions. Additionally, loneliness and social isolation are among the most common causes of anxiety (cf. Appinio 2021).
+- **Demographic Change:** The primary target audience comprises young adults, students, and early-career professionals, often relocating to new cities. This age group is tech-savvy and prefers using digital platforms to build social connections and networks (cf. Spiegel 2023).
+- **Inclusion and Accessibility:** An increasing number of users expect social platforms to be designed for accessibility, enabling everyone to participate in events. Connect-U should promote accessible events and ensure that the platform itself is usable by people with disabilities (cf. Leipertz 2023).
 
 ### **T - Technological:**
 
-- **Web-Technologien und Mobile-First-Ansatz**: Connect-U als Web-App muss plattformübergreifend (Desktop und Mobile) gut funktionieren. Fortschritte in der Entwicklung von Progressive Web Apps (PWAs) können dazu beitragen, dass Connect-U auch ohne native App optimal läuft und offline nutzbar ist.
-- **Geolocation und API-Integration**: Die Integration der Leaflet API oder alternativer Kartendienste ist essentiell, um die Planung und Anzeige von Event-Standorten zu ermöglichen. Dies bietet Nutzern den Komfort, direkt die Veranstaltungsorte zu sehen und dort hin zu navigieren.
-- **Sicherheitsstandards**: Um die Privatsphäre der Nutzer zu schützen, müssen strenge Sicherheitsmaßnahmen, wie SSL-Verschlüsselung und regelmäßige Sicherheitsupdates, implementiert werden (vgl. BSI 2024).
-- **Künstliche Intelligenz und Event-Empfehlungen**: Connect-U könnte von Machine Learning profitieren, um Nutzern personalisierte Event-Empfehlungen basierend auf ihren Präferenzen und bisherigen Aktivitäten auf der Plattform zu geben, um das Nutzererlebnis zu verbessern (vgl. Digital Future Magazine 2024).
+- **Web Technologies and Mobile-First Approach:** As a web app, Connect-U must perform well across platforms (desktop and mobile). Advances in Progressive Web Apps (PWAs) can ensure that Connect-U functions optimally even without a native app and is available offline.
+- **Geolocation and API Integration:** Integrating the Leaflet API or alternative map services is essential for planning and displaying event locations. This feature enhances user convenience by allowing them to view venues and navigate to them directly.
+- **Security Standards:** To protect user privacy, strict security measures, such as SSL encryption and regular security updates, must be implemented (cf. BSI 2024).
+- **Artificial Intelligence and Event Recommendations:** Connect-U could leverage machine learning to provide personalized event recommendations based on users’ preferences and past activities on the platform, enhancing the user experience (cf. Digital Future Magazine 2024).
 
-### **E - Enviromental:**
+### **E - Environmental:**
 
-- **Nachhaltige Events**: Viele Menschen legen zunehmend Wert auf umweltfreundliche und nachhaltige Veranstaltungen. Connect-U könnte Funktionen anbieten, um nachhaltige Eventplanung zu fördern, z. B. durch digitale Einladungen, Müllvermeidung oder nachhaltige Anreiseoptionen (vgl. BMU 2020).
-- **Green Hosting**: Da Connect-U eine Web-App ist, könnte der Betrieb in umweltfreundlichen Rechenzentren oder die Nutzung von Green Hosting-Diensten die Plattform nachhaltiger gestalten. Das könnte ein positives Alleinstellungsmerkmal sein (vgl. Zylinski 2023).
-- **Integration von öffentlichen Verkehrsmitteln**: Connect-U könnte eine Funktion anbieten, die es Nutzern ermöglicht, direkt zu einer Veranstaltung zu navigieren, indem sie eine vorausgewählte Route über öffentliche Verkehrsmittel (ÖPNV) erhalten. Diese Funktion könnte umweltfreundliche Anreiseoptionen fördern und gleichzeitig die Nutzung von Autos reduzieren. **Implementierung**: Diese Funktion kann über die Google Maps API realisiert werden, die es Entwicklern ermöglicht, Routeninformationen für öffentliche Verkehrsmittel abzurufen (vgl. Google 2024).
+- **Sustainable Events:** Many people value environmentally friendly and sustainable events. Connect-U could offer features promoting sustainable event planning, such as digital invitations, waste reduction, or eco-friendly transportation options (cf. BMU 2020).
+- **Green Hosting:** Since Connect-U is a web app, operating in environmentally friendly data centers or using green hosting services could make the platform more sustainable. This could serve as a positive unique selling proposition (cf. Zylinski 2023).
+- **Integration of Public Transport:** Connect-U could offer a feature that helps users navigate to events by providing pre-selected routes via public transportation. This function could encourage eco-friendly travel options while reducing car usage. **Implementation:** This feature could be realized using the Google Maps API, enabling developers to retrieve public transport route information (cf. Google 2024).
 
 ### **L - Legal:**
 
-- **Datenschutz und DSGVO**: Connect-U, als Plattform in Europa, muss die Datenschutz-Grundverordnung (DSGVO) einhalten. Diese fordert den Schutz persönlicher Daten wie Standortinformationen, Kontakte und Chatverläufe. Benutzer müssen in die Erhebung und Verarbeitung ihrer Daten einwilligen, und sie müssen jederzeit die Möglichkeit haben, ihre Daten zu löschen (vgl. BMWK 2024).
-- **Haftung bei Events**: Veranstaltungen, die über Connect-U organisiert werden, könnten rechtliche Konsequenzen haben, z. B. wenn es bei einem Event zu Unfällen kommt. Die Plattform muss klare Nutzungsbedingungen und Haftungsausschlüsse haben, um solche Risiken zu minimieren (vgl. Huber 2024).
-- **Bildrechte und Urheberrecht**: Wenn Nutzer Bilder von Events hochladen, müssen Bildrechte beachtet werden. Connect-U sollte Nutzungsbedingungen haben, die sicherstellen, dass nur Bilder hochgeladen werden, die die Urheberrechte der Nutzer nicht verletzen (vgl. BMJ 2024).
-
+- **Data Protection and GDPR:** As a platform operating in Europe, Connect-U must comply with the General Data Protection Regulation (GDPR). This includes protecting personal data such as location information, contacts, and chat logs. Users must consent to data collection and processing and be able to delete their data at any time (cf. BMWK 2024).
+- **Liability for Events:** Events organized via Connect-U could entail legal risks, such as accidents during an event. The platform must have clear terms of use and disclaimers to minimize such risks (cf. Huber 2024).
+- **Image Rights and Copyright:** If users upload event images, image rights must be observed. Connect-U should include terms of use to ensure that uploaded images do not infringe on copyright laws (cf. BMJ 2024).
 
 ## SWOT
 
 Our SWOT Analysis.
 
-### Stärken
+### **Strengths**
 
-1. **Fokus auf echte Begegnungen und soziale Interaktionen**: *Connect-U* fördert reale soziale Interaktionen und Verbindungen, was im Vergleich zu rein virtuellen Plattformen eine tiefere Bindung und Loyalität der Nutzer ermöglicht.
-2. **Einfache Event-Organisation und -Teilnahme**: Die Plattform bietet eine benutzerfreundliche Oberfläche mit Funktionen wie Geolokalisierung und QR-Code-Verbindungen, die die Teilnahme an Events und das Netzwerken erleichtern.
-3. **Private und öffentliche Events**: Nutzer können zwischen öffentlichen und privaten Events wählen, was ein hohes Maß an Flexibilität und Privatsphäre gewährleistet.
-4. **Gamification und Rewind-Funktion**: Diese Funktionen fördern die Nutzerbindung, indem sie das Engagement durch Belohnungen und das Teilen von Erinnerungen stärken.
+1. **Focus on Real-Life Encounters and Social Interactions:** *Connect-U* promotes real social interactions and connections, fostering deeper user engagement and loyalty compared to purely virtual platforms.
+2. **Simple Event Organization and Participation:** The platform offers a user-friendly interface with features such as geolocation and QR code connections, making it easy to attend events and network.
+3. **Private and Public Events:** Users can choose between public and private events, providing a high degree of flexibility and privacy.
+4. **Gamification and Rewind Feature:** These features enhance user retention by increasing engagement through rewards and the sharing of memories.
 
-### Schwächen
+### **Weaknesses**
 
-1. **Abhängigkeit von Drittanbietern**: *Connect-U* nutzt externe APIs wie Google Maps für Geolokalisierung, was zu technischen Ausfällen führen kann und die Nutzererfahrung negativ beeinflussen könnte.
-2. **Hohe Lernkurve für neue Nutzer**: Neue Nutzer könnten Schwierigkeiten haben, sich mit allen Funktionen vertraut zu machen, was die Akzeptanzrate anfangs bremsen könnte.
-3. **Einschränkungen durch Internetverfügbarkeit**: Da die Plattform stark auf Online-Funktionen setzt, könnte es in Regionen mit schlechter Internetverbindung zu Nutzungseinschränkungen kommen.
-4. **Wettbewerbsdruck**: Plattformen wie Eventbrite und MeetUp sind etablierte Akteure auf dem Markt, was den Wettbewerb um Nutzer und Marktanteile verstärken könnte.
+1. **Dependence on Third-Party Providers:** *Connect-U* relies on external APIs like Google Maps for geolocation, which could lead to technical outages negatively impacting the user experience.
+2. **High Learning Curve for New Users:** New users might struggle to familiarize themselves with all features, potentially slowing the adoption rate at the start.
+3. **Limitations Due to Internet Availability:** As the platform heavily relies on online functions, regions with poor internet connectivity may face usage restrictions.
+4. **Competitive Pressure:** Established platforms like Eventbrite and Meetup pose significant competition, making it challenging to attract users and gain market share.
 
-### Chancen
+### **Opportunities**
 
-1. **Wachsender Markt für hybride und virtuelle Events**: Die Nachfrage nach hybriden und virtuellen Events wächst weiterhin, was *Connect-U* neue Chancen bietet, durch digitale Formate ein größeres Publikum zu erreichen (vgl. Habenicht 2021).
-2. **Partnerschaften mit Unternehmen und Institutionen**: Kooperationen mit großen Organisationen oder Veranstaltern könnten zu einer höheren Sichtbarkeit und zusätzlichen Einnahmequellen führen (vgl. Wilhelm 2018).
-3. **Expansion in internationale Märkte**: Da der globale Markt für Eventmanagement-Software wächst, könnte *Connect-U* mit lokalisierten Lösungen in internationalen Märkten Fuß fassen (vgl. eventmasterbook – Magazin 2023).
-4. **Nachhaltigkeitsfokus**: Die steigende Nachfrage nach umweltfreundlichen Events bietet Chancen, nachhaltige Funktionen in die Plattform zu integrieren und umweltbewusste Nutzer anzuziehen (vgl. BMU 2020).
+1. **Growing Market for Hybrid and Virtual Events:** The increasing demand for hybrid and virtual events offers *Connect-U* opportunities to reach a larger audience through digital formats (cf. Habenicht 2021).
+2. **Partnerships with Companies and Institutions:** Collaborations with large organizations or event organizers could enhance visibility and create additional revenue streams (cf. Wilhelm 2018).
+3. **Expansion into International Markets:** With the global market for event management software growing, *Connect-U* could establish a presence in international markets with localized solutions (cf. eventmasterbook – Magazine 2023).
+4. **Focus on Sustainability:** Rising demand for eco-friendly events creates opportunities to integrate sustainable features into the platform and attract environmentally conscious users (cf. BMU 2020).
 
-### Bedrohungen
+### **Threats**
 
-1. **Technologische Abhängigkeit**: Eine starke Abhängigkeit von technischen Lösungen birgt das Risiko von Störungen durch technische Probleme, Cyberangriffe oder Softwarefehler, die die Durchführung von Events beeinträchtigen könnten (vgl. Heuzeroth 2024).
-2. **Regulatorische Herausforderungen**: Änderungen in rechtlichen Bestimmungen oder Datenschutzanforderungen könnten die Betriebskosten erhöhen oder Anpassungen an der Plattform erfordern (vgl. BDO 2024).
-3. **Unvorhersehbare externe Faktoren**: Faktoren wie wirtschaftliche Krisen oder Pandemien können die Durchführung und den Erfolg von Events drastisch beeinflussen und zu geringeren Teilnehmerzahlen führen (vgl. Bundesgesundheitsministerium 2021).
-4. **Wettbewerbsintensität**: Die Konkurrenz durch etablierte Plattformen und die ständige Innovation in der Eventbranche stellen eine Herausforderung dar, besonders wenn es um das Halten von Marktanteilen geht (vgl. Meetup 2024).
-
+1. **Technological Dependence:** Heavy reliance on technological solutions poses risks of disruptions due to technical issues, cyberattacks, or software errors, which could hinder event execution (cf. Heuzeroth 2024).
+2. **Regulatory Challenges:** Changes in legal regulations or data protection requirements could increase operating costs or necessitate platform adjustments (cf. BDO 2024).
+3. **Unpredictable External Factors:** Economic crises or pandemics can drastically affect the execution and success of events, leading to lower attendance numbers (cf. Federal Ministry of Health 2021).
+4. **Intense Competition:** Competition from established platforms and constant innovation in the event industry present challenges, especially in retaining market share (cf. Meetup 2024).
 
 ### SWOT Matrix
 
-  | Chancen | Risiken
--- | -- | --
-Stärken | 1. Fokus auf echte Begegnungen und soziale Interaktionen: Connect-U legt Wert auf reale soziale Interaktionen, was zu stärkeren Verbindungen und Nutzerloyalität führt.  Chancen: Der wachsende Markt für hybride Events bietet eine Möglichkeit, die Plattform weiter auszubauen (vgl. Habenicht 2021). | 1. Technologische Abhängigkeit: Obwohl die Plattform reale Begegnungen fördert, könnte die Abhängigkeit von Drittanbietern wie Google Maps bei technischen Ausfällen zu erheblichen Störungen führen (vgl. Heuzeroth 2024).
-  | 2. Einfache Event-Organisation und -Teilnahme: Die Plattform bietet Funktionen wie Geolokalisierung und QR-Code-Verbindungen, was die Teilnahme an Events und das Netzwerken erleichtert.  Chancen: Kooperationen mit großen Organisationen könnten die Reichweite und Nutzerbasis erhöhen (vgl. Wilhelm 2018). | 2. Regulatorische Herausforderungen: Die Nutzung von Funktionen wie Geolokalisierung und QR-Codes könnte durch zukünftige Datenschutzregeln eingeschränkt werden, was Anpassungen an der Plattform erforderlich machen könnte (vgl. BDO 2024).
-Schwächen | 1. Abhängigkeit von Drittanbietern: Die Plattform nutzt externe APIs wie Google Maps, was zu Problemen führen kann.  Chancen: Nachhaltigkeit ist ein Trend. Durch Partnerschaften könnten nachhaltige Funktionen in die Plattform integriert werden (vgl. BMU 2020). | 1. Unvorhersehbare externe Faktoren: Eine starke Abhängigkeit von Drittanbietern erhöht die Anfälligkeit für Störungen, besonders in Krisenzeiten wie Pandemien, die den Erfolg der Events beeinträchtigen können (vgl. Bundesgesundheitsministerium 2021).
-  | 2. Wettbewerbsdruck: Es gibt etablierte Plattformen wie MeetUp und Eventbrite.  Chancen: Die Expansion in internationale Märkte könnte die Plattform von der starken Konkurrenz auf dem heimischen Markt abheben und Wachstumschancen eröffnen (vgl. eventmasterbook – Magazin 2023). | 2. Wettbewerbsintensität: Der hohe Wettbewerbsdruck durch etablierte Plattformen wie MeetUp stellt ein erhebliches Risiko dar, da diese bereits eine starke Nutzerbasis haben (vgl. Meetup 2024).
+|   | **Opportunities** | **Threats** |
+|---|-------------------|-------------|
+| **Strengths** | 1. **Focus on real-life encounters and social interactions:** Connect-U emphasizes real social interactions, leading to stronger connections and user loyalty. <br> **Opportunities:** The growing market for hybrid events offers a chance to further develop the platform (cf. Habenicht 2021). | 1. **Technological dependence:** Although the platform promotes real encounters, its reliance on third-party services like Google Maps could result in significant disruptions during technical outages (cf. Heuzeroth 2024). |
+|   | 2. **Simple event organization and participation:** The platform offers features such as geolocation and QR code connections, simplifying event participation and networking. <br> **Opportunities:** Collaborations with large organizations could enhance reach and expand the user base (cf. Wilhelm 2018). | 2. **Regulatory challenges:** The use of features such as geolocation and QR codes could face restrictions due to future data protection regulations, requiring adjustments to the platform (cf. BDO 2024). |
+| **Weaknesses** | 1. **Dependence on third-party providers:** The platform relies on external APIs like Google Maps, which could lead to issues. <br> **Opportunities:** Sustainability is a trend. Partnerships could help integrate sustainable features into the platform (cf. BMU 2020). | 1. **Unpredictable external factors:** Heavy dependence on third-party providers increases vulnerability to disruptions, especially during crises like pandemics, which could hinder the success of events (cf. Federal Ministry of Health 2021). |
+|   | 2. **Competitive pressure:** Established platforms like Meetup and Eventbrite dominate the market. <br> **Opportunities:** Expansion into international markets could differentiate the platform from strong domestic competition and unlock growth potential (cf. eventmasterbook – Magazine 2023). | 2. **Competitive intensity:** High competition from established platforms like Meetup poses a significant threat, as these platforms already have a strong user base (cf. Meetup 2024). |
 
 
 ## List of sources for PESTEL & SWOT
 
 Appinio (2021): Was löst bei dir persönlich Stress oder Ängste aus?, in: Statista.
 https://de.statista.com/statistik/daten/studie/1296223/umfrage/umfrage-ausloeser-fuer-stress-und-aengste/
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 BDO (2024): Regulatory Assurance, in: BDO Deutschland.
 https://www.bdo.de/de-de/services/audit-assurance/it-controls-assurance/regulatory-assurance
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 BMU (2020): Leitfaden für die nachhaltige Organisation von Veranstaltungen, in: Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.
 https://www.bmuv.de/publikation/leitfaden-fuer-die-nachhaltige-organisation-von-veranstaltungen
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Bundesamt für Sicherheit in der Informationstechnik (BSI) (2024): Verschlüsselung und Zertifikate, in: BSI.
 https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/Der-Browser/Verschluesselung-und-Zertifikate/verschluesselung-und-zertifikate_node.html
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Bundesgesundheitsministerium (2021): Coronavirus-Schutzverordnung (CoronaSchV), in: Bundesgesundheitsministerium.
 https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-19-lp/coronaschv
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Bundesministerium der Justiz (2020): Gesetz über Versammlungen und Aufzüge (Versammlungsgesetz).
 https://www.gesetze-im-internet.de/versammlg/BJNR006840953.html#BJNR006840953BJNG000100326
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Bundesministerium der Justiz (2024): Urheberrecht – Rechtschutz und Urheberrecht, in: BMJ.
 https://www.bmj.de/DE/themen/wirtschaft_finanzen/rechtschutz_urheberrecht/urheberrecht/urheberrecht_node.html
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Bundesministerium für Wirtschaft und Klimaschutz (2024): Europäische Datenschutzgrundverordnung, in: BMWK.
 https://www.bmwk.de/Redaktion/DE/Artikel/Digitale-Welt/europaeische-datenschutzgrundverordnung.html
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Digital Future Magazine (2024): Der Aufstieg der KI: Wie die künstliche Intelligenz die Industrie verändert, in: Digital Future Magazine.
 https://www.digitalfuturemagazine.com/de/der-aufstieg-der-ki-wie-die-kuenstliche-intelligenz-die-industrie-veraendert/
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 eventmasterbook – Magazin (Redaktionsteam) (2023): 5 gute Gründe für den Wechsel ins Eventmanagement, in: Eventmasterbook.
 https://eventmasterbook.de/magazin/5-gute-gruende-fuer-den-wechsel-ins-eventmanagement/
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Eurostat (2024): Europäische Union: Konsumausgaben der privaten Haushalte für Freizeit und Kultur je Einwohner im Jahr 2022, aufgeschlüsselt nach Mitgliedstaaten (in Euro je Einwohner und Jahr), in: Statista.
 https://de.statista.com/statistik/daten/studie/1211578/umfrage/pro-kopf-konsumausgaben-der-privaten-haushalte-in-der-eu-fuer-freizeit-und-kultur/
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Google (2024): Directions API, in: Google Developers.
 https://developers.google.com/maps/documentation/directions?hl=de
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Habenicht, Anna (2021): Hybrid-Events: Früher, heute und in Zukunft, in: Event Partner.
 https://www.event-partner.de/business/hybrid-events-frueher-heute-und-in-zukunft/
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Hessen Agentur GmbH (2024): Start-ups und Scale-ups in Hessen – Förderung.
 https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Hessen/start-ups-und-scale-ups.html
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Heuzeroth, Thomas (2024): Deutschlands Abhängigkeit von Tech-Importen ist gewachsen, in: Welt.
 https://www.welt.de/wirtschaft/webwelt/article249580090/Deutschlands-Abhaengigkeit-von-Tech-Importen-ist-gewachsen.html
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Huber, Daniel S. (2024): AGB, Haftungsausschluss und Haftungsbegrenzung: Wirksamkeit und Fallstricke, in: IT-Recht Kanzlei.
 https://www.it-recht-kanzlei.de/agb-haftungsausschluss-haftungsbegrenzung-wirksam.html
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Leipertz, Sabine (2023): Inklusion: Mehrheit fordert bessere Bedingungen für Schule und Arbeit, in: NDR.
 https://www.ndr.de/ndrfragt/Inklusion-Mehrheit-fordert-bessere-Bedingungen-fuer-Schule-und-Arbeit,inklusion706.html
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Meetup (2024): Meetup – Find your people, in: Meetup.
 https://www.meetup.com/de-DE/
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Rat der Europäischen Union (2024): Energiepreise 2021 – Eine Übersicht der EU-Maßnahmen.
 https://www.consilium.europa.eu/de/infographics/energy-prices-2021/
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Spiegel (2023): Wo würdest du langfristig am liebsten wohnen?, in: Statista.
 https://de.statista.com/statistik/daten/studie/1376874/umfrage/umfrage-unter-jungen-erwachsenen-zur-bevorzugten-wohnortgroesse/
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Statista (2023): Revenue of mobile apps worldwide 2019-2027, by segment (in million U.S. dollars), in: Statista.
 https://www.statista.com/forecasts/1262892/mobile-app-revenue-worldwide-by-segment
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Statista (2024): Public Cloud - Weltweit, in: Statista.
 https://de.statista.com/outlook/tmo/public-cloud/weltweit
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
 Wilhelm, Sarah (2018): Marketingkooperationen, in: Marketingblatt Blog.
 https://blog.marketingblatt.com/de/marketingkooperationen
-(Abrufdatum 24.10.2024).
+(24.10.2024).
 
 Zylinski, Ellen Marie (2023): Was ist Green Hosting?, in: Heise.
 https://www.heise.de/tipps-tricks/Was-ist-Green-Hosting-9201399.html
-(Abrufdatum 23.10.2024).
+(23.10.2024).
 
-# Target group analysis
+# Target Audience Analysis
 
-Die Zielgruppe von Connect-U, einer Web-App zur Planung sozialer Events, umfasst ausschließlich Personen in Deutschland und besteht überwiegend aus jungen Erwachsenen im Alter von **20 bis 39** Jahren (vgl. enbw 2021). Ein bedeutender Teil dieser Zielgruppe sind **Studierende oder Auszubildende** mit **geringem Einkommen** (vgl. enbw 2021). Im Jahr 2024 gaben 46 % der Zielgruppe an, unter moderater bis starker **Einsamkeit** zu leiden, wobei der Anteil der Frauen etwas höher lag als der der Männer (vgl. Bertelsmann 2024: 11). Vor allem in **städtischen Gebieten** besteht ein großer Wunsch nach sozialen Kontakten, der nach der Covid-19-Pandemie noch intensiver geworden ist (vgl. Bertelsmann 2024: 17). Diese Einsamkeit stellt eine ernsthafte Herausforderung für viele junge Erwachsene dar und verdeutlicht, dass Connect-U in der Lage ist, eine wichtige Lücke zu schließen, indem es soziale Interaktionen fördert und den Nutzern hilft, neue Kontakte zu knüpfen und bestehende Beziehungen zu stärken. Laut Dr. Anja Langness von der Bertelsmann Stiftung ist Einsamkeit bei jungen Menschen ein wachsendes Problem, das es zu adressieren gilt, um das allgemeine Wohlbefinden dieser Gruppe zu verbessern.
+The target audience for Connect-U, a web app for planning social events, is exclusively based in Germany and primarily consists of young adults aged **20 to 39 years** (cf. enbw 2021). A significant portion of this group comprises **students or trainees** with **low income** (cf. enbw 2021). In 2024, 46% of the target audience reported experiencing moderate to severe **loneliness**, with the proportion being slightly higher among women than men (cf. Bertelsmann 2024: 11). Particularly in **urban areas**, there is a strong desire for social connections, which has intensified following the COVID-19 pandemic (cf. Bertelsmann 2024: 17). This loneliness represents a serious challenge for many young adults, highlighting that Connect-U has the potential to fill a critical gap by promoting social interactions and helping users form new connections and strengthen existing relationships. According to Dr. Anja Langness from the Bertelsmann Foundation, loneliness among young people is a growing issue that must be addressed to improve the overall well-being of this group.
 
-Die Zielgruppe nutzt **soziale Medien** hauptsächlich, um **Freundschaften zu pflegen** und mit ihrem sozialen Umfeld in Kontakt zu bleiben (vgl. Vodafone Stiftung 2018). Die häufigsten Plattformen sind WhatsApp, Instagram und Snapchat, auf denen sie aktiv kommunizieren und ihre sozialen Beziehungen aufrechterhalten. Sie ist **täglich online, äußerst technikaffin und verfügt über ausgeprägte Technikkenntnisse** (vgl. Statistisches Bundesamt 2020a,b; VuMA 2019a,b). Erwachsene verbringen im Jahr 2020 durchschnittlich 215 Minuten pro Tag mit **Apps**, während die Nutzung des mobilen Webs bei lediglich 25 Minuten lag (vgl. eMarketer 2020). Diese Entwicklung verdeutlicht die wachsende Bedeutung von **mobilen Anwendungen** für die Zielgruppe von Connect-U, die zunehmend digitale Tools zur Planung und Durchführung ihrer sozialen Aktivitäten nutzt.
+The target audience primarily uses **social media** to **maintain friendships** and stay in touch with their social circles (cf. Vodafone Stiftung 2018). The most common platforms are WhatsApp, Instagram, and Snapchat, where they actively communicate and maintain social relationships. They are **online daily, highly tech-savvy, and possess strong technological skills** (cf. Federal Statistical Office 2020a,b; VuMA 2019a,b). In 2020, adults spent an average of 215 minutes per day on **apps**, while mobile web usage was only 25 minutes (cf. eMarketer 2020). This trend underscores the growing importance of **mobile applications** for Connect-U’s target audience, who increasingly rely on digital tools for planning and managing their social activities.
 
-Die Menschen, die Connect-U nutzen, sind größtenteils den expeditiven, adaptiv-pragmatischen und hedonistischen Sinus-Milieus zuzuordnen. Diese Zielgruppen sind technologieaffin, leben häufig in urbanen Räumen, suchen aktiv nach neuen sozialen Kontakten und Erlebnissen und greifen dabei verstärkt auf **digitale Tools** zurück, um ihr Leben effizienter und spannender zu gestalten (vgl. Sinus Institut 2024). Die App bietet ihnen eine Plattform, um gezielt Veranstaltungen zu planen und an Aktivitäten teilzunehmen, die ihren Interessen und Bedürfnissen entsprechen. 
+The majority of Connect-U’s users can be classified into the expeditive, adaptive-pragmatic, and hedonistic **Sinus-Milieus**. These groups are technology-oriented, often reside in urban areas, actively seek new social connections and experiences, and increasingly use **digital tools** to make their lives more efficient and exciting (cf. Sinus Institute 2024). The app provides them with a platform to plan events and participate in activities tailored to their interests and needs.
 
-Zusätzlich zeigt sich, dass die sozialen Bedürfnisse dieser Altersgruppe eng mit ihrem **emotionalen Wohlbefinden** verknüpft sind. Einsamkeit kann negative Auswirkungen auf die psychische Gesundheit haben, was die Wichtigkeit von Connect-U unterstreicht. Die App könnte als wichtiges Instrument dienen, um die soziale Isolation zu verringern und ein Gefühl der Gemeinschaft zu fördern. Studien haben gezeigt, dass regelmäßige soziale Interaktionen das Glück und die Lebenszufriedenheit steigern können (vgl. Bertelsmann 2024). 
+Additionally, the social needs of this age group are closely tied to their **emotional well-being**. Loneliness can negatively impact mental health, emphasizing the importance of Connect-U. The app could serve as a key tool for reducing social isolation and fostering a sense of community. Studies have shown that regular social interactions can enhance happiness and life satisfaction (cf. Bertelsmann 2024).
 
 ## List of sources Target group analysis
 
@@ -215,34 +213,34 @@ VuMA (2019a): Generationen in Deutschland nach Zustimmung zu Aussagen über Tech
 
 VuMa(2019b): Jugendliche in Deutschland nach Berufstätigkeit im Vergleich mit der Bevölkerung im Jahr 2019, in: Statista. https://de.statista.com/statistik/daten/studie/900419/umfrage/umfrage-in-deutschland-zur-berufstaetigkeit-der-jugendlichen/ (23.10.2024).
 
-## Requirement list
+## Requirement List
 
-1. Einfache und intuitive Bedienung
-2. Fokus auf soziale Interaktion und Verbindungen
-3. Events planen und verwalten
-4. Mobile-first Ansatz
-5. Geolokalisierung und standortbasierte Funktionen
-6. Datenschutz und Sicherheit
-7. Personalisierung und Anpassungsmöglichkeiten
-8. Interessenbasierte Anzeige/Feature Seite
-9. Integration von Belohnungssystemen oder Gamification
+1. **Simple and intuitive operation**
+2. **Focus on social interaction and connections**
+3. **Planning and managing events**
+4. **Mobile-first approach**
+5. **Geolocation and location-based features**
+6. **Data privacy and security**
+7. **Personalization and customization options**
+8. **Interest-based display/feature page**
+9. **Integration of reward systems or gamification**
 
 # Competitors Analysis
 
-- Konkurrenten
+- Competitors
     - Meetup (Größte Ähnlichkeit, Fokus auf öffentliche Events) https://www.meetup.com/de-DE/
     - [meinestadt.de](http://meinestadt.de/) und co. (Privat, anonym gehalten)https://home.meinestadt.de/
     - Cvent, Eventzilla, Eventdex (Business)
     - Meet5 https://www.meet5.de/
 
 
-Kriterien | Filterfunktion | Eventerstellung | Event- Detailseite | Event-Übersicht | Farbauswahl
--- | -- | -- | -- | -- | --
-Meetup | - Filtermöglichkeiten, nach Distanz, Datum, Typ und Kategorie-Suchleiste auf Startseite | - Die Erstellung von einem Event ist nicht Kostenfrei und eher ausgelegt auf größere Events | - Events werden sehr detailliert beschrieben.- Events können kommentiert werden und diese Kommentare sind einsehbar- Standort und Eventzeitpunkt sind schwerer zu erkennen da sie sich kleingedruckt auf der rechten Seite befinden. | - kurz und prägnant,ausreichende Informationen zu den anstehenden Events.- Teilnehmer Anzahlen werden angezeigt und die verbleibenden Plätze ebenfalls. | -Website verfügt über einen sauberen Kontrast und wirkt harmonisch-Farben (Orange und Blau) wirken freundlich und einladend
-Meet5 | - Events lassen sich einfach suchen und nach Kategorien filtern-Such-Icon auf Startseite | -Profilbild muss vorher erstellt werden-Personenanzahl, Titel, Kategorie, Datum, Ort-Option ”nur auf meine Einladung”-Option nur für Frauen auswählen | - Eventanmeldung geht schnell und unkompliziert-Event Informationen sind kurz und knapp gehalten.-Events sind durch Kategorien eindeutig zuordbar. | - Events werden als 3er Reihe dargestellt (im WEB)- Kurze Prägnante Informationen -Teilnehmer Anzahl wird angezeigt | - Die Farben sind teilweise schlecht ausgewählt, da es die Lesbarkeit stark beeinträchtigt durch mangelnden Farbkontrast zwischen Text und Hintergrund
-meinestadt.de | - Kategorien lassen sich Filtern, je nach spezifischer Anfrage - Filtern nach Kategorien → bsp. Touren, Landschaft & natur, etc.- Kategorien können nochmal untergeordnet werden- Keine spezielle Label Funktion | - Keine Möglichkeiten in einigen Rubriken ein eigenes Event zu erstellen oder ein Konto anzulegen.-Komplizierter Aufbau | - Events werden detailliert angezeigt und enthalten viele Informationen wie beispielsweise Merkmale bei Radtouren/Höhenmetern.- Events haben einen Standort mit einer Karte | - Minimalistisch mit allen wichtigen informationen-Keine Teilnehmer Beschränkungen | -Gelb-Weiß, ausgegrautes Gelb-Design ist eher Retro und wirkt ansprechender für Ältere Nutzer
-Doodle | -nach Events kann nicht gesucht werden, man kann nur eingeladen werden | -Möglichkeit zur Terminabsprache, Gruppenevents & 1:1 Events-keine öffentlichen Events möglich-Titel, Anlass, mögliche Zeiten-Standort-individuelle Frage-pro: Teilnehmeranzahl, Frist | -genau dieselben Infos wie bei Eventerstellung-Kalender, bei dem mögliche Termine ausgewählt werden können | -keine Übersicht | -wenige Farben, grün als Akzentfarbe, teilweise blau -generell sehr unpersönlich, keine warmen Farben, wirkt kommerziell
-eventbrite | -nach Trending Searches suchen-Standort auswählen-Name-nach Kategorie filtern-Preis, Format-Suchleiste/Buttons für Kategorien auf Startseite | -Foto, Datum/Uhrzeit, Titel, Beschreibung-FAQs, Agenda kann hinzugefügt werden-Einmaliges oder wiederkehrendes Event | -selbe Infos wie bei Eventerstellung-relativ lange Beschreibung möglich-Tags -kurze Infos über Organisator | -Events sind auf Cards dargestellt-Followeranzahl, Titel, Preis, Bild & Datum-Karte mit Standort-Icons für Favorisieren & Teilen | -weiß, Akzentfarbe orange-blaue Komponenten-wirkt übersichtlich, gut lesbar & einladend
+| Criteria          | Filter Functionality                                                                                             | Event Creation                                                                                     | Event Detail Page                                                                                                        | Event Overview                                                                                             | Color Selection                                                                                                       |
+|--------------------|-----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| **Meetup**         | - Filtering options by distance, date, type, and category <br> - Search bar on the homepage                     | - Creating an event is not free and primarily designed for larger events                           | - Events are described in detail <br> - Events can be commented on, and comments are visible <br> - Location and time are harder to find as they are printed in small font on the right side | - Brief and concise <br> - Sufficient information about upcoming events <br> - Participant numbers and remaining spots are shown | - The website has a clean contrast and appears harmonious <br> - Colors (orange and blue) are friendly and inviting |
+| **Meet5**          | - Events are easy to search and filter by category <br> - Search icon on the homepage                          | - Profile picture must be created first <br> - Number of participants, title, category, date, location <br> - Option "only by my invitation" <br> - Option for women-only events | - Event registration is quick and easy <br> - Event information is concise <br> - Events are clearly categorized         | - Events are displayed in a 3-column layout (on the web) <br> - Brief and concise information <br> - Participant numbers are shown | - Some poor color choices negatively impact readability due to a lack of contrast between text and background           |
+| **meinestadt.de**  | - Categories can be filtered based on specific requests <br> - Filter by categories, e.g., tours, landscapes, etc. <br> - Categories can be further subdivided <br> - No specific label functionality | - No options to create events in some sections or to create an account <br> - Complicated structure                             | - Events are displayed in detail, including features like elevation for bike tours <br> - Events include a location with a map | - Minimalistic with all essential information <br> - No participant limitations                                     | - Yellow-white and grayish-yellow colors <br> - The design has a retro feel and is more appealing to older users         |
+| **Doodle**         | - Events cannot be searched; users can only be invited                                                         | - Options for scheduling, group events, and 1:1 events <br> - No public events <br> - Title, purpose, possible times <br> - Location, custom question <br> - Pros: Number of participants, deadline | - Same information as during event creation <br> - Calendar to select possible dates                                 | - No overview                                                                                              | - Few colors, with green as an accent and some blue <br> - Overall impersonal, lacks warmth, and appears commercial     |
+| **Eventbrite**     | - Search by trending topics <br> - Select location <br> - Search by name, category, price, and format <br> - Search bar/buttons for categories on the homepage | - Photo, date/time, title, description <br> - FAQs, agenda can be added <br> - One-time or recurring events                      | - Same information as during event creation <br> - Relatively long descriptions possible <br> - Tags <br> - Brief information about the organizer | - Events are displayed as cards <br> - Follower count, title, price, image, and date <br> - Map with location <br> - Icons for favoriting and sharing | - White with orange accent color <br> - Blue components <br> - Appears clear, easy to read, and inviting               |
 
 ## Analysis
 
