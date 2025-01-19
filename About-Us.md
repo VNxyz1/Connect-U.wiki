@@ -1,6 +1,6 @@
 
 
-# Meet the Team
+## Meet the Team
 
 
 <table>
