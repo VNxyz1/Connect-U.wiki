@@ -4,9 +4,6 @@ Welcome to the Connect-U wiki!
 
 **Private event planning** is supported by various features, such as shared lists, task assignments and a polling tool to help decide on details. This makes planning events with friends organized and easy.
 
-Additionally, there is a **public event map** with different visibility levels for events:
-
-- **Fully Public**: Unlimited number of participants; event address is visible in advance.
 - **Public**: Event address becomes visible only after participation is confirmed.
 - **Semi-Public**: Invitation is only sent to people from the friends list.
 - **Private**: Only for personally invited guests.
