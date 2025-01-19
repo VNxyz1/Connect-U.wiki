@@ -2,47 +2,51 @@
 
 ## Meet the Team
 
+
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/1e5dede1-114b-4bd9-b937-7cdb31159636" alt="Annalena Schäfer" width="170" height="170"/><br />
+      <img src="https://github.com/user-attachments/assets/1e5dede1-114b-4bd9-b937-7cdb31159636" 
+           alt="Annalena Schäfer" width="170" height="170"/><br />
       <h3><b>Annalena Schäfer</b></h3>
       <div>
         <p>Role: Developer</p>
-        <p>Expertise: Back- & Frontend-Development, Branding, Design, Unit-Testing, Datenbankstrukturen</p>
-        <p>Hobbies: Sport, Gaming, Gitarre</p>
+        <p>Expertise: Back- & Frontend Development, Branding, Design, Unit Testing, Database Structures</p>
+        <p>Hobbies: Sports, Gaming, Guitar</p>
       </div>
     </td>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/d5add7b7-cc42-49e5-98ed-ce755b2f34dd" alt="Jan Weis" width="170" height="170"/><br />
-      <h3><b width="170">Jan Weis</b></h3>
+      <img src="https://github.com/user-attachments/assets/d5add7b7-cc42-49e5-98ed-ce755b2f34dd" 
+           alt="Jan Weis" width="170" height="170"/><br />
+      <h3><b>Jan Weis</b></h3>
       <div>
         <p>Role: Developer</p>
-        <p>Expertise: Back- & Frontend Developer, Unit-Testing, e2e-Testing</p>
-        <p>Hobbies: Kochen, Gaming, Triangel</p>
+        <p>Expertise: Back- & Frontend Development, Unit Testing, E2E Testing</p>
+        <p>Hobbies: Cooking, Gaming, Triangle</p>
       </div>
     </td>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/74dbef39-a77a-4d06-98ba-d56ef9de5a85" alt="Tina Haser" width="170" height="170"/><br />
+      <img src="https://github.com/user-attachments/assets/74dbef39-a77a-4d06-98ba-d56ef9de5a85" 
+           alt="Tina Haser" width="170" height="170"/><br />
       <h3><b>Tina Haser</b></h3>
       <div>
         <p>Role: Scrum Master</p>
-        <p>Expertise: Back- & Frontend-Development, Webdesign & UX</p>
-        <p>Hobbies: Filme, Gaming, Saxophon</p>
+        <p>Expertise: Back- & Frontend Development, Web Design & UX</p>
+        <p>Hobbies: Movies, Gaming, Saxophone</p>
       </div>
     </td>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/3efea4b5-9fc0-46c9-8481-4db99d984c82" alt="Vincent Neeb" width="170" height="170"/> <br/>
+      <img src="https://github.com/user-attachments/assets/3efea4b5-9fc0-46c9-8481-4db99d984c82" 
+           alt="Vincent Neeb" width="170" height="170"/><br />
       <h3><b>Vincent Neeb</b></h3>
       <div>
         <p>Role: Developer</p>
-        <p>Expertise: CI/CD, Containerisierung, Back- & Frontend-Development</p>
-        <p>Hobbies: Filme, Gaming, Klavier </p>
+        <p>Expertise: CI/CD, Containerization, Back- & Frontend Development</p>
+        <p>Hobbies: Movies, Gaming, Piano</p>
       </div>
     </td>
   </tr>
 </table>
-
 
 ---
 
