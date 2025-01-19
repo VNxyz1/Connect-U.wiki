@@ -19,4 +19,6 @@ A sitemap lists the important pages on a website, typically organized hierarchic
 # Moodboard
 ![moodboard](https://github.com/user-attachments/assets/90629f41-697d-4f61-b86a-04b2736d42ea)
 
+# Wireframes
 
+![Wireframes](https://github.com/user-attachments/assets/28f272f4-0c50-4b1a-923c-2b901a1be2cb)
