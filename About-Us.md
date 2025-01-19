@@ -10,7 +10,7 @@
            alt="Annalena Schäfer" width="170" height="170"/><br />
       <h3><b>Annalena Schäfer</b></h3>
       <div>
-        <p>Role: Developer</p>
+        <p>Role: Developer, UX-Expert</p>
         <p>Expertise: Back- & Frontend Development, Branding, Design, Unit Testing, Database Structures</p>
         <p>Hobbies: Sports, Gaming, Guitar</p>
       </div>
@@ -30,7 +30,7 @@
            alt="Tina Haser" width="170" height="170"/><br />
       <h3><b>Tina Haser</b></h3>
       <div>
-        <p>Role: Scrum Master</p>
+        <p>Role: Developer, Scrum Master</p>
         <p>Expertise: Back- & Frontend Development, Web Design & UX</p>
         <p>Hobbies: Movies, Gaming, Saxophone</p>
       </div>
@@ -40,7 +40,7 @@
            alt="Vincent Neeb" width="170" height="170"/><br />
       <h3><b>Vincent Neeb</b></h3>
       <div>
-        <p>Role: Developer</p>
+        <p>Role: Developer, Operations Manager</p>
         <p>Expertise: CI/CD, Containerization, Back- & Frontend Development</p>
         <p>Hobbies: Movies, Gaming, Piano</p>
       </div>
