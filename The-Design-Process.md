@@ -1,7 +1,7 @@
 ## Storymap
 The collected user stories of our project.
  
-![StoryMap_v1_281024]![image](https://github.com/user-attachments/assets/73431997-2cb1-4d72-96f3-9f15163435db)
+![image](https://github.com/user-attachments/assets/73431997-2cb1-4d72-96f3-9f15163435db)
 [The link to our miro board](https://miro.com/welcomeonboard/Y0lGaHZsM0t3eFVlWTJRRGlmR3pOZjV1ZXdib1phZ2lYZ284MUN2aXFmcnJtYWxpNXhCQkF1YVhVa0ZVSmI2V3wzNDU4NzY0NjAzMzI0MjMxNjg0fDI=?share_link_id=283615862662)
 
 ## Sitemap
