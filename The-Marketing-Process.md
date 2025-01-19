@@ -269,7 +269,7 @@ On *“Meet5”*, users can search events using **filter options**, which allow 
 
 An extensive **filtering functionality** is essential for users to find specific events. This feature should be accessible directly from the homepage and allow filtering by categories, location, date, and tags. Free-text search should also be included for easier discovery of unique events, without requiring a premium membership as on Meet5.
 
-For **event creation**, users should be able to tag public events and specify participant limits. Creating events should require an account and a profile picture. Basic details such as title, date, and description must be included. Location information should allow for radius settings to protect private details. Private events should be shareable via a link, similar to Doodle. The event creation process for users should differ in complexity from that for businesses, as exemplified by Eventbrite.
+For **event creation**, users should be able to tag public events and specify participant limits. Creating events should require an account. Basic details such as title, date, and description must be included. Location information should allow for radius settings to protect private details. Private events should be shareable within the website via invitation, similar to Doodle. The event creation process for users should differ in complexity from that for businesses, as exemplified by Eventbrite.
 
 **Event presentation** should utilize cards displaying key information like title, remaining spots, location, category, and an image, similar to Eventbrite or Meet5.
 
