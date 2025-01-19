@@ -1,80 +1,80 @@
 
-# PESTEL & SWOT
+## PESTEL & SWOT
 
-## PESTEL
+### PESTEL
 Our PESTEL Analysis
 
-### **P - Political:**
+#### **P - Political:**
 
 - **Subsidies for Startups:** Many governments provide subsidies and funding programs to support startups. These financial aids can be crucial for the development and growth of a company, especially in its early stages (cf. Hessen Agentur GmbH 2024).
 - **Assembly Laws and Event Registration Requirements:** In many countries, regulations exist for registering gatherings beyond a certain number of participants. For instance, in Germany, events “held outdoors with an undefined number of attendees” must be approved in advance. This could impact the organization of public events via the web app (cf. Federal Ministry of Justice 2020).
 - **Regulations During Pandemics (e.g., COVID-19 Restrictions):** Although COVID-19 regulations are no longer in force, the pandemic demonstrated that governments can quickly introduce measures such as attendance restrictions or bans on gatherings. During such times, the usage of the web app would decline (cf. Federal Ministry of Health 2021).
 
-### **E - Economic:**
+#### **E - Economic:**
 
 - **Rising Energy Costs:** Energy costs for operating servers and data centers can be significant. An increase in electricity prices or unstable energy markets could impact Connect-U’s operational costs, potentially leading to higher user fees or the need to optimize server energy efficiency (cf. Council of the European Union 2024).
 - **Purchasing Power and Leisure Budgets:** The overall economic situation and disposable income influence how much people invest in leisure activities, including events. A recession could negatively affect the use of paid features on Connect-U (cf. Eurostat 2024).
 - **App Market Growth:** The market for apps, particularly social and event-planning apps, continues to grow. There is potential for monetization through advertisements, premium subscriptions, or paid events (cf. Statista 2023).
 - **Cloud Service Costs:** Many startups, including Connect-U, rely on cloud services for data storage and processing. The costs of these services can vary depending on providers and pricing models. Changes in pricing from providers such as AWS, Google Cloud, or Microsoft Azure could directly impact operating expenses (cf. Statista 2024).
 
-### **S - Social:**
+#### **S - Social:**
 
 - **Social Isolation and Digitalization:** Many people who move to a new city experience social isolation. This target group often seeks new ways to connect and attend local events. Digital platforms like Connect-U offer solutions. Additionally, loneliness and social isolation are among the most common causes of anxiety (cf. Appinio 2021).
 - **Demographic Change:** The primary target audience comprises young adults, students, and early-career professionals, often relocating to new cities. This age group is tech-savvy and prefers using digital platforms to build social connections and networks (cf. Spiegel 2023).
 - **Inclusion and Accessibility:** An increasing number of users expect social platforms to be designed for accessibility, enabling everyone to participate in events. Connect-U should promote accessible events and ensure that the platform itself is usable by people with disabilities (cf. Leipertz 2023).
 
-### **T - Technological:**
+#### **T - Technological:**
 
 - **Web Technologies and Mobile-First Approach:** As a web app, Connect-U must perform well across platforms (desktop and mobile). Advances in Progressive Web Apps (PWAs) can ensure that Connect-U functions optimally even without a native app and is available offline.
 - **Geolocation and API Integration:** Integrating the Leaflet API or alternative map services is essential for planning and displaying event locations. This feature enhances user convenience by allowing them to view venues and navigate to them directly.
 - **Security Standards:** To protect user privacy, strict security measures, such as SSL encryption and regular security updates, must be implemented (cf. BSI 2024).
 - **Artificial Intelligence and Event Recommendations:** Connect-U could leverage machine learning to provide personalized event recommendations based on users’ preferences and past activities on the platform, enhancing the user experience (cf. Digital Future Magazine 2024).
 
-### **E - Environmental:**
+#### **E - Environmental:**
 
 - **Sustainable Events:** Many people value environmentally friendly and sustainable events. Connect-U could offer features promoting sustainable event planning, such as digital invitations, waste reduction, or eco-friendly transportation options (cf. BMU 2020).
 - **Green Hosting:** Since Connect-U is a web app, operating in environmentally friendly data centers or using green hosting services could make the platform more sustainable. This could serve as a positive unique selling proposition (cf. Zylinski 2023).
 - **Integration of Public Transport:** Connect-U could offer a feature that helps users navigate to events by providing pre-selected routes via public transportation. This function could encourage eco-friendly travel options while reducing car usage. **Implementation:** This feature could be realized using the Google Maps API, enabling developers to retrieve public transport route information (cf. Google 2024).
 
-### **L - Legal:**
+#### **L - Legal:**
 
 - **Data Protection and GDPR:** As a platform operating in Europe, Connect-U must comply with the General Data Protection Regulation (GDPR). This includes protecting personal data such as location information, contacts, and chat logs. Users must consent to data collection and processing and be able to delete their data at any time (cf. BMWK 2024).
 - **Liability for Events:** Events organized via Connect-U could entail legal risks, such as accidents during an event. The platform must have clear terms of use and disclaimers to minimize such risks (cf. Huber 2024).
 - **Image Rights and Copyright:** If users upload event images, image rights must be observed. Connect-U should include terms of use to ensure that uploaded images do not infringe on copyright laws (cf. BMJ 2024).
 
-## SWOT
+### SWOT
 
 Our SWOT Analysis.
 
-### **Strengths**
+#### **Strengths**
 
 1. **Focus on Real-Life Encounters and Social Interactions:** *Connect-U* promotes real social interactions and connections, fostering deeper user engagement and loyalty compared to purely virtual platforms.
 2. **Simple Event Organization and Participation:** The platform offers a user-friendly interface with features such as geolocation and QR code connections, making it easy to attend events and network.
 3. **Private and Public Events:** Users can choose between public and private events, providing a high degree of flexibility and privacy.
 4. **Gamification and Rewind Feature:** These features enhance user retention by increasing engagement through rewards and the sharing of memories.
 
-### **Weaknesses**
+#### **Weaknesses**
 
 1. **Dependence on Third-Party Providers:** *Connect-U* relies on external APIs like Google Maps for geolocation, which could lead to technical outages negatively impacting the user experience.
 2. **High Learning Curve for New Users:** New users might struggle to familiarize themselves with all features, potentially slowing the adoption rate at the start.
 3. **Limitations Due to Internet Availability:** As the platform heavily relies on online functions, regions with poor internet connectivity may face usage restrictions.
 4. **Competitive Pressure:** Established platforms like Eventbrite and Meetup pose significant competition, making it challenging to attract users and gain market share.
 
-### **Opportunities**
+#### **Opportunities**
 
 1. **Growing Market for Hybrid and Virtual Events:** The increasing demand for hybrid and virtual events offers *Connect-U* opportunities to reach a larger audience through digital formats (cf. Habenicht 2021).
 2. **Partnerships with Companies and Institutions:** Collaborations with large organizations or event organizers could enhance visibility and create additional revenue streams (cf. Wilhelm 2018).
 3. **Expansion into International Markets:** With the global market for event management software growing, *Connect-U* could establish a presence in international markets with localized solutions (cf. eventmasterbook – Magazine 2023).
 4. **Focus on Sustainability:** Rising demand for eco-friendly events creates opportunities to integrate sustainable features into the platform and attract environmentally conscious users (cf. BMU 2020).
 
-### **Threats**
+#### **Threats**
 
 1. **Technological Dependence:** Heavy reliance on technological solutions poses risks of disruptions due to technical issues, cyberattacks, or software errors, which could hinder event execution (cf. Heuzeroth 2024).
 2. **Regulatory Challenges:** Changes in legal regulations or data protection requirements could increase operating costs or necessitate platform adjustments (cf. BDO 2024).
 3. **Unpredictable External Factors:** Economic crises or pandemics can drastically affect the execution and success of events, leading to lower attendance numbers (cf. Federal Ministry of Health 2021).
 4. **Intense Competition:** Competition from established platforms and constant innovation in the event industry present challenges, especially in retaining market share (cf. Meetup 2024).
 
-### SWOT Matrix
+#### SWOT Matrix
 
 |   | **Opportunities** | **Threats** |
 |---|-------------------|-------------|
@@ -84,7 +84,7 @@ Our SWOT Analysis.
 |   | 2. **Competitive pressure:** Established platforms like Meetup and Eventbrite dominate the market. <br> **Opportunities:** Expansion into international markets could differentiate the platform from strong domestic competition and unlock growth potential (cf. eventmasterbook – Magazine 2023). | 2. **Competitive intensity:** High competition from established platforms like Meetup poses a significant threat, as these platforms already have a strong user base (cf. Meetup 2024). |
 
 
-## List of sources for PESTEL & SWOT
+### List of sources for PESTEL & SWOT
 
 Appinio (2021): Was löst bei dir persönlich Stress oder Ängste aus?, in: Statista.
 https://de.statista.com/statistik/daten/studie/1296223/umfrage/umfrage-ausloeser-fuer-stress-und-aengste/
@@ -182,7 +182,7 @@ Zylinski, Ellen Marie (2023): Was ist Green Hosting?, in: Heise.
 https://www.heise.de/tipps-tricks/Was-ist-Green-Hosting-9201399.html
 (23.10.2024).
 
-# Target Audience Analysis
+## Target Audience Analysis
 
 The target audience for Connect-U, a web app for planning social events, is exclusively based in Germany and primarily consists of young adults aged **20 to 39 years** (cf. enbw 2021). A significant portion of this group comprises **students or trainees** with **low income** (cf. enbw 2021). In 2024, 46% of the target audience reported experiencing moderate to severe **loneliness**, with the proportion being slightly higher among women than men (cf. Bertelsmann 2024: 11). Particularly in **urban areas**, there is a strong desire for social connections, which has intensified following the COVID-19 pandemic (cf. Bertelsmann 2024: 17). This loneliness represents a serious challenge for many young adults, highlighting that Connect-U has the potential to fill a critical gap by promoting social interactions and helping users form new connections and strengthen existing relationships. According to Dr. Anja Langness from the Bertelsmann Foundation, loneliness among young people is a growing issue that must be addressed to improve the overall well-being of this group.
 
@@ -192,7 +192,7 @@ The majority of Connect-U’s users can be classified into the expeditive, adapt
 
 Additionally, the social needs of this age group are closely tied to their **emotional well-being**. Loneliness can negatively impact mental health, emphasizing the importance of Connect-U. The app could serve as a key tool for reducing social isolation and fostering a sense of community. Studies have shown that regular social interactions can enhance happiness and life satisfaction (cf. Bertelsmann 2024).
 
-## List of sources Target group analysis
+### List of sources Target group analysis
 
 Bertelsmann Stiftung (2024):  Wie einsam sind junge Erwachsene im Jahr 2024? Ergebnisse einer repräsentativen Umfrage, in: Bertelsmann. https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/GenNow_Einsamkeit_Daten_06lay.pdf (23.10.2024).
 
@@ -212,7 +212,7 @@ VuMA (2019a): Generationen in Deutschland nach Zustimmung zu Aussagen über Tech
 
 VuMa(2019b): Jugendliche in Deutschland nach Berufstätigkeit im Vergleich mit der Bevölkerung im Jahr 2019, in: Statista. https://de.statista.com/statistik/daten/studie/900419/umfrage/umfrage-in-deutschland-zur-berufstaetigkeit-der-jugendlichen/ (23.10.2024).
 
-## Requirement List
+### Requirement List
 
 1. **Simple and intuitive operation**
 2. **Focus on social interaction and connections**
@@ -224,7 +224,7 @@ VuMa(2019b): Jugendliche in Deutschland nach Berufstätigkeit im Vergleich mit d
 8. **Interest-based display/feature page**
 9. **Integration of reward systems or gamification**
 
-# Competitors Analysis
+## Competitors Analysis
 
 - Competitors
     - Meetup (Größte Ähnlichkeit, Fokus auf öffentliche Events) https://www.meetup.com/de-DE/
@@ -241,30 +241,30 @@ VuMa(2019b): Jugendliche in Deutschland nach Berufstätigkeit im Vergleich mit d
 | **Doodle**         | - Events cannot be searched; users can only be invited                                                         | - Options for scheduling, group events, and 1:1 events <br> - No public events <br> - Title, purpose, possible times <br> - Location, custom question <br> - Pros: Number of participants, deadline | - Same information as during event creation <br> - Calendar to select possible dates                                 | - No overview                                                                                              | - Few colors, with green as an accent and some blue <br> - Overall impersonal, lacks warmth, and appears commercial     |
 | **Eventbrite**     | - Search by trending topics <br> - Select location <br> - Search by name, category, price, and format <br> - Search bar/buttons for categories on the homepage | - Photo, date/time, title, description <br> - FAQs, agenda can be added <br> - One-time or recurring events                      | - Same information as during event creation <br> - Relatively long descriptions possible <br> - Tags <br> - Brief information about the organizer | - Events are displayed as cards <br> - Follower count, title, price, image, and date <br> - Map with location <br> - Icons for favoriting and sharing | - White with orange accent color <br> - Blue components <br> - Appears clear, easy to read, and inviting               |
 
-## **Analysis**
+### **Analysis**
 
 For the competitive analysis of the event planning app *“Connect-U”*, five competitors were identified. These competitors are also active in the event industry and allow users to participate in or manage events. The platforms analyzed include: *“MeetUp”*, *“Meet5”*, *“[meinestadt.de](http://meinestadt.de)”*, *“Doodle”*, and *“Eventbrite”*. 
 
 The analysis focuses on functional aspects such as filter options for finding suitable events and the ability to create events. Additionally, the presentation of events, their detail views, and the color schemes used by each provider were considered.
 
-### **MeetUp**
+#### **MeetUp**
 The *“MeetUp”* website offers a wide range of **filter options**. Users can filter by specific dates, types of events (e.g., online, indoor, or outdoor), distance, and categories for more precise searches. However, **event creation** is only available to users with a premium account. The **event presentation** is clear and organized in a list format, with each list item containing sufficient details and notes about the number of available spots. The **detailed event view** provides additional information, including a comprehensive event description. Users can also see participant lists, with hosts highlighted. The **color scheme** of MeetUp includes clean white, apricot red, and cyan blue, creating a minimalist and fresh look. The contrasts are carefully chosen, offering a harmonious effect (cf. MeetUp 2024).
 
-### **meinestadt.de**
+#### **meinestadt.de**
 *“meinestadt.de”* features a specialized **filtering system**, allowing users to choose an area of interest and refine their search within the selected category. However, **event creation** is not available for regular users, as events are typically organized by external institutions. **Event presentation** is displayed in a 3xN matrix with cards containing minimal information such as location, category, and organizer. The **event detail view** allows users to toggle between tabs for description, pricing, or directions. The **color scheme** combines white with dark and light shades of yellow, resulting in a harmonious design that appeals primarily to older users (cf. meinestadt.de 2024).
 
-### **Meet5**
+#### **Meet5**
 On *“Meet5”*, users can search events using **filter options**, which allow filtering by specific categories, though this is restricted to premium members. **Event creation** requires users to upload a profile picture first. Once completed, users can configure their events with options like participant numbers, private/public settings, and events exclusive to women. The **event presentation** is displayed on the web platform in a 3xN matrix format with cards containing titles, dates, participant numbers, and host information. Events are labeled as open or private, making them highly navigable for users. The **event detail view** includes a large map showing the event location, a detailed description, and a prominently displayed card summarizing key information such as date, location, participants, and registration options. The **color scheme** features a combination of white and apricot red, with harmonious contrasts. However, gray backgrounds on event cards can reduce text readability (cf. Meet5 2024).
 
-### **Doodle**
+#### **Doodle**
 *“Doodle”* lacks a **filtering function** or the ability to search for events, as users can only join events through invitations. To **create an event**, users need an account. They can then configure events for groups or individuals, specifying details such as title, description, date, location, and a custom question, which adds a personal touch. Events are invitation-only, and a general **event presentation** is not available. The **event detail page** is concise, showing only the essential information, including the custom question. Users can also accept alternative dates if offered by the host. Events can be added directly to calendars. The **color scheme** includes cold tones with white, dark green, and light blue, resulting in a clinical and impersonal feel (cf. Doodle 2024).
 
-### **Eventbrite**
+#### **Eventbrite**
 *“Eventbrite”* offers extensive **filtering options**, including categories, prices, languages, and currencies, enabling users to find highly specific events. **Event creation** is comprehensive, allowing users to choose between quick event creation or using the event tool. The tool provides additional features like marketing options, financial planning, and order management, making it more suitable for large-scale events. **Event presentation** varies by category but is mostly displayed as cards containing titles, dates, locations, and prices. The **event detail page** starts with a large image and title, followed by a ticket purchase option. Further down, users find detailed information, a description, and tags. The **color scheme** features a white background with warm accent colors like orange, creating an inviting and harmonious aesthetic (cf. Eventbrite 2024).
 
 ---
 
-### **Conclusion**
+#### **Conclusion**
 
 An extensive **filtering functionality** is essential for users to find specific events. This feature should be accessible directly from the homepage and allow filtering by categories, location, date, and tags. Free-text search should also be included for easier discovery of unique events, without requiring a premium membership as on Meet5.
 
@@ -276,7 +276,7 @@ The **event detail view** should include all information provided during creatio
 
 For the **color scheme**, warm colors such as yellow or orange should be used to create a welcoming and friendly atmosphere, similar to the designs of Meetup and Eventbrite.
 
-## List of sources
+### List of sources
 
 doodle (2024): Professionelle Terminplanung leicht gemacht, in: doodle. https://doodle.com/de/ (25.10.2024).
 
@@ -288,7 +288,7 @@ Meetup (2024): The people platform—Where interests become friendships, in: Mee
 
 [[meinestadt.de](http://meinestadt.de/)](http://meinestadt.de) (2024): Dein Portal für Gießen – schön, dass du da bist, in: [meinestadt.de](http://meinestadt.de/). https://home.meinestadt.de/giessen (25.10.2024).
 
-## **Requirement List**
+### **Requirement List**
 
 1. Comprehensive filtering options
 2. Simple event creation for all users
@@ -301,9 +301,9 @@ Meetup (2024): The people platform—Where interests become friendships, in: Mee
 9. Personalized experiences and gamification
 10. Clear and warm color scheme
 
-# **Marketing Strategy**
+## **Marketing Strategy**
 
-### **Additions**
+#### **Additions**
 
 - **Guerilla Marketing:** Low-budget strategies with a surprise effect.
 - **Referral Marketing:** Partnering with influencers and promoters.
@@ -311,7 +311,7 @@ Meetup (2024): The people platform—Where interests become friendships, in: Mee
 
 ---
 
-### **Sticker Campaign**
+#### **Sticker Campaign**
 
 A widespread **sticker campaign** will be conducted in German university cities as part of a **guerilla marketing strategy** to increase awareness of Connect-U and directly reach the target audience. This low-budget strategy relies on creative and attention-grabbing advertising methods to surprise and intrigue the target audience in their everyday environment. Stickers will be placed in high-traffic areas and feature catchy slogans highlighting the app's advantages in event planning. Example slogans include:
 
@@ -329,7 +329,7 @@ This guerilla marketing strategy aims to boost Connect-U's visibility and achiev
 
 ---
 
-### **Referral Marketing with Advertising Partners**
+#### **Referral Marketing with Advertising Partners**
 
 To enhance the reach and awareness of Connect-U, a combined **referral marketing and social media strategy** will be implemented. Influencers and content creators from the university and student sectors will serve as advertising partners, sharing authentic testimonials and personal experiences with the app. They will directly address their large and relevant followings on platforms such as Instagram, TikTok, and YouTube.
 
@@ -343,13 +343,13 @@ By combining influencer endorsements with targeted social media marketing, the s
 
 ---
 
-### **Local Awareness Through Partnerships with Event Locations**
+#### **Local Awareness Through Partnerships with Event Locations**
 
 *This strategy will be activated after the product has been on the market for one year.*
 
 Once a certain level of Connect-U adoption is achieved in a city (e.g., a percentage of the population), a **partnership marketing program** will be launched to collaborate with local venues that host regular events. The goal is to promote Connect-U alongside these venues and establish the platform as a central hub for event planning. **Connect-U Showcase Packages** will be sent to selected locations.
 
-#### **Contents of the Package:**
+##### **Contents of the Package:**
 
 1. **Pre-printed Sticker:** Inspired by popular review portals like Tripadvisor, the sticker reads: "**<Venue Name>: Check out the events happening here on Connect-U.**"
    
@@ -362,14 +362,14 @@ Once the business account is created, the same QR code directs users to the venu
 This partnership marketing strategy not only increases Connect-U's local visibility but also establishes a direct connection between event venues and users, solidifying the platform as an indispensable event planner in the region.
 # Monetization
 
-## **Monetizing Strategy**
+### **Monetizing Strategy**
 
-### **In-Feed Ads in the Event Feed**
+#### **In-Feed Ads in the Event Feed**
 Native in-feed ads will be integrated into the event feed, which serves as the central search page for events. These ads will visually match the style of event entries, seamlessly blending into the feed and minimizing disruption to the user experience. This approach increases the likelihood of interaction, as the ads can be perceived as valuable event suggestions.
 
 ---
 
-### **Advertising During Event Creation**
+#### **Advertising During Event Creation**
 Relevant advertisements will appear during the event creation process, offering services or products useful for event planning:
 
 - **Between Steps:** After completing the initial customization page, a brief advertisement is displayed, potentially featuring local partners, decoration providers, or catering services, adding value for event planners.
@@ -377,22 +377,22 @@ Relevant advertisements will appear during the event creation process, offering 
 
 ---
 
-### **Personalized Banner Ads on Event Pages**
+#### **Personalized Banner Ads on Event Pages**
 Personalized banner ads will be displayed on event pages for attendees. These ads will be based on user interests and past participation to maximize relevance. The strategic placement on frequently visited event pages increases page views while offering users meaningful content.
 
 ---
 
-### **Connect-U Business**
+#### **Connect-U Business**
 **Connect-U Business** provides companies with an ad-free platform to promote their events. Businesses can target their audience effectively by gaining prioritized visibility in event listings. This option allows companies to boost attendance without competing with feed ads.
 
 ---
 
-### **Freemium Model**
+#### **Freemium Model**
 
 #### **Free Basic Access**
 Core app functions are offered for free. Users can plan private events with friends and join public events without any charges.
 
-#### **Premium Features**
+##### **Premium Features**
 For advanced functionality, users can opt for a subscription or one-time in-app purchases. Premium options include:
 
 - **Enhanced Event Planning Features:** Advanced polling options, detailed task assignments, and the ability to manage larger participant groups, improving event organization efficiency.
@@ -401,11 +401,11 @@ For advanced functionality, users can opt for a subscription or one-time in-app 
 
 ---
 
-## **Pricing Strategy**
+### **Pricing Strategy**
 
-### **Pricing Model for Premium Version**
+#### **Pricing Model for Premium Version**
 
-#### **1. Monthly Subscription**
+##### **1. Monthly Subscription**
 - **Price:** €4.99 per month  
 - **Benefits:**
   - Access to enhanced event planning features
@@ -413,7 +413,7 @@ For advanced functionality, users can opt for a subscription or one-time in-app 
   - Ad-free app experience
   - Access to advanced analytics and management tools
 
-#### **2. Annual Subscription**
+##### **2. Annual Subscription**
 - **Price:** €49.99 per year (equivalent to €4.16 per month)  
 - **Benefits:**
   - All the above benefits
@@ -422,9 +422,9 @@ For advanced functionality, users can opt for a subscription or one-time in-app 
 
 ---
 
-### **Pricing Model for Connect-U Business**
+#### **Pricing Model for Connect-U Business**
 
-#### **1. Monthly Subscription**
+##### **1. Monthly Subscription**
 - **Price:** €39.99 per month  
 - **Benefits:**
   - Priority display of events in the event list
@@ -433,14 +433,14 @@ For advanced functionality, users can opt for a subscription or one-time in-app 
   - Support from a dedicated customer service team for event planning
   - Access to exclusive webinars and training for event optimization
 
-#### **2. Annual Subscription**
+##### **2. Annual Subscription**
 - **Price:** €399.99 per year (equivalent to €33.33 per month)  
 - **Benefits:**
   - All the above benefits
   - Promotion of up to 10 events per month (60% discount for additional promotions)
   - 10% discount on additional event promotions or supplementary services
 
-#### **3. Custom Enterprise Solutions**
+##### **3. Custom Enterprise Solutions**
 - **Price:** On request  
 - **Benefits:**
   - Tailored packages designed for the specific needs of large companies
