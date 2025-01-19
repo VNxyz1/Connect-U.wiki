@@ -20,8 +20,8 @@
    - [Marketing Strategy](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#marketing-strategy)
    - [Monetization](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#monetization)
 - **[The Development Journey](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey)**
-   - [Database-Structure] (https://github.com/VNxyz1/Connect-U/wiki/Database%E2%80%90Structure)
-   - [Branching] (https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey#branching)
+   - [Database-Structure](https://github.com/VNxyz1/Connect-U/wiki/Database%E2%80%90Structure)
+   - [Branching](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey#branching)
    - ["For You"-Page Algorithm](https://github.com/VNxyz1/Connect-U/wiki/The-%22For-You%22%E2%80%90Page-algorithm)
 - **[The Sprints](https://github.com/VNxyz1/Connect-U/wiki/The-Sprints)**
    - [Sprint 1](https://github.com/VNxyz1/Connect-U/wiki/The-Sprints#sprint-1)
