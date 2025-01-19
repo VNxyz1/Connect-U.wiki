@@ -1,4 +1,4 @@
-- **[Home](https://github.com/VNxyz1/Connect-U/wiki)**
+- **[Home/Business Idea](https://github.com/VNxyz1/Connect-U/wiki)**
 - **[About Us](https://github.com/VNxyz1/Connect-U/wiki/About-Us)**
    - [Meet the Team](https://github.com/VNxyz1/Connect-U/wiki/About-Us#meet-the-team)
       - [Annalena Schäfer](https://github.com/VNxyz1/Connect-U/wiki/About-Us#annalena-sch%C3%A4fer)
@@ -10,7 +10,6 @@
    - [Story Map](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#storymap)
    - [Sitemap](https://github.com/VNxyz1/Connect-U/wiki/The-Design-Process#sitemap)
 - **[The Marketing Process](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process)**
-   - [Business Idea](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#business-idea)
    - [PESTEL](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#pestel)
    - [SWOT](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#swot)
    - [Target Group Analysis](https://github.com/VNxyz1/Connect-U/wiki/The-Marketing-Process#target-group-analysis)
