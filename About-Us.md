@@ -51,7 +51,6 @@
 ---
 
 ## Our Skills
-
 <table>
   <tr>
     <th>Modul</th>
@@ -65,7 +64,7 @@
   <tr>
     <td>Algorithmen und Datenstrukturen</td>
     <td>Vertiefung</td>
-    <td>Algorithmen und Datenstrukturen entwerfen und optimieren, sowie Umsetzungen reflektieren.</td>
+    <td>Designing and optimizing algorithms and data structures, as well as reflecting on implementations.</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
@@ -74,7 +73,7 @@
   <tr>
     <td>Audiovisuelle Medien</td>
     <td>Wahlpflicht</td>
-    <td>Entwicklung von Video-, Audio- und Bildmaterial, sowie Bearbeitung dieses mit Blick auf Marketingzwecken.</td>
+    <td>Development and editing of video, audio, and image materials with a focus on marketing purposes.</td>
     <td align="center">❎</td>
     <td align="center"></td>
     <td align="center"></td>
@@ -92,7 +91,7 @@
   <tr>
     <td>Containerisierte Anwendungen</td>
     <td>Wahlpflicht</td>
-    <td>Anwendungen containerisieren, Container orchestrieren und Package-Repositorys nutzen.</td>
+    <td>Containerizing applications, orchestrating containers, and using package repositories.</td>
     <td></td>
     <td></td>
     <td></td>
@@ -101,7 +100,7 @@
   <tr>
     <td>Cybersicherheit im Unternehmen</td>
     <td>Wahlpflicht</td>
-    <td>Aktuelle Konzepte der IT-Sicherheit beurteilen.</td>
+    <td>Evaluating current IT security concepts.</td>
     <td></td>
     <td></td>
     <td></td>
@@ -110,7 +109,7 @@
   <tr>
     <td>Data Literacy in den digitalen Geistes- und Sozialwissenschaften</td>
     <td>Wahlpflicht</td>
-    <td>Durchführen von Datenanalysen und das bessere Verstehen fremder Datenstrukturen.</td>
+    <td>Conducting data analysis and better understanding of foreign data structures.</td>
     <td></td>
     <td></td>
     <td></td>
@@ -119,7 +118,7 @@
   <tr>
     <td>Datenbanksysteme</td>
     <td>Vertiefung</td>
-    <td>Arbeiten mit Relationalen Datenbanken und die Erstellung von Datenbankkonzepten.</td>
+    <td>Working with relational databases and creating database concepts.</td>
     <td align="center">❎</td>
     <td></td>
     <td align="center">❎</td>
@@ -128,7 +127,7 @@
   <tr>
     <td>Digitale Fotografie, Grafik und Desktop-Publishing</td>
     <td>Wahlpflicht</td>
-    <td>Entwicklung von Bildmaterial, sowie Bearbeitung dieses mit Blick auf Marketingzwecken.</td>
+    <td>Development and editing of image materials with a focus on marketing purposes.</td>
     <td align="center">❎</td>
     <td></td>
     <td></td>
@@ -137,7 +136,7 @@
   <tr>
     <td>Interaktive Systeme</td>
     <td>Vertiefung</td>
-    <td>Wiederholung von UCD und iterativem gestalten. Entwickeln von eigenen Benutzerschnittstellen.</td>
+    <td>Revisiting UCD and iterative design. Developing custom user interfaces.</td>
     <td></td>
     <td></td>
     <td></td>
@@ -146,7 +145,7 @@
   <tr>
     <td>Konzepte moderner Softwareentwicklung</td>
     <td>Vertiefung</td>
-    <td>Das Management umfangreicher Projekte in Teams. Aufsetzen von CI/CD.</td>
+    <td>Managing extensive projects in teams. Setting up CI/CD pipelines.</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
@@ -155,7 +154,7 @@
   <tr>
     <td>Objektorientierte Programmierung für Quereinsteiger</td>
     <td>Vertiefung</td>
-    <td>Grundlagen OOP, welche auch das Verständnis moderner Frameworks vereinfacht.</td>
+    <td>Basics of OOP, which also simplifies understanding modern frameworks.</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
@@ -164,7 +163,7 @@
   <tr>
     <td>Texten für's Web</td>
     <td>Wahlpflicht</td>
-    <td>Erstellung und kritische Beurteilung von Texten für Social Media, Websiten etc. inkl. SEO-Relevanz.</td>
+    <td>Creating and critically evaluating texts for social media, websites, etc., including SEO relevance.</td>
     <td align="center">❎</td>
     <td align="center"></td>
     <td align="center">❎</td>
@@ -173,13 +172,13 @@
   <tr>
     <td>Webbasierte Systeme 2</td>
     <td>Vertiefung</td>
-    <td>Erlernen von Fullstack Development mit aktuellen Web-Frameworks.</td>
+    <td>Learning full-stack development with modern web frameworks.</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
     <td align="center">❎</td>
   </tr>
-<tr>
+  <tr>
     <td>Diskrete Mathematik</td>
     <td>Überfachlich</td>
     <td>???</td>
@@ -188,15 +187,16 @@
     <td align="center">❎</td>
     <td align="center"></td>
   </tr>
-<tr>
+  <tr>
     <td>Swift Programmierung</td>
     <td>Wahlpflicht</td>
-    <td>Entwicklung von nativen Apps unter IOS Umgebung.</td>
+    <td>Developing native apps in the iOS environment.</td>
     <td align="center"></td>
     <td align="center">❎</td>
     <td align="center"></td>
     <td align="center"></td>
   </tr>
 </table>
+
 
 
