@@ -4,8 +4,8 @@ Welcome to the Connect-U wiki!
 
 **Private event planning** is supported by various features, such as shared lists, task assignments and a polling tool to help decide on details. This makes planning events with friends organized and easy.
 
-- **Public**: Event address becomes visible only after participation is confirmed.
-- **Semi-Public**: Invitation is only sent to people from the friends list.
+- **Public**: Everyone can join the event - if they fit the age and gender criteria.
+- **Semi-Public**: Invitations can be sent to friends, and attending events can be requested.
 - **Private**: Only for personally invited guests.
 
 Importantly, **Connect-U** is by definition **not a social media network**, as networking only occurs through joint event participation.
