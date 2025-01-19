@@ -1,3 +1,10 @@
+## User Personas
+
+![Lina Erik](https://github.com/user
+![Marlon Schmidt](https://github.com/user-attachments/assets/236ce8aa-b76b-4a47-882f-2eaa9f371f16)
+-attachments/assets/af3922d0-dac5-4113-81a2-910c9982d7cc)
+
+
 ## Storymap
 The collected user stories of our project.
  
