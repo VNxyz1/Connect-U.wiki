@@ -1,4 +1,3 @@
-# Business Idea
 
 # PESTEL & SWOT
 
