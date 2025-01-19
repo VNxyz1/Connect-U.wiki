@@ -15,3 +15,9 @@ A sitemap lists the important pages on a website, typically organized hierarchic
 ## Our current digital version
 ![SiteMapv1_281024](https://github.com/user-attachments/assets/1c4a441d-b7d1-4376-a38b-636067b89c9f)
 [The link to our miro board](https://miro.com/welcomeonboard/Y0lGaHZsM0t3eFVlWTJRRGlmR3pOZjV1ZXdib1phZ2lYZ284MUN2aXFmcnJtYWxpNXhCQkF1YVhVa0ZVSmI2V3wzNDU4NzY0NjAzMzI0MjMxNjg0fDI=?share_link_id=283615862662)
+
+# Moodboard
+
+[moodboard.pdf](https://github.com/user-attachments/files/18469123/moodboard.pdf)
+
+
