@@ -242,196 +242,209 @@ VuMa(2019b): Jugendliche in Deutschland nach Berufstätigkeit im Vergleich mit d
 | **Doodle**         | - Events cannot be searched; users can only be invited                                                         | - Options for scheduling, group events, and 1:1 events <br> - No public events <br> - Title, purpose, possible times <br> - Location, custom question <br> - Pros: Number of participants, deadline | - Same information as during event creation <br> - Calendar to select possible dates                                 | - No overview                                                                                              | - Few colors, with green as an accent and some blue <br> - Overall impersonal, lacks warmth, and appears commercial     |
 | **Eventbrite**     | - Search by trending topics <br> - Select location <br> - Search by name, category, price, and format <br> - Search bar/buttons for categories on the homepage | - Photo, date/time, title, description <br> - FAQs, agenda can be added <br> - One-time or recurring events                      | - Same information as during event creation <br> - Relatively long descriptions possible <br> - Tags <br> - Brief information about the organizer | - Events are displayed as cards <br> - Follower count, title, price, image, and date <br> - Map with location <br> - Icons for favoriting and sharing | - White with orange accent color <br> - Blue components <br> - Appears clear, easy to read, and inviting               |
 
-## Analysis
+## **Analysis**
 
-Für die Wettbewerbsanalyse von der Event-Planungs-App *“Connect-U”*  wurden fünf Wettbewerber ermittelt. Die verschiedenen Wettbewerber sind ebenfalls in der Event-Branche tätig und erlauben den Nutzern, sich bei Events als Teilnehmer hinzuzufügen oder selbst ein Event zu managen. Zur Analyse werden folgende Plattformen hinzugefügt: *“MeetUp”*, *“Meet5”*, *“[meinestadt.de](http://meinestadt.de/)”*, *“doodle”* und *“eventbrite”*. 
+For the competitive analysis of the event planning app *“Connect-U”*, five competitors were identified. These competitors are also active in the event industry and allow users to participate in or manage events. The platforms analyzed include: *“MeetUp”*, *“Meet5”*, *“[meinestadt.de](http://meinestadt.de)”*, *“Doodle”*, and *“Eventbrite”*. 
 
-Als Analysekriterien wurden unter anderem funktionelle Inhalte der Anbieter betrachtet, wie die Möglichkeit von Filteroptionen zur Suche von passenden Veranstaltungen, sowie das Erstellen von Events. Des Weiteren werden die Darstellungen der Events sowie deren Detailansicht analysiert und die Auswahl der Farben, welche von den verschiedenen Anbietern genutzt werden.
+The analysis focuses on functional aspects such as filter options for finding suitable events and the ability to create events. Additionally, the presentation of events, their detail views, and the color schemes used by each provider were considered.
 
-Die Webseite *“MeetUp”* bietet eine große Vielfalt an **Filteroptionen.** Darunter fallen beispielsweise das Auswählen eines bestimmten Datums, einen beliebigen Typs, ob ein Event online stattfinden soll, Indoor oder Outdoor, wie weit ein Event entfernt sein darf und einer beliebigen Kategorie, welche die Suche weiter spezifizieren kann. Das **Erstellen von Events** ist für Nutzer nur möglich, wenn diese über einen Premium Account verfügen. Die **Event-Darstellung** ist übersichtlich und als Liste angeordnet, die einzelnen Listenelemente enthalten ausreichend Informationen für die Nutzer sowie eine Bemerkung, wie viele Personen noch an dem Event teilnehmen können. Auf der **Detaillierten Event-Darstellung** bekommen die Nutzer weitere Informationen zu dem Event und eine ausführliche Event-Beschreibung. Des Weiteren kann man die teilnehmenden Personen einsehen und die Hosts werden hervorgehoben. Bei der **Farbauswahl** entschied sich MeetUp für ein schlichtes Weiß, Aprikosenrot und einem Cyan-Blau. Dadurch wirkt die Seite minimalistisch und frisch. Die Kontraste sind sorgfältig gewählt und haben eine harmonische Wirkung (vgl. Meet Up 2024).
+### **MeetUp**
+The *“MeetUp”* website offers a wide range of **filter options**. Users can filter by specific dates, types of events (e.g., online, indoor, or outdoor), distance, and categories for more precise searches. However, **event creation** is only available to users with a premium account. The **event presentation** is clear and organized in a list format, with each list item containing sufficient details and notes about the number of available spots. The **detailed event view** provides additional information, including a comprehensive event description. Users can also see participant lists, with hosts highlighted. The **color scheme** of MeetUp includes clean white, apricot red, and cyan blue, creating a minimalist and fresh look. The contrasts are carefully chosen, offering a harmonious effect (cf. MeetUp 2024).
 
-*“[[meinestadt.de](http://meinestadt.de/)](http://meinestadt.de)”* verfügt über ein spezielles **Filtersystem**. Auf der Plattform ist es dem Nutzer möglich, zunächst ein Interessensgebiet auszuwählen. Daraufhin können sie in ihrer ausgewählten Rubrik spezifischer filtern. Das **Erstellen von Events** ist hier ebenfalls für normale Nutzer nicht möglich, da diese meist extern von Institutionen organisiert werden. Die **Darstellung der Events** erfolgt in einer 3xn Matrix in Form von Cards. Diese Cards beinhalten nur wenig Informationen wie Standort, Kategorie und Veranstalter. Die **Event-Detailansicht** hingegen bietet die Möglichkeit zwischen verschiedenen Reitern zu wechseln, um sich die Beschreibung, den Preis oder die Anfahrt anzeigen zu lassen. Bei den **Farben** nutzt die Plattform ein schlichtes Weiß kombiniert mit einem dunkleren und hellerem Gelbton. Die Farben harmonieren miteinander und wirken nicht störend (vgl. [meinestadt.de](http://meinestadt.de/) 2024).
+### **meinestadt.de**
+*“meinestadt.de”* features a specialized **filtering system**, allowing users to choose an area of interest and refine their search within the selected category. However, **event creation** is not available for regular users, as events are typically organized by external institutions. **Event presentation** is displayed in a 3xN matrix with cards containing minimal information such as location, category, and organizer. The **event detail view** allows users to toggle between tabs for description, pricing, or directions. The **color scheme** combines white with dark and light shades of yellow, resulting in a harmonious design that appeals primarily to older users (cf. meinestadt.de 2024).
 
-Auf der Plattform *“Meet5”* verfügt über eine einfache Suche mit **Filterfunktionen**, wobei hier nach spezifischen Kategorien gefiltert werden kann. Jedoch ist dies nur für Premiummitglieder möglich. Das Erstellen von Events ist nur freigeschaltet, wenn der Nutzer vorher ein Profilbild von sich hochgeladen hat. Danach kann der Nutzer seine eigenen **Events erstellen** und hat dabei ein großes Angebot zum Konfigurieren. Darunter fallen Teilnehmeranzahlen, private-, öffentliche Events oder Events nur für Frauen. Die **Darstellung der Events** sind auf der Web-Plattform als Cards in einer 3 x n Matrix dargestellt und enthalten einen Titel, Datum, Plätze sowie Host. Zudem wird gelabelt, ob das Event offen oder privat ist. Dies macht die Events sehr gut überschaubar für die Nutzer. Die **Event-Detailansicht** ist sehr aufschlussreich. Neben einer großen Karte mit dem Standort des Events bekommen die Nutzer eine ausführliche Beschreibung und eine präsente Card mit allen wichtigen Informationen wie Datum, Standort, Teilnehmern, Host und die Anmeldemöglichkeit. Die **Farbauswahl** der Plattform besteht aus einem schlichten Weiß und einem Aprikosen-rot. Die Farben wirken ebenfalls harmonisch in ihrem Kontrast, jedoch gibt es Schwierigkeiten in der Lesbarkeit der Titel der Event-Cards, da bei der Hintergrundwahl der Cards ein grau genutzt wird und dies den Farbverlauf etwas verschwimmen lässt (vgl. meet5 2024).
+### **Meet5**
+On *“Meet5”*, users can search events using **filter options**, which allow filtering by specific categories, though this is restricted to premium members. **Event creation** requires users to upload a profile picture first. Once completed, users can configure their events with options like participant numbers, private/public settings, and events exclusive to women. The **event presentation** is displayed on the web platform in a 3xN matrix format with cards containing titles, dates, participant numbers, and host information. Events are labeled as open or private, making them highly navigable for users. The **event detail view** includes a large map showing the event location, a detailed description, and a prominently displayed card summarizing key information such as date, location, participants, and registration options. The **color scheme** features a combination of white and apricot red, with harmonious contrasts. However, gray backgrounds on event cards can reduce text readability (cf. Meet5 2024).
 
-Auf der Plattform “Doodle” gibt es weder eine **Filterunktion,** noch eine Möglichkeit nach einem Event zu suchen, da man hier lediglich zu Events eingeladen werden kann. Bei dem **Erstellen eines Events** wird ein Account benötigt. Danach kann der Nutzer ein Event für eine Gruppe oder eine Einzelperson erstellen. Bei der Erstellung kann ein Titel, eine Beschreibung, ein Datum, ein Standort und eine individuelle Frage hinzugefügt werden. Durch die individuelle Fragen wirken die Events persönlicher. Die Events können jedoch nur über Einladungen an Teilnehmern gewinnen. Eine gesamte **Event-Darstellung** ist daher nicht vorhanden. Die **Event-Detailseite** ist kurz und enthält nur die wichtigsten Informationen, sowie der individuellen Frage. Des Weiteren bietet sie die Möglichkeit einen Ausweichtermin anzunehmen, insofern der Host beim erstellen dies angeboten hat. Zudem kann das Event direkt zum Kalender hinzugefügt werden. Die **Farbauswahl** der Plattform ist kalt, da sich hier für ein schlichtes Weiß mit dunklem grün und hellem blau entschieden wurde. Dadurch entsteht ein klinisches Gefühl und es fühlt sich sehr unpersönlich an (vgl. Doodle 2024).
+### **Doodle**
+*“Doodle”* lacks a **filtering function** or the ability to search for events, as users can only join events through invitations. To **create an event**, users need an account. They can then configure events for groups or individuals, specifying details such as title, description, date, location, and a custom question, which adds a personal touch. Events are invitation-only, and a general **event presentation** is not available. The **event detail page** is concise, showing only the essential information, including the custom question. Users can also accept alternative dates if offered by the host. Events can be added directly to calendars. The **color scheme** includes cold tones with white, dark green, and light blue, resulting in a clinical and impersonal feel (cf. Doodle 2024).
 
-Die Plattform *“eventbrite”* kann nach vielen verschiedenen Kategorien **gefiltert** werden, aber auch nach Preisen, Sprachen, und Währung. Dadurch können die Nutzer sehr spezifische Events finden. Bei der **Eventerstellung** kann der Nutzer zunächst auswählen, ob er ein schnelles Event oder ein Event im Event-Tool erstellen möchte. Im Event-Tool ist der Erstellprozess sehr umfangreich, neben den normalen Features wie Beschreibungen, Fotos, Datum oder Standort kann man im Tool auch Marketing hinzufügen oder seine Finanzen planen. Auch eine Bestellverwaltung kann eingerichtet werden. Das Tool macht das erstellen von Events jedoch auch sehr komplex und ist daher geeigneter für Großveranstaltungen. Die **Event-Darstellung** unterscheidet sich je nach Kategorie, die der Nutzer auswählt. Meistens sind die Events jedoch als Cards dargestellt, welche über einen Titel, ein Datum, Standort und einem Peis verfügen. Die **Eventdetailseite** beginnt mit einem großen Bild und dem Titel sowie der Möglichkeit, ein Ticket zu erwerben. Scrollt der Nutzer weiter, kann er sich die wichtigsten Informationen notieren. Darauffolgend werden noch eine Eventbeschreibung und Tags angezeigt. Die Farbauswahl von Eventbrite wirkt durch ihren weißen Hintergrund und ihre warm gewählte Aktzentfarben orange ebenfalls einladend und harmonisch (vgl. eventbrite 2024).
+### **Eventbrite**
+*“Eventbrite”* offers extensive **filtering options**, including categories, prices, languages, and currencies, enabling users to find highly specific events. **Event creation** is comprehensive, allowing users to choose between quick event creation or using the event tool. The tool provides additional features like marketing options, financial planning, and order management, making it more suitable for large-scale events. **Event presentation** varies by category but is mostly displayed as cards containing titles, dates, locations, and prices. The **event detail page** starts with a large image and title, followed by a ticket purchase option. Further down, users find detailed information, a description, and tags. The **color scheme** features a white background with warm accent colors like orange, creating an inviting and harmonious aesthetic (cf. Eventbrite 2024).
 
-Fazit
+---
 
-Abschließend lässt sich sagen, dass eine umfangreiche **Filterfunktionalität** essentiell für die Suche nach einem spezifischen Event für die Nutzer ist. Diese sollte man einfach von der Startseite erreichen können. Man sollte mindestens nach Kategorien, Standort, Datum sowie nach diversen Tags filtern können, aber auch eine Freitext-Suche haben, um spezielle Events leichter zu finden. Diese Suche sollte ebenfalls nicht hinter einer Premiummitgliedschaft liegen, wie bei meet5. 
+### **Conclusion**
 
-Beim **Erstellen des Events** ist es wichtig, dass die Nutzer ihre Events mit Tags kennzeichnen, sofern diese öffentlich sind, und sie eine Teilnehmeranzahl festlegen können. Ebenfalls sollte man für das Erstellen von Events einen Account, sowie ein Profilbild haben müssen. Grundinformationen wie Titel, Datum und Beschreibung sollten ebenfalls hinzufügbar sein. Den Standort sollte man mit einem Umkreis angeben können, um das direkte Teilen von privaten Informationen zu vermeiden. Private Events sollten mit einem Link teilbar sein, ähnlich wie bei Doodle. Zudem sollte der Erstellprozess für Nutzer sich vom potentiellen Erstellprozess für Unternehmen in Komplexität unterscheiden, so wie dies bei Eventbrite geregelt ist. 
+An extensive **filtering functionality** is essential for users to find specific events. This feature should be accessible directly from the homepage and allow filtering by categories, location, date, and tags. Free-text search should also be included for easier discovery of unique events, without requiring a premium membership as on Meet5.
 
-Die **Darstellung von Events** sollte durch Cards erfolgen, welche die wichtigsten Informationen beinhalten. Hier sollte der Titel, die verbleibende Teilnehmeranzahl, der Standort und die Kategorie sowie ein Bild dargestellt werden, ähnlich wie bei Eventbrite oder Meet5. 
+For **event creation**, users should be able to tag public events and specify participant limits. Creating events should require an account and a profile picture. Basic details such as title, date, and description must be included. Location information should allow for radius settings to protect private details. Private events should be shareable via a link, similar to Doodle. The event creation process for users should differ in complexity from that for businesses, as exemplified by Eventbrite.
 
-Die **Event-Detailansicht** sollte alle Informationen enthalten, die beim Erstellen des Events mitgegeben wurden. Hier sollte ebenfalls eine Verlinkung zum Host existieren, sowie eine Karte mit Standort. Zudem sollte es hier den Nutzern ermöglicht werden, Events zu favorisieren und sich für ein Event einzutragen. 
+**Event presentation** should utilize cards displaying key information like title, remaining spots, location, category, and an image, similar to Eventbrite or Meet5.
 
-Bei der **Farbauswahl** sollte darauf geachtet werden, mit warmen Farben, wie gelb oder orange, zu arbeiten. Diese wirken persönlicher und freundlicher, und geben ein einladendes Gefühl. Orientiert werden sollte sich hier an der Farbgebung von meetup oder eventbrite. 
+The **event detail view** should include all information provided during creation, with links to the host and a map showing the location. Users should be able to favorite events and register directly from this page.
+
+For the **color scheme**, warm colors such as yellow or orange should be used to create a welcoming and friendly atmosphere, similar to the designs of Meetup and Eventbrite.
 
 ## List of sources
 
-doodle (2024): Professionelle Terminplanung leicht gemacht, in: doodle. https://doodle.com/de/ (abgerufen am: 25.10.2024).
+doodle (2024): Professionelle Terminplanung leicht gemacht, in: doodle. https://doodle.com/de/ (25.10.2024).
 
-Eventbrite (2024): Discover the Best Local Events & Things to Do, in: Eventbrite. https://www.eventbrite.com/ (abgerufen am: 25.10.2024).
+Eventbrite (2024): Discover the Best Local Events & Things to Do, in: Eventbrite. https://www.eventbrite.com/ (25.10.2024).
 
-Meet5 (2024): Lerne neue Leute in deiner Umgebung kennen!, in: Meet5. ****https://www.meet5.de/ (abgerufen am: 25.10.2024).
+Meet5 (2024): Lerne neue Leute in deiner Umgebung kennen!, in: Meet5. ****https://www.meet5.de/ (25.10.2024).
 
-Meetup (2024): The people platform—Where interests become friendships, in: Meetup. https://www.meetup.com/ (abgerufen am: 25.10.2024).
+Meetup (2024): The people platform—Where interests become friendships, in: Meetup. https://www.meetup.com/ (25.10.2024).
 
-[[meinestadt.de](http://meinestadt.de/)](http://meinestadt.de) (2024): Dein Portal für Gießen – schön, dass du da bist, in: [meinestadt.de](http://meinestadt.de/). https://home.meinestadt.de/giessen (abgerufen am: 25.10.2024).
+[[meinestadt.de](http://meinestadt.de/)](http://meinestadt.de) (2024): Dein Portal für Gießen – schön, dass du da bist, in: [meinestadt.de](http://meinestadt.de/). https://home.meinestadt.de/giessen (25.10.2024).
 
-## Requirement list
+## **Requirement List**
 
-1. Umfassende Filtermöglichkeiten
-2. Einfache Event-Erstellung für alle Nutzer
-3. Keine Premium-Schranken für essentielle Funktionen
-4. Zwei unterschiedliche Event-Erstellprozesse (privat/öffentlich)
-5. Ansprechende Event-Darstellung mit allen Informationen
-6. Detaillierte Event-Ansicht
-7. Verknüpfung mit Host-Profilen
-8. Kalender-Integration und Erinnerungsfunktion
-9. Personalisierbare Erlebnisse und Gamification
-10. Klare und warme Farbgebung
+1. Comprehensive filtering options
+2. Simple event creation for all users
+3. No premium barriers for essential features
+4. Two distinct event creation processes (private/public)
+5. Appealing event presentation with all relevant information
+6. Detailed event view
+7. Linking with host profiles
+8. Calendar integration and reminder functionality
+9. Personalized experiences and gamification
+10. Clear and warm color scheme
 
-# Marketing Strategy
+# **Marketing Strategy**
 
-- Ergänzungen
-    
-    Guerilla Marketing (wenig Budget, Überraschungseffekt)
-    
-    Empfehlungsmarketing (Werbepartner)
-    
-    Online-Marketing(SEO)
-    
+### **Additions**
 
-### **Sticker-Kampagne:**
+- **Guerilla Marketing:** Low-budget strategies with a surprise effect.
+- **Referral Marketing:** Partnering with influencers and promoters.
+- **Online Marketing:** Search Engine Optimization (SEO).
 
-In deutschen Studentenstädten wird eine breit angelegte **Sticker-Kampagne** im Rahmen einer **Guerilla-Marketing-Strategie** durchgeführt, um die Bekanntheit von Connect-U zu steigern und die Zielgruppe direkt zu erreichen. Mit geringem Budget setzt diese Strategie auf kreative und aufmerksamkeitsstarke Werbemethoden, um die Zielgruppe in ihrem Alltagsumfeld zu überraschen und neugierig zu machen. Die Sticker werden an hochfrequentierten Orten verteilt und tragen verschiedene eingängige Werbeslogans, die die Vorteile der App in der Eventplanung hervorheben. Beispiele für mögliche Slogans sind:
+---
 
-- „Connect-U. Der unkomplizierte Planer für deinen Grillabend.“
-- „Vermeide die 10te WhatsApp-Gruppe. Hol dir Connect-U.“
+### **Sticker Campaign**
 
-Ein QR-Code auf jedem Sticker führt direkt zur Landingpage von Connect-U, wo Nutzer die App kennenlernen und sich direkt anmelden können. Dieser QR-Code verstärkt den Überraschungseffekt und die Neugier, da er eine schnelle und einfache Möglichkeit zur Interaktion bietet.
+A widespread **sticker campaign** will be conducted in German university cities as part of a **guerilla marketing strategy** to increase awareness of Connect-U and directly reach the target audience. This low-budget strategy relies on creative and attention-grabbing advertising methods to surprise and intrigue the target audience in their everyday environment. Stickers will be placed in high-traffic areas and feature catchy slogans highlighting the app's advantages in event planning. Example slogans include:
 
-Die Sticker werden auf zwei Wegen verteilt:
+- "Connect-U: The hassle-free planner for your barbecue night."
+- "Avoid the 10th WhatsApp group. Get Connect-U."
 
-1. **Direktverteilung durch das Connect-U-Team:** In Studentenvierteln, Universitäten und beliebten Treffpunkten verteilt das Team die Sticker persönlich und tritt so in direkten Kontakt mit der Zielgruppe.
-2. **Kooperation mit Fachschaften:** Zusätzlich werden Pakete mit Stickern an Fachschaften von Universitäten und Hochschulen geschickt, in der Hoffnung, dass diese das Produkt positiv aufnehmen und die Sticker freiwillig unter den Studierenden verbreiten.
+Each sticker will include a QR code directing users to Connect-U's landing page, where they can explore the app and sign up immediately. The QR code amplifies the surprise and curiosity by providing a quick and easy interaction method.
 
-Diese Guerilla-Marketing-Strategie zielt darauf ab, die Sichtbarkeit von Connect-U zu erhöhen und durch direkte Ansprache in einem relevanten Umfeld wie Universitäten eine schnelle Nutzerakzeptanz zu erreichen.
+The stickers will be distributed through two channels:
 
-### **Empfehlungsmarketing mit Werbepartnern:**
+1. **Direct distribution by the Connect-U team:** Stickers will be handed out personally in student neighborhoods, universities, and popular meeting spots, allowing direct interaction with the target group.
+2. **Collaboration with student organizations:** Sticker packages will be sent to university departments and student associations, hoping they will embrace the product and voluntarily distribute stickers among students.
 
-Um die Reichweite und Bekanntheit von Connect-U zu steigern, wird eine kombinierte **Empfehlungsmarketing- und Social-Media-Marketing-Strategie** implementiert. Dafür werden gezielt Influencer und Content-Creator aus dem Hochschul- und Studentenbereich als Werbepartner eingebunden. Diese Influencer teilen authentische Erfahrungsberichte und ihre persönlichen Erlebnisse mit der App und sprechen so ihre große, relevante Followerschaft auf Plattformen wie Instagram, TikTok und YouTube direkt an.
+This guerilla marketing strategy aims to boost Connect-U's visibility and achieve rapid user adoption by addressing the target audience directly in a relevant environment, such as universities.
 
-Durch gezielte Social-Media-Beiträge und -Stories wird Connect-U in die Alltagswelten der Studierenden integriert. Die Influencer posten regelmäßig Inhalte, in denen sie die App für Eventplanung, Gruppenaktivitäten oder spontane Treffen im Alltag demonstrieren. Die Social-Media-Kampagne umfasst:
+---
 
-1. **Kurzvideos und Tutorials:** Die Influencer erstellen kurze, einprägsame Videos und Schritt-für-Schritt-Tutorials, in denen sie den Nutzen und die einfache Bedienung der App präsentieren. Diese Videos zeigen die Eventplanung in Aktion, was eine schnelle und intuitive Einführung in die App ermöglicht.
-2. **Interaktive Inhalte und Challenges:** Um die Follower aktiv einzubinden, starten die Influencer Challenges und Umfragen. Zum Beispiel könnten sie eine "Organize Your Next Event"-Challenge auf TikTok initiieren, bei der Follower eingeladen werden, ihre eigenen Events mit Connect-U zu planen und zu teilen. Durch Hashtags und Tags wird die Reichweite dieser Challenges erhöht und eine starke Community um Connect-U aufgebaut.
-3. **Exklusive Promo-Codes:** Jeder Influencer erhält einen individuellen Promo-Code, der den Followern Zugang zu exklusiven Features oder Belohnungen auf Connect-U bietet. Dadurch werden die Follower zusätzlich motiviert, die App herunterzuladen und auszuprobieren.
+### **Referral Marketing with Advertising Partners**
 
-Diese Empfehlung durch Influencer kombiniert mit gezielten Social-Media-Marketingmaßnahmen wirkt besonders authentisch, da die Zielgruppe den Influencern vertraut und sich mit deren Alltagsleben identifizieren kann. Durch die Kombination von Empfehlungsmarketing und Social-Media-Marketing entsteht eine besonders starke Ansprache junger Menschen in ihrem gewohnten Umfeld. So wird eine schnelle und hohe Reichweite erzielt, die Connect-U als die zentrale Eventplanungs-App für Studierende etabliert.
+To enhance the reach and awareness of Connect-U, a combined **referral marketing and social media strategy** will be implemented. Influencers and content creators from the university and student sectors will serve as advertising partners, sharing authentic testimonials and personal experiences with the app. They will directly address their large and relevant followings on platforms such as Instagram, TikTok, and YouTube.
 
-### **Lokale Bekanntheit durch Kooperationen mit Event-Locations**
+The social media campaign includes:
 
-*Diese Strategie soll in Kraft treten, sobald das Produkt ein Jahr auf dem Markt ist.*
+1. **Short Videos and Tutorials:** Influencers will create concise and engaging videos, demonstrating the app's usability and features step-by-step. These videos will showcase event planning in action, providing users with a quick and intuitive introduction.
+2. **Interactive Content and Challenges:** To actively engage their followers, influencers will launch challenges and polls. For example, they might start an "Organize Your Next Event" challenge on TikTok, encouraging followers to plan and share their events using Connect-U. Hashtags and tags will boost the reach of these challenges, building a strong community around the app.
+3. **Exclusive Promo Codes:** Each influencer will have a unique promo code, giving their followers access to exclusive features or rewards on Connect-U. This will motivate users to download and try the app.
 
-Sobald eine bestimmte Verbreitung von Connect-U in einer Stadt erreicht ist (z.B. ein bestimmter Prozentsatz der Anwohner), wird ein **Partnermarketing-Programm** zur Zusammenarbeit mit lokalen Veranstaltungsorten gestartet, die regelmäßig Events ausrichten. Ziel dieser Partnerschaft ist es, die Marke Connect-U gemeinsam mit diesen Locations bekannt zu machen und die Plattform als zentrale Anlaufstelle für Eventplanung zu etablieren. Dafür werden **Connect-U Showcase-Pakete** an ausgewählte Orte gesendet.
+By combining influencer endorsements with targeted social media marketing, the strategy will feel particularly authentic, as the target audience trusts these influencers and relates to their everyday lives. This approach ensures quick and wide-reaching adoption, establishing Connect-U as the go-to event planning app for students.
 
-**Inhalt des Pakets:**
+---
 
-1. **Vorgedruckter Sticker** im Stil bekannter Empfehlungsportale wie Tripadvisor, auf dem steht: „**<Name der Lokalität>: Schau dir die Events, die hier stattfinden, über Connect-U an.**“
-    
-    Ein auf dem Sticker integrierter QR-Code leitet die Betreiber der Lokalität direkt zur Erstellung eines Connect-U Business-Accounts und ermöglicht so die einfache Teilnahme an der Partnerschaft.
-    
-2. **Broschüren**, die die Funktionsweise und die Vorteile von Connect-U erläutern und sowohl für Veranstalter als auch für Eventteilnehmer die wichtigsten Informationen bereitstellen.
+### **Local Awareness Through Partnerships with Event Locations**
 
-Nach der Erstellung des Business-Accounts führt derselbe QR-Code die Kunden direkt auf die Profilseite der Lokalität bei Connect-U. So wird der Sticker zum zentralen Werbemittel, das den direkten Zugang zu den aktuellen Events des Veranstaltungsortes bietet und die Events für Nutzer leicht zugänglich macht.
+*This strategy will be activated after the product has been on the market for one year.*
 
-Durch diese Partnermarketing-Strategie wird nicht nur die lokale Bekanntheit von Connect-U gesteigert, sondern auch eine direkte Verbindung zwischen Event-Locations und Nutzern geschaffen, was die Plattform als unverzichtbaren Eventplaner in der Region etabliert.
+Once a certain level of Connect-U adoption is achieved in a city (e.g., a percentage of the population), a **partnership marketing program** will be launched to collaborate with local venues that host regular events. The goal is to promote Connect-U alongside these venues and establish the platform as a central hub for event planning. **Connect-U Showcase Packages** will be sent to selected locations.
 
+#### **Contents of the Package:**
+
+1. **Pre-printed Sticker:** Inspired by popular review portals like Tripadvisor, the sticker reads: "**<Venue Name>: Check out the events happening here on Connect-U.**"
+   
+   The sticker includes a QR code directing venue operators to create a Connect-U Business Account, facilitating their participation in the partnership.
+
+2. **Brochures:** These explain the functionalities and benefits of Connect-U, providing key information for both event organizers and attendees.
+
+Once the business account is created, the same QR code directs users to the venue's profile page on Connect-U. The sticker thus becomes a central advertising tool, offering direct access to the venue's current events and making them easily accessible to users.
+
+This partnership marketing strategy not only increases Connect-U's local visibility but also establishes a direct connection between event venues and users, solidifying the platform as an indispensable event planner in the region.
 # Monetization
 
-## Monetizing Strategy
+## **Monetizing Strategy**
 
-**In-Feed-Ads im Event-Feed:**
+### **In-Feed Ads in the Event Feed**
+Native in-feed ads will be integrated into the event feed, which serves as the central search page for events. These ads will visually match the style of event entries, seamlessly blending into the feed and minimizing disruption to the user experience. This approach increases the likelihood of interaction, as the ads can be perceived as valuable event suggestions.
 
-Im Event-Feed, der als zentrale Suchseite für Events fungiert, werden native In-Feed-Ads geschaltet. Diese Anzeigen erscheinen optisch im gleichen Stil wie die Event-Einträge, sodass sie sich nahtlos in den Feed einfügen und den Nutzerfluss nicht unterbrechen. Dies steigert die Wahrscheinlichkeit einer Interaktion, da die Anzeigen als wertvolle Eventvorschläge wahrgenommen werden können.
+---
 
-**Werbung bei der Eventerstellung:**
+### **Advertising During Event Creation**
+Relevant advertisements will appear during the event creation process, offering services or products useful for event planning:
 
-Während des Event-Erstellungsprozesses können relevante Werbeeinblendungen geschaltet werden, die gezielt Dienstleistungen oder Produkte anbieten, die für die Veranstaltungsplanung nützlich sind:
+- **Between Steps:** After completing the initial customization page, a brief advertisement is displayed, potentially featuring local partners, decoration providers, or catering services, adding value for event planners.
+- **Sponsored Suggestions at Completion:** Directly below the final "Save" button, a section for "Sponsored Suggestions" will appear, recommending services relevant to the event category or location, such as photographers for birthday parties or rental services for outdoor events. These suggestions aim to provide inspiration while minimally impacting the user experience.
 
-- **Zwischen den Schritten:** Nach Abschluss der ersten Anpassungsseite erscheint eine kurze Werbeanzeige. Diese Einblendung könnte z.B. lokale Partner, Dekorationsdienstleister oder Catering-Services vorstellen und einen direkten Mehrwert für die Eventplaner bieten.
-- **Sponsored Suggestions am Abschluss:** Direkt unter der finalen „Speichern“-Schaltfläche wird ein Bereich mit „Sponsored Suggestions“ eingeblendet. Hier werden gezielt Dienstleistungen empfohlen, die zur Event-Kategorie oder zum Standort passen – zum Beispiel Fotografen für Geburtstagsfeiern oder Mietservices für Outdoor-Veranstaltungen. Diese Vorschläge bieten Nutzern hilfreiche Inspiration und schränken die User-Experience möglichst wenig ein.
+---
 
-**Personalisierte Bannerwerbung auf Event-Seiten:**
+### **Personalized Banner Ads on Event Pages**
+Personalized banner ads will be displayed on event pages for attendees. These ads will be based on user interests and past participation to maximize relevance. The strategic placement on frequently visited event pages increases page views while offering users meaningful content.
 
-Für Teilnehmer eines Events wird auf den jeweiligen Event-Seiten personalisierte Bannerwerbung eingeblendet. Diese Werbung könnte auf den Interessen und bisherigen Teilnahmen der Nutzer basieren, um die Relevanz der Anzeigen zu maximieren. Durch die gezielte Platzierung auf den Event-Seiten, die oft wiederholt aufgerufen werden, wird ein erhöhter page view count erzielt, während Nutzern relevante Inhalte angeboten werden.
+---
 
-**Connect-U Business:**
+### **Connect-U Business**
+**Connect-U Business** provides companies with an ad-free platform to promote their events. Businesses can target their audience effectively by gaining prioritized visibility in event listings. This option allows companies to boost attendance without competing with feed ads.
 
-**Connect-U Business** bietet Unternehmen eine werbefreie Plattform zur Promotion ihrer Events. Firmen können ihre Veranstaltungen gezielt über Connect-U bewerben und erhalten bevorzugte Sichtbarkeit in den Event-Listings. Diese Option ermöglicht es Unternehmen, ihre Zielgruppe direkt zu erreichen und die Teilnahme an ihren Events zu steigern, ohne sich mit Anzeigen im Feed auseinandersetzen zu müssen.
+---
 
-**Freemium-Modell:**
+### **Freemium Model**
 
-**Kostenloser Basiszugang:** Die grundlegenden Funktionen der App werden kostenfrei angeboten. Nutzer können private Events mit Freunden planen und an öffentlichen Events teilnehmen, ohne eine Gebühr zu zahlen.
+#### **Free Basic Access**
+Core app functions are offered for free. Users can plan private events with friends and join public events without any charges.
 
-**Premium-Features:** Um zusätzliche Funktionen zu nutzen, können Nutzer auf ein Abonnement umsteigen oder einmalige In-App-Käufe tätigen. Die Premium-Optionen umfassen:
+#### **Premium Features**
+For advanced functionality, users can opt for a subscription or one-time in-app purchases. Premium options include:
 
-- **Erweiterte Event-Planungsfunktionen:** Hierzu gehören verbesserte Umfrageoptionen, detailliertere Aufgabenverteilungen sowie die Möglichkeit, eine größere Teilnehmerzahl für Events zu verwalten. Diese Funktionen erleichtern die Organisation und erhöhen die Effizienz der Eventplanung.
-- **Erweiterte Statistik- und Management-Tools:** Premium-Nutzer erhalten Zugriff auf umfassende Analysen, die Event-Organisatoren detaillierte Einblicke in Teilnehmerzahlen, Feedback und andere relevante Metriken bieten. Diese Daten helfen dabei, zukünftige Events besser zu planen und zu optimieren.
-- **Werbefreiheit:** Nutzer, die auf die Premium-Version umsteigen, profitieren zudem von einer werbefreien Nutzung der App, was das Gesamterlebnis weiter verbessert.
+- **Enhanced Event Planning Features:** Advanced polling options, detailed task assignments, and the ability to manage larger participant groups, improving event organization efficiency.
+- **Expanded Analytics and Management Tools:** Access to detailed metrics, such as participant numbers and feedback, enabling organizers to optimize future events.
+- **Ad-Free Experience:** Premium users enjoy an ad-free interface, further enhancing their app experience.
 
+---
 
-## Pricing Strategy
+## **Pricing Strategy**
 
-### Preismodell für die **Premium-Version**
+### **Pricing Model for Premium Version**
 
-**1. Monatliches Abonnement:**
+#### **1. Monthly Subscription**
+- **Price:** €4.99 per month  
+- **Benefits:**
+  - Access to enhanced event planning features
+  - Advanced polling options and detailed task assignments
+  - Ad-free app experience
+  - Access to advanced analytics and management tools
 
-- **Preis:** 4,99 € pro Monat
-- **Leistungen:**
-    - Zugang zu erweiterten Event-Planungsfunktionen
-    - Erweiterte Umfrageoptionen und detailliertere Aufgabenverteilungen
-    - Keine Werbeanzeigen in der App
-    - Zugriff auf erweiterte Statistik- und Management-Tools
+#### **2. Annual Subscription**
+- **Price:** €49.99 per year (equivalent to €4.16 per month)  
+- **Benefits:**
+  - All the above benefits
+  - Increased maximum participant capacity for events
+  - One-time discounts on in-app purchases (e.g., event promotions, additional analytics)
 
-**2. Jährliches Abonnement:**
+---
 
-- **Preis:** 49,99 € pro Jahr (entspricht 4,16 € pro Monat)
-- **Leistungen:**
-    - Alle oben genannten Leistungen
-    - Erhöhung der maximalen Teilnehmerzahl für Events
-    - Einmalige Rabatte auf In-App-Käufe (z. B. Event-Werbung, zusätzliche Statistiken)
+### **Pricing Model for Connect-U Business**
 
-### Preismodell für **Connect-U Business**
+#### **1. Monthly Subscription**
+- **Price:** €39.99 per month  
+- **Benefits:**
+  - Priority display of events in the event list
+  - Promotion of up to 5 events per month (40% discount for additional promotions)
+  - Access to specialized business analytics (e.g., participant demographics)
+  - Support from a dedicated customer service team for event planning
+  - Access to exclusive webinars and training for event optimization
 
-**1. Monatliches Abonnement:**
+#### **2. Annual Subscription**
+- **Price:** €399.99 per year (equivalent to €33.33 per month)  
+- **Benefits:**
+  - All the above benefits
+  - Promotion of up to 10 events per month (60% discount for additional promotions)
+  - 10% discount on additional event promotions or supplementary services
 
-- **Preis:** 39,99 € pro Monat
-- **Leistungen:**
-    - Bevorzugte Anzeige von Events in der Event-Liste
-    - Möglichkeit zur Promotion von bis zu 5 Events pro Monat (Die Promotion zusätzlicher Events kostet 40% Weniger als ohne Business Account)
-    - Zugang zu speziellen Unternehmens-Analytics (z. B. Teilnehmerzahlen, Demografie)
-    - Unterstützung bei der Event-Planung durch ein dediziertes Kundenserviceteam
-    - Zugriff auf exklusive Webinare und Schulungen für die Event-Optimierung
-
-**2. Jährliches Abonnement:**
-
-- **Preis:** 399,99 € pro Jahr (entspricht 33,33 € pro Monat)
-- **Leistungen:**
-    - Alle oben genannten Leistungen
-    - Möglichkeit zur Promotion von bis zu 10 Events pro Monat (Die Promotion zusätzlicher Events kostet 60% Weniger als ohne Business Account)
-    - 10% Rabatt auf weitere Event-Promotionen oder Zusatzdienste
-
-**3. Individuelle Unternehmenslösungen:**
-
-- **Preis:** Auf Anfrage
-- **Leistungen:**
-    - Anpassbare Pakete, die auf die spezifischen Bedürfnisse großer Unternehmen zugeschnitten sind
-    - Unbegrenzte Event-Promotionen
-    - Umfassende Analytics und Reporting-Funktionen
-    - Exklusive Partnerschaften und Werbemöglichkeiten
+#### **3. Custom Enterprise Solutions**
+- **Price:** On request  
+- **Benefits:**
+  - Tailored packages designed for the specific needs of large companies
+  - Unlimited event promotions
+  - Comprehensive analytics and reporting features
+  - Exclusive partnerships and advertising opportunities
