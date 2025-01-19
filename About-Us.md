@@ -31,7 +31,7 @@
       <h3><b>Tina Haser</b></h3>
       <div>
         <p>Role: Developer, SCRUM Master</p>
-        <p>Expertise: Back- & Frontend Development, Web Design & UX</p>
+        <p>Expertise: Back- & Frontend Development, Web Design & UX, Unit Testing, Database Structures</p>
         <p>Hobbies: Movies, Gaming, Saxophone</p>
       </div>
     </td>
