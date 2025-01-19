@@ -30,7 +30,7 @@
            alt="Tina Haser" width="170" height="170"/><br />
       <h3><b>Tina Haser</b></h3>
       <div>
-        <p>Role: Developer, Scrum Master</p>
+        <p>Role: Developer, SCRUM Master</p>
         <p>Expertise: Back- & Frontend Development, Web Design & UX</p>
         <p>Hobbies: Movies, Gaming, Saxophone</p>
       </div>
