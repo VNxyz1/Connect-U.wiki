@@ -1,6 +1,6 @@
 
 
-## Meet the Team
+# Meet the Team
 
 
 <table>
@@ -11,7 +11,7 @@
       <h3><b>Annalena Schäfer</b></h3>
       <div>
         <p>Role: Developer, UX-Expert</p>
-        <p>Expertise: Back- & Frontend Development, Branding, Design, Unit Testing, Database Structures</p>
+        <p>Expertise: Back- & Frontend Development, Branding, Design, Unit Testing</p>
         <p>Hobbies: Sports, Gaming, Guitar</p>
       </div>
     </td>
@@ -31,7 +31,7 @@
       <h3><b>Tina Haser</b></h3>
       <div>
         <p>Role: Developer, SCRUM Master</p>
-        <p>Expertise: Back- & Frontend Development, Web Design & UX, Unit Testing, Database Structures</p>
+        <p>Expertise: Back- & Frontend Development, Unit Testing, Database Structures</p>
         <p>Hobbies: Movies, Gaming, Saxophone</p>
       </div>
     </td>
@@ -41,7 +41,7 @@
       <h3><b>Vincent Neeb</b></h3>
       <div>
         <p>Role: Developer, Operations Manager</p>
-        <p>Expertise: CI/CD, Containerization, Back- & Frontend Development</p>
+        <p>Expertise: CI/CD, Containerization, Back- & Frontend Development, App-Development</p>
         <p>Hobbies: Movies, Gaming, Piano</p>
       </div>
     </td>
