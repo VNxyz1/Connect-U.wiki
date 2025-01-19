@@ -2,6 +2,8 @@
 
 ![image](https://github.com/user-attachments/assets/2a3b6937-a525-4413-bc22-45fdeda80683)
 
+Link to our Miro Board: 
+https://miro.com/app/board/uXjVLS4P3ls=/
 
 ## Branching
 
