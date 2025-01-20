@@ -22,7 +22,6 @@
       <div>
         <p>Role: Developer</p>
         <p>Expertise: Back- & Frontend Development, Unit Testing, App-Development</p>
-
         <p>Hobbies: Cooking, Gaming, Triangle</p>
       </div>
     </td>
