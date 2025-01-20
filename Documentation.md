@@ -12,7 +12,7 @@ Working with Git proved to be highly effective, as each pull request was reviewe
 
 ## Challenges
 
-Despite the many positive aspects, some challenges arose, offering opportunities for improvement in future projects. One weakness was the insufficient description of tickets, which occasionally led to unclear task definitions. Additionally, time estimates for tasks were sometimes inaccurate, particularly in the division between frontend (overestimated) and backend (underestimated). However, this improved with each sprint and ultimately balanced out.
+Despite the many positive aspects, some challenges arose, offering opportunities for improvement in future projects. One weakness was the insufficient description of tickets, which occasionally led to unclear task definitions. Additionally, time estimates for tasks were sometimes inaccurate, particularly in the division between frontend (underestimated) and backend (overestimated). However, this improved with each sprint and ultimately balanced out.
 
 Another issue was the insufficient time allocation for learning and implementing new technologies. For example, the implementation of the app was far more time-consuming than initially expected, since none of us had experience in app development. This led to some suboptimal results, as certain tasks could have been addressed more effectively with earlier preparation. Similarly, building our UI kit turned out to be much more effort-intensive than anticipated, requiring significant additional time.
 
