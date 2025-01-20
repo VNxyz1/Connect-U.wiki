@@ -20,7 +20,7 @@
            alt="Jan Weis" width="170" height="170"/><br />
       <h3><b>Jan Weis</b></h3>
       <div>
-        <p>Role: Developer</p>
+        <p>Role: Developer             </p>
         <p>Expertise: Back- & Frontend Development, Unit Testing, App-Development</p>
         <p>Hobbies: Cooking, Gaming, Triangle</p>
       </div>
