@@ -192,6 +192,9 @@ The majority of Connect-U’s users can be classified into the expeditive, adapt
 
 Additionally, the social needs of this age group are closely tied to their **emotional well-being**. Loneliness can negatively impact mental health, emphasizing the importance of Connect-U. The app could serve as a key tool for reducing social isolation and fostering a sense of community. Studies have shown that regular social interactions can enhance happiness and life satisfaction (cf. Bertelsmann 2024).
 
+![image](https://github.com/user-attachments/assets/ec400c2a-613a-42fc-b241-a28cf09021a5)
+
+
 ### List of sources Target group analysis
 
 Bertelsmann Stiftung (2024):  Wie einsam sind junge Erwachsene im Jahr 2024? Ergebnisse einer repräsentativen Umfrage, in: Bertelsmann. https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/GenNow_Einsamkeit_Daten_06lay.pdf (23.10.2024).
