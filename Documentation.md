@@ -119,15 +119,30 @@ When the date and time of an event arrive, it is automatically marked as "Live" 
 
 ## Friendships
 Connect-U allows users to form friendships with others. Users can generate a friendship link, displayed as a QR code or regular link. The link is valid for 5 minutes and can be scanned in person through the app. The link can also be shared. The recipient sees the user's profile and can confirm the friendship.
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/471fbfc0-9c39-4957-b86d-7197de7e2fe9" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/c49f0491-31ba-48d0-a062-d4935c0ec609" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
 
 ## Invitations
 Users can invite their friends to events. After creating an event, the host can send invitations to friends who meet the event's requirements. Invitations can also be sent later via the detail page. Sent invitations are visible to the host and can be revoked. If a guest has already sent a join request to an event, this request and the invitation are automatically approved, and the user becomes a participant. Users receive a notification when they receive an invitation.
 
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/9367b26a-1239-4995-919d-9112f270a26a" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/901001cf-d76b-4c50-b1b7-2ded2995f1ac" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/f5b39a37-a3f4-4e03-92ce-e0a95c837829" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 ## My Events
 In the "My Events" section, users can view events they have created or joined. They can also manage their join requests and invitations received from other users.
 
-## My Account
-The "My Account" section allows users to view and manage important information and data. It is divided into four areas:
+## My Area
+The "My Area" section allows users to view and manage important information and data. It is divided into four areas:
+
 1. **Profile:** Users can view and edit the profile visible to others. They can change or delete their profile picture, add pronouns and a description, and display tags (similar to event creation).
 <table>
   <tr>
