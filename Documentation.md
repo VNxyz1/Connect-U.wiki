@@ -3,10 +3,12 @@
 **Connect-U** is a web app that allows users to plan events together and connect with each other. Below are the individual features and pages of the website explained in detail.
 
 ## Landing Page
-When a user visits the site without being logged in, they can initially view some existing events on the landing page. However, to see these in detail, the user must register or log in. This can be done via the form on the landing page or through a popup on the event detail page. 
-![landingpage](https://github.com/user-attachments/assets/8ab3814d-07b9-468b-b65a-8cfd2ddb5936)
-![image](https://github.com/user-attachments/assets/37d937b5-137e-4264-887d-0126c6bc7cc2)
-![image](https://github.com/user-attachments/assets/610f88b7-a00f-4870-bdbe-ba9cb4c61472)
+When a user visits the site without being logged in, they can initially view some existing events on the landing page. However, to see these in detail, the user must register or log in. This can be done via the form on the landing page or through a popup on the event detail page.
+
+![Landing Page Image 1](https://github.com/user-attachments/assets/8ab3814d-07b9-468b-b65a-8cfd2ddb5936) 
+![Landing Page Image 2](https://github.com/user-attachments/assets/37d937b5-137e-4264-887d-0126c6bc7cc2) 
+![Landing Page Image 3](https://github.com/user-attachments/assets/610f88b7-a00f-4870-bdbe-ba9cb4c61472)
+
 
 ## Homepage
 Once the user is registered/logged in, they will see the **For-You Page**, which displays events matching their interests and friends: (Link to algorithm). Here, they can also see a brief overview of their upcoming events.
