@@ -123,6 +123,13 @@ Hosts receive a notification for new join requests and can manage them on the ev
 ### Leaving Events
 Users can leave events they have joined through the detail page. Once they leave, they are removed from any lists and polls they participated in.
 
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/21de365d-5e45-4661-94bd-faebeb65a8c0" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/c1620315-c025-4812-b3d8-63cd029c381e" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 ## Scheduling
 When the date and time of an event arrive, it is automatically marked as "Live" and labeled on event cards. After 24 hours, the event is marked as "Past" and no longer displayed in the feed. Users cannot join past events.
 
