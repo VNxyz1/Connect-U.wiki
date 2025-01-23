@@ -111,6 +111,15 @@ To join an event:
 - For semi-public events, users must send a join request that the host must approve. The request can be canceled by the user or declined by the host, and the user can send a new request later.
 Hosts receive a notification for new join requests and can manage them on the event's detail page.
 
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/7f0ec084-6dfd-4a7a-9795-04732e78d49f" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/ef871f66-73b5-4d84-8c8f-b1034d1ef648" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/c06c5d14-fc16-495e-9daf-910ca21fd784" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/1214246e-f07f-4eed-b7a9-ad9c605dea79" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 ### Leaving Events
 Users can leave events they have joined through the detail page. Once they leave, they are removed from any lists and polls they participated in.
 
