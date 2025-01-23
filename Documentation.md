@@ -35,6 +35,8 @@ On the filter page, users can search for events specifically by applying the fol
 - Allowed age group
 - Whether friends created or are attending the event
 
+They can also choose whether to sort the events alphabetically, by newest/oldest first or by event date.
+
 On the results page, users can view events matching their search. If adjustments to the filters are needed, users can easily switch between the filter and results page.
 
 <table>
