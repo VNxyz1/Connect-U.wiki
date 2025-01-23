@@ -140,6 +140,13 @@ Users can invite their friends to events. After creating an event, the host can 
 ## My Events
 In the "My Events" section, users can view events they have created or joined. They can also manage their join requests and invitations received from other users.
 
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/f3ade5b8-b376-4ed3-b805-e6717037576c" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/bd9a187c-7d8e-4731-9e0b-862d93ae139d" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 ## My Area
 The "My Area" section allows users to view and manage important information and data. It is divided into four areas:
 
