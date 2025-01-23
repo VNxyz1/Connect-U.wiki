@@ -129,8 +129,29 @@ In the "My Events" section, users can view events they have created or joined. T
 ## My Account
 The "My Account" section allows users to view and manage important information and data. It is divided into four areas:
 1. **Profile:** Users can view and edit the profile visible to others. They can change or delete their profile picture, add pronouns and a description, and display tags (similar to event creation).
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/3e30d22a-505e-4606-9810-8d789e5461ec" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/39776c07-7c73-4e6c-9e93-6ab6ab14183d" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 2. **Friends:** Users can view and access the profiles of their friends.
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/ad3f5cfa-0ea8-476e-9eb1-474ad3d56d09" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 3. **Settings:** Users can change the app's language and edit account details such as username, password, and address.
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/daa886dd-ab7d-44c4-90af-8a8fb18269c8" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/7c011bfa-f2d9-4952-8309-d6d3550e7341" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/9c75c56c-5d41-4cff-b684-b05f65bf7156" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 4. **Information:** Users can access the app's legal information, including the imprint, terms of service, and privacy policy.
 
 In the web view of the app, language selection and access to the imprint and privacy policy are also available in the sidebar.
