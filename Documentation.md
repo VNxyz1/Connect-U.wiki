@@ -152,7 +152,12 @@ The "My Account" section allows users to view and manage important information a
   </tr>
 </table>
 
-4. **Information:** Users can access the app's legal information, including the imprint, terms of service, and privacy policy.
+4. **Information:** Users can access the app's legal information, including the legal disclosure, terms of service, and privacy policy.
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/afd553a9-93f4-4bbf-ab6e-935ff7e42548" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
 
 In the web view of the app, language selection and access to the imprint and privacy policy are also available in the sidebar.
 
