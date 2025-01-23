@@ -76,11 +76,34 @@ Once an event is created, it can be found on the platform. Selecting it redirect
 ### Chat
 If a user is the host or a participant of an event, they can chat with other participants in real-time in the event chat. Notifications are sent when new messages are posted, and unread messages are highlighted when entering the chat.
 
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/8e78e79f-8c41-46b0-b685-283c6493fdf6" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 ### Lists
 Hosts and participants can create lists for events. These lists include items that all participants can add or remove. Participants can assign themselves to list items in real time. When a new list is created, a system message is posted in the chat.
 
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/87b88464-1721-430e-8214-d330bcf60090" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/72fb48eb-ecd9-4694-ab8b-968a0bdc0eaf" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/f13b3e8c-cced-4b58-b7f0-0606a6ab2b65" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 ### Surveys
 Participants can also create surveys for events. These surveys allow voting on multiple options, and participants can view who voted for which option. A system message is posted in the chat whenever a survey is created.
+
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/d5b3ad06-d653-4390-970c-13767172c2ba" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/9d54dadb-f824-4641-98cd-57ec499139ed" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/bb0e0be7-2020-4636-9fd9-5b7439e13006" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/0f189884-e7a1-433c-ab8e-b25b0922af7d" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
 
 ### Join Requests
 To join an event:
