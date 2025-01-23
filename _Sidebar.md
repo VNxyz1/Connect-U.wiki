@@ -29,4 +29,5 @@
    - [Sprint 2](https://github.com/VNxyz1/Connect-U/wiki/The-Sprints#sprint-2)
    - [Sprint 3](https://github.com/VNxyz1/Connect-U/wiki/The-Sprints#sprint-3)
 - **[Documentation](https://github.com/VNxyz1/Connect-U/wiki/Documentation)**
+- **[Technologies Overview](https://github.com/VNxyz1/Connect-U/wiki/Technologies-Overview)**
 
