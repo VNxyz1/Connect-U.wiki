@@ -5,7 +5,11 @@
 ## Landing Page
 When a user visits the site without being logged in, they can initially view some existing events on the landing page. However, to see these in detail, the user must register or log in. This can be done via the form on the landing page or through a popup on the event detail page.
 
-![Landing Page Image 1](https://github.com/user-attachments/assets/8ab3814d-07b9-468b-b65a-8cfd2ddb5936)![Landing Page Image 2](https://github.com/user-attachments/assets/37d937b5-137e-4264-887d-0126c6bc7cc2)![Landing Page Image 3](https://github.com/user-attachments/assets/610f88b7-a00f-4870-bdbe-ba9cb4c61472)
+<div style="display: flex; gap: 10px; align-items: center;">
+  <img src="https://github.com/user-attachments/assets/8ab3814d-07b9-468b-b65a-8cfd2ddb5936" alt="Landing Page Image 1" style="width: 200px;">
+  <img src="https://github.com/user-attachments/assets/37d937b5-137e-4264-887d-0126c6bc7cc2" alt="Landing Page Image 2" style="width: 200px;">
+  <img src="https://github.com/user-attachments/assets/610f88b7-a00f-4870-bdbe-ba9cb4c61472" alt="Landing Page Image 3" style="width: 200px;">
+</div>
 
 
 ## Homepage
