@@ -181,7 +181,7 @@ The "My Area" section allows users to view and manage important information and 
   </tr>
 </table>
 
-In the web view of the app, language selection and access to the imprint and privacy policy are also available in the sidebar.
+In the web view of the app, language selection is also available in the sidebar.
 
 
 # Reflection Report
