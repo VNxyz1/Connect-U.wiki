@@ -14,7 +14,7 @@ When a user visits the site without being logged in, they can initially view som
 </table>
 
 ## Homepage
-Once the user is registered/logged in, they will see the **For-You Page**, which displays events matching their interests and friends: [(Link to algorithm)](https://github.com/VNxyz1/Connect-U/wiki/The-%22For-You%22%E2%80%90Page-algorithm). Here, they can also see a brief overview of their upcoming events.
+Once the user is registered/logged in, they will see the **For-You Page**, which displays events matching their interests and friends. [(See algorithm here)](https://github.com/VNxyz1/Connect-U/wiki/The-%22For-You%22%E2%80%90Page-algorithm). Here, they can also see a brief overview of their upcoming events.
 <table>
   <tr>
  <td><img src="https://github.com/user-attachments/assets/5bbea11c-0508-4597-9456-13a2cc80f9bb" alt="Landing Page Image 1" width="200"></td>
