@@ -53,9 +53,25 @@ Event creation is a process spread across three pages:
 2. **Page 2:** Users must specify the event's date, time, and location. Events can take place online or on-site. When entering the postal code, the corresponding city name is automatically filled. Users can decide whether the full address or just the city and postal code should be visible to others.
 3. **Page 3:** Users can set the maximum number of participants and optional restrictions (e.g., allowed genders and age groups). After completing these steps, the event is created.
 
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/22bfc0c2-05c6-4a30-bdfd-2e0a5a386303" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/a18af6f9-9041-4c8b-9e0f-fa3c892ed8e4" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/0d2938c9-d642-4873-a232-cade1c973cdb" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 ## Event Detail Page
 ### Information
 Once an event is created, it can be found on the platform. Selecting it redirects users to the detail page, which includes all key information provided by the host during the creation process. Users can also view information about the host and the participants who have already joined the event.
+
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/ce30394f-17e9-4915-bc72-17f237819acf" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/efba2d16-8c47-41e1-a138-d8e23a31456c" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/2b648126-bd35-44c1-89b8-69b2ff126c6f" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
 
 ### Chat
 If a user is the host or a participant of an event, they can chat with other participants in real-time in the event chat. Notifications are sent when new messages are posted, and unread messages are highlighted when entering the chat.
