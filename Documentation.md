@@ -5,15 +5,22 @@
 ## Landing Page
 When a user visits the site without being logged in, they can initially view some existing events on the landing page. However, to see these in detail, the user must register or log in. This can be done via the form on the landing page or through a popup on the event detail page.
 
-<div style="display: flex; gap: 10px; align-items: center;">
-  <img src="https://github.com/user-attachments/assets/8ab3814d-07b9-468b-b65a-8cfd2ddb5936" alt="Landing Page Image 1" style="width: 200px;">
-  <img src="https://github.com/user-attachments/assets/37d937b5-137e-4264-887d-0126c6bc7cc2" alt="Landing Page Image 2" style="width: 200px;">
-  <img src="https://github.com/user-attachments/assets/610f88b7-a00f-4870-bdbe-ba9cb4c61472" alt="Landing Page Image 3" style="width: 200px;">
-</div>
-
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/8d16786c-88ce-420c-9410-8bdd9d755712" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/081212db-dbd5-4822-abfe-197f52e6e399" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/aca4520e-628c-4a6e-86eb-dbc4480ef554" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
 
 ## Homepage
 Once the user is registered/logged in, they will see the **For-You Page**, which displays events matching their interests and friends: (Link to algorithm). Here, they can also see a brief overview of their upcoming events.
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/5bbea11c-0508-4597-9456-13a2cc80f9bb" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
+
 
 ## Filters
 On the filter page, users can search for events specifically by applying the following filters:
@@ -29,6 +36,14 @@ On the filter page, users can search for events specifically by applying the fol
 - Whether friends created or are attending the event
 
 On the results page, users can view events matching their search. If adjustments to the filters are needed, users can easily switch between the filter and results page.
+
+<table>
+  <tr>
+ <td><img src="https://github.com/user-attachments/assets/5eb00364-39df-491b-af24-aad9e1b724da" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/8abbfd82-63be-41a4-8383-e2de5d902a33" alt="Landing Page Image 1" width="200"></td>
+ <td><img src="https://github.com/user-attachments/assets/e5c47299-de97-41c0-a5a3-7cdea461f6e3" alt="Landing Page Image 1" width="200"></td>
+  </tr>
+</table>
 
 ## Event Creation
 Event creation is a process spread across three pages:
