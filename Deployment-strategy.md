@@ -71,6 +71,8 @@ Below is a visual overview of our workflow:
 
 <p align="center">
   <img alt="Workflow Diagram" width="800" src="https://github.com/user-attachments/assets/8958daf3-c164-4233-95b5-b79f5409afb0" />
+  <br>
+  <a href="https://youtu.be/MeU5_k9ssrs?si=aH45VbQFdUZpogfx">inspired by this video</a>
 </p>
 
 
