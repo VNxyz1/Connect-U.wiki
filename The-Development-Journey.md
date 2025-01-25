@@ -28,10 +28,8 @@ https://miro.com/app/board/uXjVLS4P3ls=/
 The branches are protected by a GitHub ruleset. Changes to the `main` and `dev` branches can only be made via a pull request, which must be reviewed by at least two developers. There are also checks in place for testing, linting, and formatting that must pass before a pull request can be approved. Changes to the `main` branch are automatically published to the container registry.
 
 ## Testing
-The backend of the application is supported by automated E2E Tests, as well as Unit-Tests. Before a pull request can be approved, all tests have to pass. Manually, the backend was able to be tested using OpenAPI/Swagger. 
+The backend of the application is supported by automated E2E tests as well as unit tests. Before a pull request can be approved, all tests must pass. Manually, the backend was tested using OpenAPI/Swagger. The test coverage for the backend is approximately 80%.
 
 ![image](https://github.com/user-attachments/assets/d618808e-1a27-466f-9fc7-521d41e2b224)
 ![image](https://github.com/user-attachments/assets/cee9ff34-484b-440f-b2d7-c38853f9ebfd)
-
-
 
