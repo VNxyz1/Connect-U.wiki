@@ -182,3 +182,19 @@ Event invitations have been almost fully implemented. Filters have been implemen
 
 #### What do we do next?
 Event invitations need to be properly displayed in the frontend. The filter functionality must be finalized in the frontend. Event images should be correctly displayed. Notifications need to be implemented for chat messages and event requests. The app must be fully implemented. Bugs need to be identified and resolved to ensure smooth functionality.
+
+### Week three
+#### Working hours
+![image](https://github.com/user-attachments/assets/8b7e221d-e4ec-4270-81c2-0965b46d2d42)
+
+#### Time expenditure
+![image](https://github.com/user-attachments/assets/f5381df3-af8f-4d94-a4f1-6594068cfdb2)
+
+#### Burndown
+![image](https://github.com/user-attachments/assets/972ed9e9-05c8-447a-bac4-8fc13d2ba9ea)
+
+#### What's done?
+Event invitations have been fully implemented. Filters have been fully completed. Event images are now displayed on the website. The documentation has been expanded and translated, and the README has been improved. Numerous bugs have been fixed.
+
+#### What do we do next?
+The last steps include completing the two videos and finalizing the documentation. Additionally, all remaining bugs need to be fixed to ensure the project is polished and fully functional.
