@@ -148,3 +148,37 @@ For Sprint 3, a velocity of 92 story points was estimated. It included 85 ticket
 #### Burndown
 ![image](https://github.com/user-attachments/assets/9fa78493-8b6b-4641-b00c-ada182585c2c)
 
+
+### Week one
+#### Working hours
+![image](https://github.com/user-attachments/assets/f1f7d04a-4194-4232-a214-04b6320fa105)
+
+#### Time expenditure
+![image](https://github.com/user-attachments/assets/69ca98dd-3693-493a-8148-f7aa62cedf91)
+
+#### Burndown
+![image](https://github.com/user-attachments/assets/ff837596-12a2-4d4d-913b-16071cebf3ad)
+
+#### What's done?
+The chat has been fully implemented in both the frontend and backend. Friends functionality has been implemented in the backend, and adding as well as viewing profile pictures has also been completed. The design for private events with invitations has been created in a mockup, and the functionality has been partially implemented in the backend. Creating QR codes for friends is also possible.
+
+So far, TWO user stories have been fully implemented.
+
+#### What do we do next?
+The functionality for event invites and adding friends via QR code needs to be fully implemented. Event images must be correctly uploaded and displayed. The filtering functionality for events must be completely implemented in both the frontend and backend. Notifications for the website need to be fully implemented. The For-You page, including its algorithm, needs to be planned and implemented. The app must be operational and properly deployed on a server.
+
+### Week two
+#### Working hours
+![image](https://github.com/user-attachments/assets/7246e82b-4e6a-4dc0-a5bd-f70499521dd9)
+
+#### Time expenditure
+![image](https://github.com/user-attachments/assets/715ec367-0148-4d2c-bdee-cd8d31054d87)
+
+#### Burndown
+![image](https://github.com/user-attachments/assets/5836b583-13a8-4627-b336-40de44cf2fd2)
+
+#### What's done?
+Event invitations have been almost fully implemented. Filters have been implemented in the backend and started in the frontend. The For-You page has been implemented. Deployment has also been completed. Event images can now be uploaded. It is possible to add friends using an invitation link and scan a QR code with the camera directly on the website.
+
+#### What do we do next?
+Event invitations need to be properly displayed in the frontend. The filter functionality must be finalized in the frontend. Event images should be correctly displayed. Notifications need to be implemented for chat messages and event requests. The app must be fully implemented. Bugs need to be identified and resolved to ensure smooth functionality.
