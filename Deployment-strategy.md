@@ -95,6 +95,8 @@ Below is a visual overview of our workflow:
    - Before replacing old containers, **health checks** ensure the new containers are operational.
 
 
+![Container replacement](https://github.com/user-attachments/assets/aefe59bc-ad94-45ae-b9d7-3e67e0a6c64b)
+
 
 ## Why This Approach?
 - **Automation First**: Minimize manual intervention with automated CI/CD pipelines.
