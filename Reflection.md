@@ -15,7 +15,9 @@ Team communication was also smooth and efficient. A Discord server with thematic
   </tr>
 </table>
 
-Working with Git proved to be highly effective, as each pull request was reviewed by at least two team members. This approach fostered active discussions and ensured high code quality. The working atmosphere was described as very pleasant, characterized by mutual sympathy, helpful collaboration, a conflict-free environment and a shared sense of humour, complemented by a strong team spirit. 
+Working with Git proved to be highly effective, as each pull request was reviewed by at least two team members. This approach fostered active discussions and ensured high code quality. [Read our branching rules here](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey#branching)
+
+ The working atmosphere was described as very pleasant, characterized by mutual sympathy, helpful collaboration, a conflict-free environment and a shared sense of humour, complemented by a strong team spirit. 
 
 ## Challenges
 
