@@ -121,6 +121,8 @@ Surveys and lists must work in the frontend. Tags can be specified for events. E
 
 ## Sprint 3
 
+For Sprint 3, a velocity of 92 story points was estimated. It included 85 tickets on the project development board and 18 user stories on the project management board.
+
 #### Working hours
 ![image](https://github.com/user-attachments/assets/f5bd455b-ae2d-4ccc-b233-e9af8ef5ce0d)
 
