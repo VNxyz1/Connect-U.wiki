@@ -9,13 +9,9 @@ Another positive factor was the consistent and even distribution of tasks throug
 
 Team communication was also smooth and efficient. A Discord server with thematically organized channels, along with a group chat on WhatsApp, ensured clear communication and accessibility. When needed, Discord calls combined with co-working sessions were used to resolve open questions.
 
-<table>
-  <tr>
- <td><img src="https://github.com/user-attachments/assets/26a34512-4501-4b43-b7f5-60f93a1cbec1" alt="Landing Page Image 1" width="200"></td>
-  </tr>
-</table>
+![image](https://github.com/user-attachments/assets/f2640da1-65bc-4d70-a765-43a011f13b02)
 
-Working with Git proved to be highly effective, as each pull request was reviewed by at least two team members. This approach fostered active discussions and ensured high code quality. [Read our branching rules here](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey#branching)
+Working with Git proved to be highly effective, as each pull request was reviewed by at least two team members. This approach fostered active discussions and ensured high code quality. [Read our branching rules here](https://github.com/VNxyz1/Connect-U/wiki/The-Development-Journey#branching).
 
  The working atmosphere was described as very pleasant, characterized by mutual sympathy, helpful collaboration, a conflict-free environment and a shared sense of humour, complemented by a strong team spirit. 
 
