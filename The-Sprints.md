@@ -3,6 +3,12 @@
 
 For Sprint 1, a velocity of 63 story points was estimated. It included 69 tickets on the project development board and 12 user stories on the project management board.
 
+#### Working hours
+![image](https://github.com/user-attachments/assets/5ff3a1d8-763f-4083-a42f-bc5198476daf)
+
+#### Burndown
+![image](https://github.com/user-attachments/assets/9329f145-b7de-4d3f-ad02-7498f2a674a0)
+
 
 ### Week one
 #### Working hours
@@ -69,6 +75,12 @@ All user stories have been implemented.
 
 For Sprint 2, a velocity of 62 story points was estimated. It included 67 tickets on the project development board and 13 user stories on the project management board.
 
+#### Working hours
+![image](https://github.com/user-attachments/assets/8114e19c-1970-41c9-8511-62db678802c5)
+
+#### Burndown
+![image](https://github.com/user-attachments/assets/dfa4df19-04e7-4859-8794-54c4eb95c320)
+
 
 ### Week one
 #### Working hours
@@ -109,4 +121,9 @@ Surveys and lists must work in the frontend. Tags can be specified for events. E
 
 ## Sprint 3
 
+#### Working hours
+![image](https://github.com/user-attachments/assets/f5bd455b-ae2d-4ccc-b233-e9af8ef5ce0d)
+
+#### Burndown
+![image](https://github.com/user-attachments/assets/9fa78493-8b6b-4641-b00c-ada182585c2c)
 
