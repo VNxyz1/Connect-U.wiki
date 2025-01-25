@@ -8,6 +8,8 @@ In retrospect, several positive aspects of the project can be highlighted. A key
 Another positive factor was the consistent and even distribution of tasks throughout the weeks, as reflected in a solid burndown chart. Weekly meetings every Tuesday provided opportunities to discuss the current status and collaborate efficiently during co-working sessions.
 
 Team communication was also smooth and efficient. A Discord server with thematically organized channels, along with a group chat on WhatsApp, ensured clear communication and accessibility. When needed, Discord calls combined with co-working sessions were used to resolve open questions.
+![image](https://github.com/user-attachments/assets/26a34512-4501-4b43-b7f5-60f93a1cbec1)
+
 
 Working with Git proved to be highly effective, as each pull request was reviewed by at least two team members. This approach fostered active discussions and ensured high code quality. The working atmosphere was described as very pleasant, characterized by mutual sympathy, helpful collaboration, a conflict-free environment and a shared sense of humour, complemented by a strong team spirit. 
 
