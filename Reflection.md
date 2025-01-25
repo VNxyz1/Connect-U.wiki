@@ -12,8 +12,6 @@ Team communication was also smooth and efficient. A Discord server with thematic
 <table>
   <tr>
  <td><img src="https://github.com/user-attachments/assets/26a34512-4501-4b43-b7f5-60f93a1cbec1" alt="Landing Page Image 1" width="200"></td>
- <td><img src="https://github.com/user-attachments/assets/081212db-dbd5-4822-abfe-197f52e6e399" alt="Landing Page Image 1" width="200"></td>
- <td><img src="https://github.com/user-attachments/assets/aca4520e-628c-4a6e-86eb-dbc4480ef554" alt="Landing Page Image 1" width="200"></td>
   </tr>
 </table>
 
