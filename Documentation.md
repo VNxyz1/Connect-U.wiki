@@ -143,7 +143,7 @@ Connect-U allows users to form friendships with others. Users can generate a fri
 </table>
 
 ## Invitations
-Users can invite their friends to events. After creating an event, the host can send invitations to friends who meet the event's requirements. Invitations can also be sent later via the detail page. Sent invitations are visible to the host and can be revoked. If a guest has already sent a join request to an event, this request and the invitation are automatically approved, and the user becomes a participant. Users receive a notification when they receive an invitation.
+Users can invite their friends to events. After creating an event, the host can send invitations to friends who meet the event's requirements. Invitations can also be sent later via the detail page. Sent invitations are visible to the host and can be revoked. Users receive a notification when they receive an invitation.
 
 <table>
   <tr>
