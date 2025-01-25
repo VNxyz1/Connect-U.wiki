@@ -116,7 +116,26 @@ The routing for the event detail page has been reworked. Lists can be created an
 The complete logic for lists and surveys is implemented in the backend.
 
 #### What do we do next?
-Surveys and lists must work in the frontend. Tags can be specified for events. Event participants and host can be displayed.
+Surveys and lists must work in the frontend. Tags should be able to be specified for events. Event participants and host should be displayed.
+
+
+### Week three 
+#### Working hours
+![image](https://github.com/user-attachments/assets/6de6bae6-f531-4655-9420-e3da52caca02)
+
+#### Time expenditure
+![image](https://github.com/user-attachments/assets/9cee3a09-bb47-4cca-95de-e13b48306474)
+
+#### Burndown
+![image](https://github.com/user-attachments/assets/2622ba44-8dc0-4af5-91bf-3b1ef09e3277)
+
+#### What's done?
+Lists and polls have been fully implemented (CRUD). Tags have also been fully implemented in the profile and during event creation. Host and participant information is displayed in the event details. The login/registration page has been redesigned. Sockets have been implemented.
+
+All user stories have been implemented.
+
+#### What do we do next?
+Sprint 3.
 
 
 ## Sprint 3
