@@ -99,7 +99,8 @@ Below is a visual overview of our workflow:
 5. **Health Checks**:
    - Before replacing old containers, **health checks** ensure the new containers are operational.
 
-![Healthcheck](https://github.com/user-attachments/assets/137524e9-48d3-4f82-afb0-8b4a53cb06dd)
+<img alt="Healthcheck" width="500" src="https://github.com/user-attachments/assets/137524e9-48d3-4f82-afb0-8b4a53cb06dd" />
+
 
 ## Why This Approach?
 - **Automation First**: Minimize manual intervention with automated CI/CD pipelines.
