@@ -93,12 +93,13 @@ Below is a visual overview of our workflow:
    - **ArgoCD** polls the deployment repository every 3 minutes for changes.
    - Upon detecting updates, ArgoCD automatically applies them to the Kubernetes cluster.
 
+![Container replacement](https://github.com/user-attachments/assets/aefe59bc-ad94-45ae-b9d7-3e67e0a6c64b)
+
+
 5. **Health Checks**:
    - Before replacing old containers, **health checks** ensure the new containers are operational.
 
-
-![Container replacement](https://github.com/user-attachments/assets/aefe59bc-ad94-45ae-b9d7-3e67e0a6c64b)
-
+![Healthcheck](https://github.com/user-attachments/assets/137524e9-48d3-4f82-afb0-8b4a53cb06dd)
 
 ## Why This Approach?
 - **Automation First**: Minimize manual intervention with automated CI/CD pipelines.
